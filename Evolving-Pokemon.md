@@ -6,7 +6,7 @@ To evolve Pokemon, there are two types of items to collect, which corresponds to
 This is the most common requirement for evolving Pokemon. In this mod, Pokemon that evolve via leveling require a number of Exp Candy equal to the level they evolve at. The type of Exp Candy it requires is based on the evolution' Base Stat Total (BST). This is as follows:
 
 | Candy Type | BST | Recipe | Game Progression |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | Exp Candy XS | <300 | Fallen Star + Iron/Lead Ore | Right at the beginning |
 | Exp Candy S | 300 - 399 | Fallen Star + Bone | After Skeletron is defeated |
 | Exp Candy M | 400 - 499 | Fallen Star + Orichalcum/Palladium Ore | Right after entering Hardmode |
