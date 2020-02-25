@@ -1,0 +1,2 @@
+# Evolving Pokemon
+A staple of the Pokemon series, evolving Pokemon is a mechanic that is vital in this mod to make them stronger and more efficient. Evolving Pokemon will not only grant them better minion stats, but will also provide better buffs to their owners as well.
