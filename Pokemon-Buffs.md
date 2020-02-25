@@ -12,7 +12,7 @@ Stat Buffs are simple boosts to the player's HP, Damage, Defense, and Speed, whi
 | Special Defense | Increases Defense if the player is wielding Magic weapons |
 | Speed | Increases the player's walking speed |
 
-As a caveat to Summoner classes, they do not gain a boost in damage due to them being able to summon many Pokemon at once.
+As a caveat to Summoner classes, they do not gain a boost in damage or defense due to them being able to summon many Pokemon at once. They will only gain HP and Speed Stat Buffs.
 
 ## Type Buffs
 Type Buffs will provide the player with special skills while active. However, they are currently unimplemented.
