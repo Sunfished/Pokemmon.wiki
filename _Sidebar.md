@@ -1,6 +1,11 @@
 * [Home](https://github.com/Sunfished/Pokemmon/wiki)
 * [Getting Started](https://github.com/Sunfished/Pokemmon/wiki/Getting-Started)
+
+### Lists
 * [List of Pokemon](https://github.com/Sunfished/Pokemmon/wiki/List-of-Pokemon)
+* [List of Evolutions](https://github.com/Sunfished/Pokemmon/wiki/List-of-Evolutions)
+* [List of Formes](https://github.com/Sunfished/Pokemmon/wiki/List-of-Formes)
+* [List of Items](https://github.com/Sunfished/Pokemmon/wiki/List-of-Items)
 
 ### Mechanics
 * [Pokemon Buffs](https://github.com/Sunfished/Pokemmon/wiki/Pokemon-Buffs)
