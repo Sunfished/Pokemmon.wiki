@@ -7,8 +7,11 @@ This is the most common requirement for evolving Pokemon. In this mod, Pokemon t
 
 | Candy Type | BST | Recipe |
 | --- | --- | --- |
-| Exp Candy XS | Less than 300 | Fallen Star + Iron/Lead Ore |
+| Exp Candy XS | <300 | Fallen Star + Iron/Lead Ore |
 | Exp Candy S | 300 - 399 | Fallen Star + Bone |
 | Exp Candy M | 400 - 499 | Fallen Star + Orichalcum/Palladium Ore |
 | Exp Candy L | 500 - 599 | Fallen Star + Chlorophyte Ore |
 | Exp Candy XL | 600+ | Fallen Star + Any Lunar Fragment |
+
+## Evolution Items
+Alongside Exp Candy, 
