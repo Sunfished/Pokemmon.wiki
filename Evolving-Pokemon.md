@@ -13,5 +13,7 @@ This is the most common requirement for evolving Pokemon. In this mod, Pokemon t
 | Exp Candy L | 500 - 599 | Fallen Star + Chlorophyte Ore |
 | Exp Candy XL | 600+ | Fallen Star + Any Lunar Fragment |
 
+For example, Caterpie evolves into Metapod when it reaches level 7. Because Metapod, the evolution, has less than 300 BST, Caterpie requires 7 Exp Candy XS. To evolve Metapod into Butterfree, Metapod requires Exp Candy S instead, since Butterfree has 395 BST.
+
 ## Evolution Items
 Pokemon can also utilize special items to evolve. These items are currently unimplemented, however. More info will be added once they are obtainable.
