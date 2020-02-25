@@ -4,9 +4,13 @@ When you first enter a world, you are given a special item called the **PremierB
 
 These Pokemon summons are special minions, which not only fight for you, but also provide all sorts of buffs. For more information on these buffs, check [here](https://github.com/Sunfished/Pokemmon/wiki/Pokemon-Buffs).
 
+## 1. Getting the Professor NPC
+
 Your first goal with the mod in a freshly made world is to try to unlock a special NPC called the Professor, a scientist that sells all sorts of important items related to this mod. He can be unlocked fairly early by **defeating King Slime**.
 
 Once the Professor moves in, you can buy any of the Starter Pokemon you wish! They are quite expensive compared to other Pokemon though, so be sure that you go with the one you want. Another item that the Professor sells is the **PokeBox**, an item similar to the PremierBox you started with. This box will give you a random base stage Pokemon, or in other words, a Pokemon who has not yet evolved, (and possibly not able to evolve). However, this box will **only** give you a Pokemon based on the bosses that have been defeated in the world, meaning that to get stronger Pokemon, you would need to defeat stronger bosses.
+
+## 2. Getting the Evolution Machine
 
 Now that you have your favorite Starter, (or whatever Pokemon you managed to get with the PokeBox), you might be wondering how you evolve this Pokemon. Evolving Pokemon in this mod is very simple: Just get the right **items** and bring it to the **Evolution Machine**. Items needed to evolve Pokemon vary intensely between the species of Pokemon, so look [here](https://github.com/Sunfished/Pokemmon/wiki/List-of-Pokemon) to see what items you need for your Pokemon. The Evolution Machine, on the other hand, is a special crafting station that is unlocked once the **Eye of Cthulhu is defeated**. The Professor will begin selling the Evolution Machine once the eye is defeated.
 
