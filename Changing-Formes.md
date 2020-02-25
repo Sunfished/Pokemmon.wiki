@@ -1,0 +1,1 @@
+Many Pokemon have the potential to change between formes, which can range from being purely cosmetic to altering its stats completely. Form changing is currently unimplemented.
