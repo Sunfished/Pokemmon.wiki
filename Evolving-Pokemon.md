@@ -7,11 +7,11 @@ This is the most common requirement for evolving Pokemon. In this mod, Pokemon t
 
 | Candy Type | BST | Recipe | Game Progression |
 | ------------ | ----------- | --- | --- |
-| Exp Candy XS | <300 | Fallen Star + Iron/Lead Ore | Right at the beginning |
-| Exp Candy S | 300 - 399 | Fallen Star + Bone | After Skeletron is defeated |
-| Exp Candy M | 400 - 499 | Fallen Star + Orichalcum/Palladium Ore | Right after entering Hardmode |
-| Exp Candy L | 500 - 599 | Fallen Star + Chlorophyte Ore | After all 3 Mechanical Bosses are defeated |
-| Exp Candy XL | 600+ | Fallen Star + Any Lunar Fragment | When a Celestial Tower is defeated (right before Moon Lord) |
+| Exp Candy XS | <300 | Fallen Star<br>Iron/Lead Ore | Right at the beginning<br>(mine for ores) |
+| Exp Candy S | 300 - 399 | Fallen Star<br>Bone | After Skeletron is defeated<br>(explore the Dungeon) |
+| Exp Candy M | 400 - 499 | Fallen Star<br>Orichalcum/Palladium Ore | Right after entering Hardmode<br>(mine for ores) |
+| Exp Candy L | 500 - 599 | Fallen Star<br>Chlorophyte Ore | After all 3 Mechanical Bosses are defeated<br>(mine for Chlorophyte) |
+| Exp Candy XL | 600+ | Fallen Star<br>Any Lunar Fragment | When a Celestial Tower is defeated<br>(right before Moon Lord) |
 
 For example, Caterpie evolves into Metapod when it reaches level 7. Because Metapod, the evolution, has less than 300 BST, Caterpie requires 7 Exp Candy XS. To evolve Metapod into Butterfree, Metapod requires Exp Candy S instead, since Butterfree has 395 BST.
 
