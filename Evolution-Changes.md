@@ -14,6 +14,7 @@ These are common to many Pokemon
 | Evolves in Galar | Use a Wishing Star |
 | Evolves if Male | Use a M Pheromone |
 | Evolves if Female | Use a F Pheromone |
+| Requires a Specific Move | Use a TM |
 
 ### Unique Evolution Changes
 These are unique to a single species
@@ -32,3 +33,6 @@ These are unique to a single species
 |Farfetch'd - Galar| Galarian Leek* -> Sirfetch'd|
 |Toxel| Thunder Stone -> Toxtricity Amped / Low Key<br>(Temporary Recipe)|
 |Milcery| Exp Candy M -> Alcremie<br>(Temporary Recipe)|
+
+### Other Changes
+Unlike the main series games, Pokemon can also revert to a previous form, using an Everstone.
