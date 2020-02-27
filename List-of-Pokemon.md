@@ -13,1272 +13,1272 @@ Use CTRL+F to easily find your Pokemon!
 
 | Name | HP Boost | Phys DMG | Phys Def | Magi DMG | Magi Def | Speed Boost |
 | ---- |:--------:|:--------:|:--------:|:--------:|:--------:|:-----------:|
-| Bulbasaur| +45<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Ivysaur| +60<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Venusaur| +80<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Venusaur<br>Mega| +80<br>HP| +2.0x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.4<br>Speed|
-| Charmander| +39<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Charmeleon| +58<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Charizard| +78<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Charizard<br>Mega X| +78<br>HP| +2.3x<br>Phys DMG| +11<br>PDef| +2.3x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Charizard<br>Mega Y| +78<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +2.6x<br>Magi DMG| +11<br>MDef| +0.5<br>Speed|
-| Charizard<br>Gigantamax| +78<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +2.6x<br>Magi DMG| +11<br>MDef| +0.5<br>Speed|
-| Squirtle| +44<br>HP| +1.5x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Wartortle| +59<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Blastoise| +79<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.9x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Blastoise<br>Mega| +79<br>HP| +2.0x<br>Phys DMG| +12<br>PDef| +2.4x<br>Magi DMG| +11<br>MDef| +0.4<br>Speed|
-| Caterpie| +45<br>HP| +1.3x<br>Phys DMG| +3<br>PDef| +1.2x<br>Magi DMG| +2<br>MDef| +0.2<br>Speed|
-| Metapod| +50<br>HP| +1.2x<br>Phys DMG| +5<br>PDef| +1.2x<br>Magi DMG| +2<br>MDef| +0.1<br>Speed|
-| Butterfree| +60<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Butterfree<br>Gigantamax| +60<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Weedle| +40<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.2x<br>Magi DMG| +2<br>MDef| +0.2<br>Speed|
-| Kakuna| +45<br>HP| +1.2x<br>Phys DMG| +5<br>PDef| +1.2x<br>Magi DMG| +2<br>MDef| +0.2<br>Speed|
-| Beedrill| +65<br>HP| +1.9x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Beedrill<br>Mega| +65<br>HP| +2.5x<br>Phys DMG| +4<br>PDef| +1.1x<br>Magi DMG| +8<br>MDef| +0.7<br>Speed|
-| Pidgey| +40<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Pidgeotto| +63<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Pidgeot| +83<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Pidgeot<br>Mega| +83<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +2.4x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Rattata| +30<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.2x<br>Magi DMG| +3<br>MDef| +0.4<br>Speed|
-| Rattata<br>Alola| +30<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.2x<br>Magi DMG| +3<br>MDef| +0.4<br>Speed|
-| Raticate| +55<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Raticate<br>Alola| +75<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Spearow| +40<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Fearow| +65<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Ekans| +30<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Arbok| +60<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Pikachu| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Cosplay| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Rock Star| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Belle| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Pop Star| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Ph. D| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Libre| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Original Cap| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Hoenn Cap| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Sinnoh Cap| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Unova Cap| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Kalos Cap| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Alola Cap| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Partner Cap| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pikachu<br>Partner| +45<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Pikachu<br>Gigantamax| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Raichu| +60<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Raichu<br>Alola| +60<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Sandshrew| +50<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +1.2x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Sandshrew<br>Alola| +50<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.1x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Sandslash| +75<br>HP| +2.0x<br>Phys DMG| +11<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Sandslash<br>Alola| +75<br>HP| +2.0x<br>Phys DMG| +12<br>PDef| +1.2x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Nidoran-F| +55<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Nidorina| +70<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Nidoqueen| +90<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Nidoran-M| +46<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Nidorino| +61<br>HP| +1.7x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Nidoking| +81<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Clefairy| +70<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Clefable| +95<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Vulpix| +38<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Vulpix<br>Alola| +38<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Ninetales| +73<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Ninetales<br>Alola| +73<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Jigglypuff| +115<br>HP| +1.4x<br>Phys DMG| +2<br>PDef| +1.4x<br>Magi DMG| +2<br>MDef| +0.1<br>Speed|
-| Wigglytuff| +140<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Zubat| +40<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.3x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Golbat| +75<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Oddish| +45<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Gloom| +60<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Vileplume| +75<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +2.1x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Paras| +35<br>HP| +1.7x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Parasect| +60<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Venonat| +60<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Venomoth| +70<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Diglett| +10<br>HP| +1.6x<br>Phys DMG| +2<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.5<br>Speed|
-| Diglett<br>Alola| +10<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.5<br>Speed|
-| Dugtrio| +35<br>HP| +2.0x<br>Phys DMG| +5<br>PDef| +1.5x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Dugtrio<br>Alola| +35<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Meowth| +40<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.5<br>Speed|
-| Meowth<br>Alola| +40<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.5<br>Speed|
-| Meowth<br>Galar| +50<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Meowth<br>Gigantamax| +40<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.5<br>Speed|
-| Persian| +65<br>HP| +1.7x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Persian<br>Alola| +65<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Psyduck| +50<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Golduck| +80<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Mankey| +40<br>HP| +1.8x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Primeape| +65<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Growlithe| +55<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Arcanine| +90<br>HP| +2.1x<br>Phys DMG| +8<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Poliwag| +40<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.5<br>Speed|
-| Poliwhirl| +65<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Poliwrath| +90<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.7x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Abra| +25<br>HP| +1.2x<br>Phys DMG| +1<br>PDef| +2.0x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Kadabra| +40<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +2.2x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Alakazam| +55<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +2.4x<br>Magi DMG| +9<br>MDef| +0.6<br>Speed|
-| Alakazam<br>Mega| +55<br>HP| +1.5x<br>Phys DMG| +6<br>PDef| +2.8x<br>Magi DMG| +10<br>MDef| +0.8<br>Speed|
-| Machop| +70<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Machoke| +80<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Machamp| +90<br>HP| +2.3x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Machamp<br>Gigantamax| +90<br>HP| +2.3x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Bellsprout| +50<br>HP| +1.8x<br>Phys DMG| +3<br>PDef| +1.7x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Weepinbell| +65<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Victreebel| +80<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Tentacool| +40<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.5x<br>Magi DMG| +10<br>MDef| +0.3<br>Speed|
-| Tentacruel| +80<br>HP| +1.7x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +12<br>MDef| +0.5<br>Speed|
-| Geodude| +40<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Geodude<br>Alola| +40<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Graveler| +55<br>HP| +1.9x<br>Phys DMG| +11<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Graveler<br>Alola| +55<br>HP| +1.9x<br>Phys DMG| +11<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Golem| +80<br>HP| +2.2x<br>Phys DMG| +13<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Golem<br>Alola| +80<br>HP| +2.2x<br>Phys DMG| +13<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Ponyta| +50<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Ponyta<br>Galar| +50<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Rapidash| +65<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Rapidash<br>Galar| +65<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Slowpoke| +90<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Slowbro| +95<br>HP| +1.8x<br>Phys DMG| +11<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Slowbro<br>Mega| +95<br>HP| +1.8x<br>Phys DMG| +18<br>PDef| +2.3x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Magnemite| +25<br>HP| +1.4x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Magneton| +50<br>HP| +1.6x<br>Phys DMG| +9<br>PDef| +2.2x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Farfetch'd| +52<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Farfetch'd<br>Galar| +52<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Doduo| +35<br>HP| +1.9x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.4<br>Speed|
-| Dodrio| +60<br>HP| +2.1x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Seel| +65<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Dewgong| +90<br>HP| +1.7x<br>Phys DMG| +8<br>PDef| +1.7x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Grimer| +80<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Grimer<br>Alola| +80<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Muk| +105<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +10<br>MDef| +0.2<br>Speed|
-| Muk<br>Alola| +105<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +10<br>MDef| +0.2<br>Speed|
-| Shellder| +30<br>HP| +1.6x<br>Phys DMG| +10<br>PDef| +1.4x<br>Magi DMG| +2<br>MDef| +0.2<br>Speed|
-| Cloyster| +50<br>HP| +1.9x<br>Phys DMG| +18<br>PDef| +1.9x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Gastly| +30<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +2.0x<br>Magi DMG| +3<br>MDef| +0.4<br>Speed|
-| Haunter| +45<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +2.1x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Gengar| +60<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.3x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Gengar<br>Mega| +60<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +2.7x<br>Magi DMG| +9<br>MDef| +0.7<br>Speed|
-| Onix| +35<br>HP| +1.4x<br>Phys DMG| +16<br>PDef| +1.3x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Drowzee| +60<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Hypno| +85<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Krabby| +30<br>HP| +2.0x<br>Phys DMG| +9<br>PDef| +1.2x<br>Magi DMG| +2<br>MDef| +0.2<br>Speed|
-| Kingler| +55<br>HP| +2.3x<br>Phys DMG| +11<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Kingler<br>Gigantamax| +55<br>HP| +2.3x<br>Phys DMG| +11<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Voltorb| +40<br>HP| +1.3x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Electrode| +60<br>HP| +1.5x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.8<br>Speed|
-| Exeggcute| +60<br>HP| +1.4x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Exeggutor| +95<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +2.2x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Exeggutor<br>Alola| +95<br>HP| +2.0x<br>Phys DMG| +8<br>PDef| +2.2x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Cubone| +50<br>HP| +1.5x<br>Phys DMG| +9<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Marowak| +60<br>HP| +1.8x<br>Phys DMG| +11<br>PDef| +1.5x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Marowak<br>Alola| +60<br>HP| +1.8x<br>Phys DMG| +11<br>PDef| +1.5x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Hitmonlee| +50<br>HP| +2.2x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +11<br>MDef| +0.4<br>Speed|
-| Hitmonchan| +50<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +11<br>MDef| +0.4<br>Speed|
-| Lickitung| +90<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.1<br>Speed|
-| Koffing| +40<br>HP| +1.6x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Weezing| +65<br>HP| +1.9x<br>Phys DMG| +12<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Weezing<br>Galar| +65<br>HP| +1.9x<br>Phys DMG| +12<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Rhyhorn| +80<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Rhydon| +105<br>HP| +2.3x<br>Phys DMG| +12<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Chansey| +250<br>HP| +1.1x<br>Phys DMG| +0<br>PDef| +1.4x<br>Magi DMG| +10<br>MDef| +0.2<br>Speed|
-| Tangela| +65<br>HP| +1.6x<br>Phys DMG| +11<br>PDef| +2.0x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Kangaskhan| +105<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.4x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Kangaskhan<br>Mega| +105<br>HP| +2.2x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Horsea| +30<br>HP| +1.4x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +2<br>MDef| +0.3<br>Speed|
-| Seadra| +55<br>HP| +1.6x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Goldeen| +45<br>HP| +1.7x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Seaking| +80<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Staryu| +30<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Starmie| +60<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Mr. Mime| +40<br>HP| +1.4x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +12<br>MDef| +0.5<br>Speed|
-| Mr. Mime<br>Galar| +50<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Scyther| +70<br>HP| +2.1x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Jynx| +65<br>HP| +1.5x<br>Phys DMG| +3<br>PDef| +2.1x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Electabuzz| +65<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Magmar| +65<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Pinsir| +65<br>HP| +2.2x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Pinsir<br>Mega| +65<br>HP| +2.5x<br>Phys DMG| +12<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Tauros| +75<br>HP| +2.0x<br>Phys DMG| +9<br>PDef| +1.4x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Magikarp| +20<br>HP| +1.1x<br>Phys DMG| +5<br>PDef| +1.1x<br>Magi DMG| +2<br>MDef| +0.4<br>Speed|
-| Gyarados| +95<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Gyarados<br>Mega| +95<br>HP| +2.5x<br>Phys DMG| +10<br>PDef| +1.7x<br>Magi DMG| +13<br>MDef| +0.4<br>Speed|
-| Lapras| +130<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Lapras<br>Gigantamax| +130<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Ditto| +48<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Eevee| +55<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Eevee<br>Partner| +65<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Eevee<br>Gigantamax| +55<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Vaporeon| +130<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Jolteon| +65<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +9<br>MDef| +0.7<br>Speed|
-| Flareon| +65<br>HP| +2.3x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Porygon| +65<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Omanyte| +35<br>HP| +1.4x<br>Phys DMG| +10<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Omastar| +70<br>HP| +1.6x<br>Phys DMG| +12<br>PDef| +2.1x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Kabuto| +30<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Kabutops| +60<br>HP| +2.1x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Aerodactyl| +80<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.7<br>Speed|
-| Aerodactyl<br>Mega| +80<br>HP| +2.4x<br>Phys DMG| +8<br>PDef| +1.7x<br>Magi DMG| +9<br>MDef| +0.8<br>Speed|
-| Snorlax| +160<br>HP| +2.1x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +11<br>MDef| +0.1<br>Speed|
-| Snorlax<br>Gigantamax| +160<br>HP| +2.1x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +11<br>MDef| +0.1<br>Speed|
-| Articuno| +90<br>HP| +1.9x<br>Phys DMG| +10<br>PDef| +1.9x<br>Magi DMG| +12<br>MDef| +0.4<br>Speed|
-| Zapdos| +90<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Moltres| +90<br>HP| +2.0x<br>Phys DMG| +9<br>PDef| +2.2x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Dratini| +41<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Dragonair| +61<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Dragonite| +91<br>HP| +2.3x<br>Phys DMG| +9<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Mewtwo| +106<br>HP| +2.1x<br>Phys DMG| +9<br>PDef| +2.5x<br>Magi DMG| +9<br>MDef| +0.7<br>Speed|
-| Mewtwo<br>Mega X| +106<br>HP| +2.9x<br>Phys DMG| +10<br>PDef| +2.5x<br>Magi DMG| +10<br>MDef| +0.7<br>Speed|
-| Mewtwo<br>Mega Y| +106<br>HP| +2.5x<br>Phys DMG| +7<br>PDef| +2.9x<br>Magi DMG| +12<br>MDef| +0.7<br>Speed|
-| Mew| +100<br>HP| +2.0x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Chikorita| +45<br>HP| +1.5x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Bayleef| +60<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Meganium| +80<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.8x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Cyndaquil| +39<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Quilava| +58<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Typhlosion| +78<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Totodile| +50<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Croconaw| +65<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Feraligatr| +85<br>HP| +2.0x<br>Phys DMG| +10<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Sentret| +35<br>HP| +1.5x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Furret| +85<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Hoothoot| +60<br>HP| +1.3x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Noctowl| +100<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Ledyba| +40<br>HP| +1.2x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Ledian| +55<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +11<br>MDef| +0.4<br>Speed|
-| Spinarak| +40<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Ariados| +70<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Crobat| +85<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.7<br>Speed|
-| Chinchou| +75<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Lanturn| +125<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Pichu| +20<br>HP| +1.4x<br>Phys DMG| +1<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Pichu<br>Spiky-Eared| +20<br>HP| +1.4x<br>Phys DMG| +1<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Cleffa| +50<br>HP| +1.2x<br>Phys DMG| +2<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Igglybuff| +90<br>HP| +1.3x<br>Phys DMG| +1<br>PDef| +1.4x<br>Magi DMG| +2<br>MDef| +0.1<br>Speed|
-| Togepi| +35<br>HP| +1.2x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Togetic| +55<br>HP| +1.4x<br>Phys DMG| +8<br>PDef| +1.8x<br>Magi DMG| +10<br>MDef| +0.2<br>Speed|
-| Natu| +40<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Xatu| +65<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Mareep| +55<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Flaaffy| +70<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Ampharos| +90<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +2.1x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Ampharos<br>Mega| +90<br>HP| +1.9x<br>Phys DMG| +10<br>PDef| +2.6x<br>Magi DMG| +11<br>MDef| +0.2<br>Speed|
-| Bellossom| +75<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +10<br>MDef| +0.2<br>Speed|
-| Marill| +70<br>HP| +1.2x<br>Phys DMG| +5<br>PDef| +1.2x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Azumarill| +100<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +1.5x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Sudowoodo| +70<br>HP| +2.0x<br>Phys DMG| +11<br>PDef| +1.3x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Politoed| +90<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +10<br>MDef| +0.3<br>Speed|
-| Hoppip| +35<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Skiploom| +55<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Jumpluff| +75<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.6<br>Speed|
-| Aipom| +55<br>HP| +1.7x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Sunkern| +30<br>HP| +1.3x<br>Phys DMG| +3<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Sunflora| +75<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Yanma| +65<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.8x<br>Magi DMG| +4<br>MDef| +0.5<br>Speed|
-| Wooper| +55<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.2x<br>Magi DMG| +2<br>MDef| +0.1<br>Speed|
-| Quagsire| +95<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Espeon| +65<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.3x<br>Magi DMG| +9<br>MDef| +0.6<br>Speed|
-| Umbreon| +95<br>HP| +1.6x<br>Phys DMG| +11<br>PDef| +1.6x<br>Magi DMG| +13<br>MDef| +0.3<br>Speed|
-| Murkrow| +60<br>HP| +1.9x<br>Phys DMG| +4<br>PDef| +1.9x<br>Magi DMG| +4<br>MDef| +0.5<br>Speed|
-| Slowking| +95<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +2.0x<br>Magi DMG| +11<br>MDef| +0.1<br>Speed|
-| Misdreavus| +60<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Unown<br>A| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>B| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>C| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>D| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>E| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>F| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>G| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>H| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>I| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>J| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>K| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>L| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>M| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>N| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>O| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>P| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>Q| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>R| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>S| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>T| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>U| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>V| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>W| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>X| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>Y| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>Z| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>!| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Unown<br>?| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Wobbuffet| +190<br>HP| +1.3x<br>Phys DMG| +5<br>PDef| +1.3x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Girafarig| +70<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Pineco| +50<br>HP| +1.6x<br>Phys DMG| +9<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Forretress| +75<br>HP| +1.9x<br>Phys DMG| +14<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Dunsparce| +100<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Gligar| +65<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Steelix| +75<br>HP| +1.9x<br>Phys DMG| +20<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Steelix<br>Mega| +75<br>HP| +2.2x<br>Phys DMG| +23<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.1<br>Speed|
-| Snubbull| +60<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Granbull| +90<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Qwilfish| +65<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Scizor| +70<br>HP| +2.3x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Scizor<br>Mega| +70<br>HP| +2.5x<br>Phys DMG| +14<br>PDef| +1.6x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Shuckle| +20<br>HP| +1.1x<br>Phys DMG| +23<br>PDef| +1.1x<br>Magi DMG| +23<br>MDef| +0.0<br>Speed|
-| Heracross| +80<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Heracross<br>Mega| +80<br>HP| +2.9x<br>Phys DMG| +11<br>PDef| +1.4x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Sneasel| +55<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Teddiursa| +60<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Ursaring| +90<br>HP| +2.3x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Slugma| +40<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Magcargo| +60<br>HP| +1.5x<br>Phys DMG| +12<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Swinub| +50<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Piloswine| +100<br>HP| +2.0x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Corsola| +65<br>HP| +1.6x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Corsola<br>Galar| +60<br>HP| +1.6x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +10<br>MDef| +0.1<br>Speed|
-| Remoraid| +35<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Octillery| +75<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Delibird| +45<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Mantine| +85<br>HP| +1.4x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +14<br>MDef| +0.3<br>Speed|
-| Skarmory| +65<br>HP| +1.8x<br>Phys DMG| +14<br>PDef| +1.4x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Houndour| +45<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.8x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Houndoom| +75<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +2.1x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Houndoom<br>Mega| +75<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +2.4x<br>Magi DMG| +9<br>MDef| +0.6<br>Speed|
-| Kingdra| +75<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Phanpy| +90<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Donphan| +90<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Porygon2| +85<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +2.0x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Stantler| +73<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Smeargle| +55<br>HP| +1.2x<br>Phys DMG| +3<br>PDef| +1.2x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Tyrogue| +35<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Hitmontop| +50<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.4x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Smoochum| +45<br>HP| +1.3x<br>Phys DMG| +1<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Elekid| +45<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Magby| +45<br>HP| +1.8x<br>Phys DMG| +3<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Miltank| +95<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.4x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Blissey| +255<br>HP| +1.1x<br>Phys DMG| +1<br>PDef| +1.8x<br>Magi DMG| +13<br>MDef| +0.3<br>Speed|
-| Raikou| +90<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +10<br>MDef| +0.6<br>Speed|
-| Entei| +115<br>HP| +2.1x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Suicune| +100<br>HP| +1.8x<br>Phys DMG| +11<br>PDef| +1.9x<br>Magi DMG| +11<br>MDef| +0.4<br>Speed|
-| Larvitar| +50<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Pupitar| +70<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Tyranitar| +100<br>HP| +2.3x<br>Phys DMG| +11<br>PDef| +1.9x<br>Magi DMG| +10<br>MDef| +0.3<br>Speed|
-| Tyranitar<br>Mega| +100<br>HP| +2.6x<br>Phys DMG| +15<br>PDef| +1.9x<br>Magi DMG| +12<br>MDef| +0.4<br>Speed|
-| Lugia| +106<br>HP| +1.9x<br>Phys DMG| +13<br>PDef| +1.9x<br>Magi DMG| +15<br>MDef| +0.6<br>Speed|
-| Ho-oh| +106<br>HP| +2.3x<br>Phys DMG| +9<br>PDef| +2.1x<br>Magi DMG| +15<br>MDef| +0.5<br>Speed|
-| Celebi| +100<br>HP| +2.0x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Treecko| +40<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Grovyle| +50<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Sceptile| +70<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Sceptile<br>Mega| +70<br>HP| +2.1x<br>Phys DMG| +7<br>PDef| +2.5x<br>Magi DMG| +8<br>MDef| +0.7<br>Speed|
-| Torchic| +45<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Combusken| +60<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Blaziken| +80<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Blaziken<br>Mega| +80<br>HP| +2.6x<br>Phys DMG| +8<br>PDef| +2.3x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Mudkip| +50<br>HP| +1.7x<br>Phys DMG| +5<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Marshtomp| +70<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Swampert| +100<br>HP| +2.1x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Swampert<br>Mega| +100<br>HP| +2.5x<br>Phys DMG| +11<br>PDef| +1.9x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Poochyena| +35<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Mightyena| +70<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Zigzagoon| +38<br>HP| +1.3x<br>Phys DMG| +4<br>PDef| +1.3x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Zigzagoon<br>Galar| +38<br>HP| +1.3x<br>Phys DMG| +4<br>PDef| +1.3x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Linoone| +78<br>HP| +1.7x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Linoone<br>Galar| +78<br>HP| +1.7x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Wurmple| +45<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.2x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Silcoon| +50<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.2x<br>Magi DMG| +2<br>MDef| +0.1<br>Speed|
-| Beautifly| +60<br>HP| +1.7x<br>Phys DMG| +5<br>PDef| +2.0x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Cascoon| +50<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.2x<br>Magi DMG| +2<br>MDef| +0.1<br>Speed|
-| Dustox| +60<br>HP| +1.5x<br>Phys DMG| +7<br>PDef| +1.5x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Lotad| +40<br>HP| +1.3x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Lombre| +60<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Ludicolo| +80<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +10<br>MDef| +0.3<br>Speed|
-| Seedot| +40<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Nuzleaf| +70<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Shiftry| +90<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Taillow| +40<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.4<br>Speed|
-| Swellow| +60<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +5<br>MDef| +0.6<br>Speed|
-| Wingull| +40<br>HP| +1.3x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +3<br>MDef| +0.4<br>Speed|
-| Pelipper| +60<br>HP| +1.5x<br>Phys DMG| +10<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Ralts| +28<br>HP| +1.2x<br>Phys DMG| +2<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Kirlia| +38<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Gardevoir| +68<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.2x<br>Magi DMG| +11<br>MDef| +0.4<br>Speed|
-| Gardevoir<br>Mega| +68<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +2.6x<br>Magi DMG| +13<br>MDef| +0.5<br>Speed|
-| Surskit| +40<br>HP| +1.3x<br>Phys DMG| +3<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Masquerain| +70<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Shroomish| +60<br>HP| +1.4x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Breloom| +60<br>HP| +2.3x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Slakoth| +60<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Vigoroth| +80<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Slaking| +150<br>HP| +2.6x<br>Phys DMG| +10<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Nincada| +31<br>HP| +1.4x<br>Phys DMG| +9<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Ninjask| +61<br>HP| +1.9x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.8<br>Speed|
-| Shedinja| +1<br>HP| +1.9x<br>Phys DMG| +4<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Whismur| +64<br>HP| +1.5x<br>Phys DMG| +2<br>PDef| +1.5x<br>Magi DMG| +2<br>MDef| +0.1<br>Speed|
-| Loudred| +84<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Exploud| +104<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Makuhita| +72<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.2x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Hariyama| +144<br>HP| +2.2x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Azurill| +50<br>HP| +1.2x<br>Phys DMG| +4<br>PDef| +1.2x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Nosepass| +30<br>HP| +1.4x<br>Phys DMG| +13<br>PDef| +1.4x<br>Magi DMG| +9<br>MDef| +0.1<br>Speed|
-| Skitty| +50<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Delcatty| +70<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Sableye| +50<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Sableye<br>Mega| +50<br>HP| +1.9x<br>Phys DMG| +12<br>PDef| +1.9x<br>Magi DMG| +11<br>MDef| +0.1<br>Speed|
-| Mawile| +50<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Mawile<br>Mega| +50<br>HP| +2.0x<br>Phys DMG| +12<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Aron| +50<br>HP| +1.7x<br>Phys DMG| +10<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Lairon| +60<br>HP| +1.9x<br>Phys DMG| +14<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Aggron| +70<br>HP| +2.1x<br>Phys DMG| +18<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Aggron<br>Mega| +70<br>HP| +2.4x<br>Phys DMG| +23<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Meditite| +30<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Medicham| +60<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Medicham<br>Mega| +60<br>HP| +2.0x<br>Phys DMG| +8<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Electrike| +40<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Manectric| +70<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Manectric<br>Mega| +70<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +2.4x<br>Magi DMG| +8<br>MDef| +0.7<br>Speed|
-| Plusle| +60<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Minun| +60<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Volbeat| +65<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.5x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Illumise| +65<br>HP| +1.5x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Roselia| +50<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Gulpin| +70<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Swalot| +100<br>HP| +1.7x<br>Phys DMG| +8<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Carvanha| +45<br>HP| +1.9x<br>Phys DMG| +2<br>PDef| +1.6x<br>Magi DMG| +2<br>MDef| +0.3<br>Speed|
-| Sharpedo| +70<br>HP| +2.2x<br>Phys DMG| +4<br>PDef| +1.9x<br>Magi DMG| +4<br>MDef| +0.5<br>Speed|
-| Sharpedo<br>Mega| +70<br>HP| +2.4x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Wailmer| +130<br>HP| +1.7x<br>Phys DMG| +3<br>PDef| +1.7x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Wailord| +170<br>HP| +1.9x<br>Phys DMG| +4<br>PDef| +1.9x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Numel| +60<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Camerupt| +70<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Camerupt<br>Mega| +70<br>HP| +2.2x<br>Phys DMG| +10<br>PDef| +2.5x<br>Magi DMG| +10<br>MDef| +0.1<br>Speed|
-| Torkoal| +70<br>HP| +1.9x<br>Phys DMG| +14<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.1<br>Speed|
-| Spoink| +60<br>HP| +1.2x<br>Phys DMG| +3<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Grumpig| +80<br>HP| +1.4x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +11<br>MDef| +0.4<br>Speed|
-| Spinda| +60<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Trapinch| +45<br>HP| +2.0x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Vibrava| +50<br>HP| +1.7x<br>Phys DMG| +5<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Flygon| +80<br>HP| +2.0x<br>Phys DMG| +8<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Cacnea| +50<br>HP| +1.9x<br>Phys DMG| +4<br>PDef| +1.9x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Cacturne| +70<br>HP| +2.1x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Swablu| +45<br>HP| +1.4x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Altaria| +75<br>HP| +1.7x<br>Phys DMG| +9<br>PDef| +1.7x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Altaria<br>Mega| +75<br>HP| +2.1x<br>Phys DMG| +11<br>PDef| +2.1x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Zangoose| +73<br>HP| +2.1x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Seviper| +73<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Lunatone| +90<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Solrock| +90<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Barboach| +50<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Whiscash| +110<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Corphish| +43<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Crawdaunt| +63<br>HP| +2.2x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Baltoy| +40<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Claydol| +60<br>HP| +1.7x<br>Phys DMG| +10<br>PDef| +1.7x<br>Magi DMG| +12<br>MDef| +0.4<br>Speed|
-| Lileep| +66<br>HP| +1.4x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Cradily| +86<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.8x<br>Magi DMG| +10<br>MDef| +0.2<br>Speed|
-| Anorith| +45<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Armaldo| +75<br>HP| +2.2x<br>Phys DMG| +10<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Feebas| +20<br>HP| +1.1x<br>Phys DMG| +2<br>PDef| +1.1x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Milotic| +95<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +12<br>MDef| +0.4<br>Speed|
-| Castform| +70<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Castform<br>Sunny| +70<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Castform<br>Rainy| +70<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Castform<br>Snowy| +70<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Kecleon| +60<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +12<br>MDef| +0.2<br>Speed|
-| Shuppet| +44<br>HP| +1.8x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Banette| +64<br>HP| +2.1x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Banette<br>Mega| +64<br>HP| +2.6x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Duskull| +20<br>HP| +1.4x<br>Phys DMG| +9<br>PDef| +1.3x<br>Magi DMG| +9<br>MDef| +0.1<br>Speed|
-| Dusclops| +40<br>HP| +1.7x<br>Phys DMG| +13<br>PDef| +1.6x<br>Magi DMG| +13<br>MDef| +0.1<br>Speed|
-| Tropius| +99<br>HP| +1.7x<br>Phys DMG| +8<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Chimecho| +75<br>HP| +1.5x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Absol| +65<br>HP| +2.3x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Absol<br>Mega| +65<br>HP| +2.5x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Wynaut| +95<br>HP| +1.2x<br>Phys DMG| +4<br>PDef| +1.2x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Snorunt| +50<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Glalie| +80<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Glalie<br>Mega| +80<br>HP| +2.2x<br>Phys DMG| +8<br>PDef| +2.2x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Spheal| +70<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Sealeo| +90<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Walrein| +110<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Clamperl| +35<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Huntail| +55<br>HP| +2.0x<br>Phys DMG| +10<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Gorebyss| +55<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +2.1x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Relicanth| +100<br>HP| +1.9x<br>Phys DMG| +13<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Luvdisc| +43<br>HP| +1.3x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Bagon| +45<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Shelgon| +65<br>HP| +1.9x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Salamence| +95<br>HP| +2.4x<br>Phys DMG| +8<br>PDef| +2.1x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Salamence<br>Mega| +95<br>HP| +2.5x<br>Phys DMG| +13<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.6<br>Speed|
-| Beldum| +40<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Metang| +60<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Metagross| +80<br>HP| +2.4x<br>Phys DMG| +13<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Metagross<br>Mega| +80<br>HP| +2.5x<br>Phys DMG| +15<br>PDef| +2.0x<br>Magi DMG| +11<br>MDef| +0.6<br>Speed|
-| Regirock| +80<br>HP| +2.0x<br>Phys DMG| +20<br>PDef| +1.5x<br>Magi DMG| +10<br>MDef| +0.2<br>Speed|
-| Regice| +80<br>HP| +1.5x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +20<br>MDef| +0.2<br>Speed|
-| Registeel| +80<br>HP| +1.8x<br>Phys DMG| +15<br>PDef| +1.8x<br>Magi DMG| +15<br>MDef| +0.2<br>Speed|
-| Latias| +80<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +2.1x<br>Magi DMG| +13<br>MDef| +0.6<br>Speed|
-| Latias<br>Mega| +80<br>HP| +2.0x<br>Phys DMG| +12<br>PDef| +2.4x<br>Magi DMG| +15<br>MDef| +0.6<br>Speed|
-| Latios| +80<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +2.3x<br>Magi DMG| +11<br>MDef| +0.6<br>Speed|
-| Latios<br>Mega| +80<br>HP| +2.3x<br>Phys DMG| +10<br>PDef| +2.6x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Kyogre| +100<br>HP| +2.0x<br>Phys DMG| +9<br>PDef| +2.5x<br>Magi DMG| +14<br>MDef| +0.5<br>Speed|
-| Kyogre<br>Primal| +100<br>HP| +2.5x<br>Phys DMG| +9<br>PDef| +2.8x<br>Magi DMG| +16<br>MDef| +0.5<br>Speed|
-| Groudon| +100<br>HP| +2.5x<br>Phys DMG| +14<br>PDef| +2.0x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Groudon<br>Primal| +100<br>HP| +2.8x<br>Phys DMG| +16<br>PDef| +2.5x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Rayquaza| +105<br>HP| +2.5x<br>Phys DMG| +9<br>PDef| +2.5x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Rayquaza<br>Mega| +105<br>HP| +2.8x<br>Phys DMG| +10<br>PDef| +2.8x<br>Magi DMG| +10<br>MDef| +0.6<br>Speed|
-| Jirachi| +100<br>HP| +2.0x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Deoxys| +50<br>HP| +2.5x<br>Phys DMG| +5<br>PDef| +2.5x<br>Magi DMG| +5<br>MDef| +0.8<br>Speed|
-| Deoxys<br>Attack| +50<br>HP| +2.8x<br>Phys DMG| +2<br>PDef| +2.8x<br>Magi DMG| +2<br>MDef| +0.8<br>Speed|
-| Deoxys<br>Defense| +50<br>HP| +1.7x<br>Phys DMG| +16<br>PDef| +1.7x<br>Magi DMG| +16<br>MDef| +0.5<br>Speed|
-| Deoxys<br>Speed| +50<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.9<br>Speed|
-| Turtwig| +55<br>HP| +1.7x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Grotle| +75<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Torterra| +95<br>HP| +2.1x<br>Phys DMG| +10<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Chimchar| +44<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Monferno| +64<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Infernape| +76<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Piplup| +53<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Prinplup| +64<br>HP| +1.7x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Empoleon| +84<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +2.1x<br>Magi DMG| +10<br>MDef| +0.3<br>Speed|
-| Starly| +40<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Staravia| +55<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Staraptor| +85<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Bidoof| +59<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Bibarel| +79<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Kricketot| +37<br>HP| +1.2x<br>Phys DMG| +4<br>PDef| +1.2x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Kricketune| +77<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Shinx| +45<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Luxio| +60<br>HP| +1.9x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Luxray| +80<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Budew| +40<br>HP| +1.3x<br>Phys DMG| +3<br>PDef| +1.5x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Roserade| +60<br>HP| +1.7x<br>Phys DMG| +6<br>PDef| +2.2x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Cranidos| +67<br>HP| +2.2x<br>Phys DMG| +4<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Rampardos| +97<br>HP| +2.6x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Shieldon| +30<br>HP| +1.4x<br>Phys DMG| +11<br>PDef| +1.4x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Bastiodon| +60<br>HP| +1.5x<br>Phys DMG| +16<br>PDef| +1.5x<br>Magi DMG| +13<br>MDef| +0.1<br>Speed|
-| Burmy<br>Plant Cloak| +40<br>HP| +1.3x<br>Phys DMG| +4<br>PDef| +1.3x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Burmy<br>Sandy Cloak| +40<br>HP| +1.3x<br>Phys DMG| +4<br>PDef| +1.3x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Burmy<br>Trash Cloak| +40<br>HP| +1.3x<br>Phys DMG| +4<br>PDef| +1.3x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Wormadam<br>Plant Cloak| +60<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +1.8x<br>Magi DMG| +10<br>MDef| +0.2<br>Speed|
-| Wormadam<br>Sandy Cloak| +60<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Wormadam<br>Trash Cloak| +60<br>HP| +1.7x<br>Phys DMG| +9<br>PDef| +1.7x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Mothim| +70<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Combee| +30<br>HP| +1.3x<br>Phys DMG| +4<br>PDef| +1.3x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Vespiquen| +70<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.8x<br>Magi DMG| +10<br>MDef| +0.2<br>Speed|
-| Pachirisu| +60<br>HP| +1.4x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Buizel| +55<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +3<br>MDef| +0.4<br>Speed|
-| Floatzel| +85<br>HP| +2.0x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.6<br>Speed|
-| Cherubi| +45<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Cherrim<br>Overcast| +70<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Cherrim<br>Sunshine| +70<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Shellos<br>West Sea| +76<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Shellos<br>East Sea| +76<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Gastrodon<br>West Sea| +111<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Gastrodon<br>East Sea| +111<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Ambipom| +75<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Drifloon| +90<br>HP| +1.5x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Drifblim| +150<br>HP| +1.8x<br>Phys DMG| +4<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Buneary| +55<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Lopunny| +65<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +1.5x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Lopunny<br>Mega| +65<br>HP| +2.4x<br>Phys DMG| +9<br>PDef| +1.5x<br>Magi DMG| +9<br>MDef| +0.7<br>Speed|
-| Mismagius| +60<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Honchkrow| +100<br>HP| +2.2x<br>Phys DMG| +5<br>PDef| +2.0x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Glameow| +49<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.4<br>Speed|
-| Purugly| +71<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.6<br>Speed|
-| Chingling| +45<br>HP| +1.3x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Stunky| +63<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Skuntank| +103<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.7x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Bronzor| +57<br>HP| +1.2x<br>Phys DMG| +8<br>PDef| +1.2x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Bronzong| +67<br>HP| +1.9x<br>Phys DMG| +11<br>PDef| +1.8x<br>Magi DMG| +11<br>MDef| +0.2<br>Speed|
-| Bonsly| +50<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.1x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Mime Jr.| +20<br>HP| +1.2x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Happiny| +100<br>HP| +1.1x<br>Phys DMG| +0<br>PDef| +1.1x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Chatot| +76<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.9x<br>Magi DMG| +4<br>MDef| +0.5<br>Speed|
-| Spiritomb| +50<br>HP| +1.9x<br>Phys DMG| +10<br>PDef| +1.9x<br>Magi DMG| +10<br>MDef| +0.2<br>Speed|
-| Gible| +58<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Gabite| +68<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Garchomp| +108<br>HP| +2.3x<br>Phys DMG| +9<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Garchomp<br>Mega| +108<br>HP| +2.7x<br>Phys DMG| +11<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Munchlax| +135<br>HP| +1.9x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +8<br>MDef| +0.0<br>Speed|
-| Riolu| +40<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Lucario| +70<br>HP| +2.1x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Lucario<br>Mega| +70<br>HP| +2.5x<br>Phys DMG| +8<br>PDef| +2.4x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Hippopotas| +68<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Hippowdon| +108<br>HP| +2.1x<br>Phys DMG| +11<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Skorupi| +40<br>HP| +1.5x<br>Phys DMG| +9<br>PDef| +1.3x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Drapion| +70<br>HP| +1.9x<br>Phys DMG| +11<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Croagunk| +48<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Toxicroak| +83<br>HP| +2.1x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Carnivine| +74<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Finneon| +49<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Lumineon| +69<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Mantyke| +45<br>HP| +1.2x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +12<br>MDef| +0.2<br>Speed|
-| Snover| +60<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Abomasnow| +90<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Abomasnow<br>Mega| +90<br>HP| +2.3x<br>Phys DMG| +10<br>PDef| +2.3x<br>Magi DMG| +10<br>MDef| +0.1<br>Speed|
-| Weavile| +70<br>HP| +2.2x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Magnezone| +70<br>HP| +1.7x<br>Phys DMG| +11<br>PDef| +2.3x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Lickilicky| +110<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Rhyperior| +115<br>HP| +2.4x<br>Phys DMG| +13<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Tangrowth| +100<br>HP| +2.0x<br>Phys DMG| +12<br>PDef| +2.1x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Electivire| +75<br>HP| +2.2x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Magmortar| +75<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Togekiss| +85<br>HP| +1.5x<br>Phys DMG| +9<br>PDef| +2.2x<br>Magi DMG| +11<br>MDef| +0.4<br>Speed|
-| Yanmega| +86<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +2.2x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Leafeon| +65<br>HP| +2.1x<br>Phys DMG| +13<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Glaceon| +65<br>HP| +1.6x<br>Phys DMG| +11<br>PDef| +2.3x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Gliscor| +75<br>HP| +1.9x<br>Phys DMG| +12<br>PDef| +1.4x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Mamoswine| +110<br>HP| +2.3x<br>Phys DMG| +8<br>PDef| +1.7x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Porygon-Z| +85<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +2.4x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Gallade| +68<br>HP| +2.2x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +11<br>MDef| +0.4<br>Speed|
-| Gallade<br>Mega| +68<br>HP| +2.6x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +11<br>MDef| +0.6<br>Speed|
-| Probopass| +60<br>HP| +1.6x<br>Phys DMG| +14<br>PDef| +1.8x<br>Magi DMG| +15<br>MDef| +0.2<br>Speed|
-| Dusknoir| +45<br>HP| +2.0x<br>Phys DMG| +13<br>PDef| +1.6x<br>Magi DMG| +13<br>MDef| +0.2<br>Speed|
-| Froslass| +70<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Rotom| +50<br>HP| +1.5x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Rotom<br>Heat| +50<br>HP| +1.6x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Rotom<br>Wash| +50<br>HP| +1.6x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Rotom<br>Frost| +50<br>HP| +1.6x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Rotom<br>Fan| +50<br>HP| +1.6x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Rotom<br>Mow| +50<br>HP| +1.6x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Uxie| +75<br>HP| +1.8x<br>Phys DMG| +13<br>PDef| +1.8x<br>Magi DMG| +13<br>MDef| +0.5<br>Speed|
-| Mesprit| +80<br>HP| +2.0x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Azelf| +75<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +2.2x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Dialga| +100<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.5x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Palkia| +90<br>HP| +2.2x<br>Phys DMG| +10<br>PDef| +2.5x<br>Magi DMG| +12<br>MDef| +0.5<br>Speed|
-| Heatran| +91<br>HP| +1.9x<br>Phys DMG| +10<br>PDef| +2.3x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Regigigas| +110<br>HP| +2.6x<br>Phys DMG| +11<br>PDef| +1.8x<br>Magi DMG| +11<br>MDef| +0.5<br>Speed|
-| Giratina| +150<br>HP| +2.0x<br>Phys DMG| +12<br>PDef| +2.0x<br>Magi DMG| +12<br>MDef| +0.5<br>Speed|
-| Giratina<br>Origin| +150<br>HP| +2.2x<br>Phys DMG| +10<br>PDef| +2.2x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Cresselia| +120<br>HP| +1.7x<br>Phys DMG| +12<br>PDef| +1.8x<br>Magi DMG| +13<br>MDef| +0.4<br>Speed|
-| Phione| +80<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Manaphy| +100<br>HP| +2.0x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Darkrai| +70<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +2.4x<br>Magi DMG| +9<br>MDef| +0.6<br>Speed|
-| Shaymin| +100<br>HP| +2.0x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Shaymin<br>Sky| +100<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +2.2x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Arceus| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Fire| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Water| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Electric| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Grass| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Ice| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Fighting| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Poison| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Ground| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Flying| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Psychic| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Bug| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Rock| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Ghost| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Dragon| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Dark| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Steel| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Arceus<br>Fairy| +120<br>HP| +2.2x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Victini| +100<br>HP| +2.0x<br>Phys DMG| +10<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Snivy| +45<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Servine| +60<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Serperior| +75<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.6<br>Speed|
-| Tepig| +65<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Pignite| +90<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Emboar| +110<br>HP| +2.2x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Oshawott| +55<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Dewott| +75<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Samurott| +95<br>HP| +2.0x<br>Phys DMG| +8<br>PDef| +2.1x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Patrat| +45<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Watchog| +60<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Lillipup| +45<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.2x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Herdier| +65<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Stoutland| +85<br>HP| +2.1x<br>Phys DMG| +9<br>PDef| +1.4x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Purrloin| +41<br>HP| +1.5x<br>Phys DMG| +3<br>PDef| +1.5x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Liepard| +64<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Pansage| +50<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Simisage| +75<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Pansear| +50<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Simisear| +75<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Panpour| +50<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Simipour| +75<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Munna| +76<br>HP| +1.2x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Musharna| +116<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +2.1x<br>Magi DMG| +9<br>MDef| +0.1<br>Speed|
-| Pidove| +50<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Tranquill| +62<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Unfezant<br>M| +80<br>HP| +2.1x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Unfezant<br>F| +80<br>HP| +2.1x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Blitzle| +45<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.5x<br>Magi DMG| +3<br>MDef| +0.4<br>Speed|
-| Zebstrika| +75<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Roggenrola| +55<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +1.2x<br>Magi DMG| +2<br>MDef| +0.1<br>Speed|
-| Boldore| +70<br>HP| +2.0x<br>Phys DMG| +10<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Gigalith| +85<br>HP| +2.4x<br>Phys DMG| +13<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Woobat| +65<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Swoobat| +67<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +5<br>MDef| +0.6<br>Speed|
-| Drilbur| +60<br>HP| +1.9x<br>Phys DMG| +4<br>PDef| +1.3x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Excadrill| +110<br>HP| +2.4x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Audino| +103<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Audino<br>Mega| +103<br>HP| +1.6x<br>Phys DMG| +12<br>PDef| +1.8x<br>Magi DMG| +12<br>MDef| +0.2<br>Speed|
-| Timburr| +75<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.2x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Gurdurr| +85<br>HP| +2.0x<br>Phys DMG| +8<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Conkeldurr| +105<br>HP| +2.4x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Tympole| +50<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Palpitoad| +75<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Seismitoad| +105<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Throh| +120<br>HP| +2.0x<br>Phys DMG| +8<br>PDef| +1.3x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Sawk| +75<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +1.3x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Sewaddle| +45<br>HP| +1.5x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Swadloon| +55<br>HP| +1.6x<br>Phys DMG| +9<br>PDef| +1.5x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Leavanny| +75<br>HP| +2.0x<br>Phys DMG| +8<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Venipede| +30<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Whirlipede| +40<br>HP| +1.6x<br>Phys DMG| +9<br>PDef| +1.4x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Scolipede| +60<br>HP| +2.0x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Cottonee| +40<br>HP| +1.3x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Whimsicott| +60<br>HP| +1.7x<br>Phys DMG| +8<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Petilil| +45<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Lilligant| +70<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Basculin<br>Red Stripe| +70<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Basculin<br>Blue Stripe| +70<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Sandile| +50<br>HP| +1.7x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Krokorok| +60<br>HP| +1.8x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Krookodile| +95<br>HP| +2.2x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Darumaka| +70<br>HP| +1.9x<br>Phys DMG| +4<br>PDef| +1.1x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Darumaka<br>Galar| +70<br>HP| +1.9x<br>Phys DMG| +4<br>PDef| +1.1x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Darmanitan| +105<br>HP| +2.4x<br>Phys DMG| +5<br>PDef| +1.3x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Darmanitan<br>Zen Mode| +105<br>HP| +1.3x<br>Phys DMG| +10<br>PDef| +2.4x<br>Magi DMG| +10<br>MDef| +0.3<br>Speed|
-| Darmanitan<br>Galar| +105<br>HP| +2.4x<br>Phys DMG| +5<br>PDef| +1.3x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Darmanitan<br>Galar Zen Mode| +105<br>HP| +2.6x<br>Phys DMG| +5<br>PDef| +1.3x<br>Magi DMG| +5<br>MDef| +0.7<br>Speed|
-| Maractus| +75<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Dwebble| +50<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Crustle| +70<br>HP| +2.0x<br>Phys DMG| +12<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Scraggy| +50<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Scrafty| +65<br>HP| +1.9x<br>Phys DMG| +11<br>PDef| +1.4x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Sigilyph| +72<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Yamask| +38<br>HP| +1.3x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Yamask<br>Galar| +38<br>HP| +1.3x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Cofagrigus| +58<br>HP| +1.5x<br>Phys DMG| +14<br>PDef| +1.9x<br>Magi DMG| +10<br>MDef| +0.1<br>Speed|
-| Tirtouga| +54<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Carracosta| +74<br>HP| +2.1x<br>Phys DMG| +13<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Archen| +55<br>HP| +2.1x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Archeops| +75<br>HP| +2.4x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Trubbish| +50<br>HP| +1.5x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Garbodor| +80<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Garbodor<br>Gigantamax| +80<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Zorua| +40<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.8x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Zoroark| +60<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.2x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Minccino| +55<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Cinccino| +75<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Gothita| +45<br>HP| +1.3x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Gothorita| +60<br>HP| +1.4x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Gothitelle| +70<br>HP| +1.6x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Solosis| +45<br>HP| +1.3x<br>Phys DMG| +4<br>PDef| +2.0x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Duosion| +65<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +2.2x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Reuniclus| +110<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.2x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Ducklett| +62<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Swanna| +75<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Vanillite| +36<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Vanillish| +51<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Vanilluxe| +71<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +2.1x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Deerling<br>Spring| +60<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Deerling<br>Summer| +60<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Deerling<br>Autumn| +60<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Deerling<br>Winter| +60<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Sawsbuck<br>Spring| +80<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Sawsbuck<br>Summer| +80<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Sawsbuck<br>Autumn| +80<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Sawsbuck<br>Winter| +80<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Emolga| +55<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Karrablast| +50<br>HP| +1.8x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Escavalier| +70<br>HP| +2.4x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +10<br>MDef| +0.1<br>Speed|
-| Foongus| +69<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Amoonguss| +114<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Frillish<br>M| +55<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Frillish<br>F| +55<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Jellicent<br>M| +100<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +10<br>MDef| +0.3<br>Speed|
-| Jellicent<br>F| +100<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +10<br>MDef| +0.3<br>Speed|
-| Alomomola| +165<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Joltik| +50<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Galvantula| +70<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Ferroseed| +44<br>HP| +1.5x<br>Phys DMG| +9<br>PDef| +1.2x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Ferrothorn| +74<br>HP| +1.9x<br>Phys DMG| +13<br>PDef| +1.5x<br>Magi DMG| +11<br>MDef| +0.1<br>Speed|
-| Klink| +40<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Klang| +60<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Klinklang| +60<br>HP| +2.0x<br>Phys DMG| +11<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Tynamo| +35<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Eelektrik| +65<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Eelektross| +85<br>HP| +2.1x<br>Phys DMG| +8<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Elgyem| +55<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Beheeyem| +75<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Litwick| +50<br>HP| +1.3x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Lampent| +60<br>HP| +1.4x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Chandelure| +60<br>HP| +1.6x<br>Phys DMG| +9<br>PDef| +2.5x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Axew| +46<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.3x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Fraxure| +66<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Haxorus| +76<br>HP| +2.5x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Cubchoo| +55<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Beartic| +95<br>HP| +2.3x<br>Phys DMG| +8<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Cryogonal| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +13<br>MDef| +0.5<br>Speed|
-| Shelmet| +50<br>HP| +1.4x<br>Phys DMG| +8<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Accelgor| +80<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.7<br>Speed|
-| Stunfisk| +109<br>HP| +1.7x<br>Phys DMG| +8<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Stunfisk<br>Galar| +109<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Mienfoo| +45<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Mienshao| +65<br>HP| +2.2x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Druddigon| +77<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Golett| +59<br>HP| +1.7x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Golurk| +89<br>HP| +2.2x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Pawniard| +45<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Bisharp| +65<br>HP| +2.2x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Bouffalant| +95<br>HP| +2.1x<br>Phys DMG| +9<br>PDef| +1.4x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Rufflet| +70<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Braviary| +100<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Vullaby| +70<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Mandibuzz| +110<br>HP| +1.6x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Heatmor| +85<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Durant| +58<br>HP| +2.1x<br>Phys DMG| +11<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.5<br>Speed|
-| Deino| +52<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Zweilous| +72<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Hydreigon| +92<br>HP| +2.0x<br>Phys DMG| +9<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Larvesta| +55<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Volcarona| +85<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.4x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Cobalion| +91<br>HP| +1.9x<br>Phys DMG| +12<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Terrakion| +91<br>HP| +2.3x<br>Phys DMG| +9<br>PDef| +1.7x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Virizion| +91<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +12<br>MDef| +0.5<br>Speed|
-| Tornadus| +79<br>HP| +2.1x<br>Phys DMG| +7<br>PDef| +2.2x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Tornadus<br>Therian| +79<br>HP| +2.0x<br>Phys DMG| +8<br>PDef| +2.1x<br>Magi DMG| +9<br>MDef| +0.6<br>Speed|
-| Thundurus| +79<br>HP| +2.1x<br>Phys DMG| +7<br>PDef| +2.2x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Thundurus<br>Therian| +79<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +2.5x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Reshiram| +100<br>HP| +2.2x<br>Phys DMG| +10<br>PDef| +2.5x<br>Magi DMG| +12<br>MDef| +0.5<br>Speed|
-| Zekrom| +100<br>HP| +2.5x<br>Phys DMG| +12<br>PDef| +2.2x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Landorus| +89<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +2.1x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Landorus<br>Therian| +89<br>HP| +2.5x<br>Phys DMG| +9<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Kyurem| +125<br>HP| +2.3x<br>Phys DMG| +9<br>PDef| +2.3x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Kyurem<br>White| +125<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +2.7x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Kyurem<br>Black| +125<br>HP| +2.7x<br>Phys DMG| +10<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Keldeo| +91<br>HP| +1.7x<br>Phys DMG| +9<br>PDef| +2.3x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Keldeo<br>Resolute| +91<br>HP| +1.7x<br>Phys DMG| +9<br>PDef| +2.3x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Meloetta<br>Aria| +100<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +2.3x<br>Magi DMG| +12<br>MDef| +0.5<br>Speed|
-| Meloetta<br>Pirouette| +100<br>HP| +2.3x<br>Phys DMG| +9<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Genesect| +71<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Genesect<br>Shock Drive| +71<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Genesect<br>Burn Drive| +71<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Genesect<br>Chill Drive| +71<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Genesect<br>Douse Drive| +71<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Chespin| +56<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Quilladin| +61<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Chesnaught| +88<br>HP| +2.1x<br>Phys DMG| +12<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Fennekin| +40<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Braixen| +59<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Delphox| +75<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Froakie| +41<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Frogadier| +54<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Greninja| +72<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Greninja<br>Ash| +72<br>HP| +2.5x<br>Phys DMG| +6<br>PDef| +2.5x<br>Magi DMG| +7<br>MDef| +0.7<br>Speed|
-| Bunnelby| +38<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Diggersby| +85<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.5x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Fletchling| +45<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Fletchinder| +62<br>HP| +1.7x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Talonflame| +78<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Scatterbug| +38<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.3x<br>Magi DMG| +2<br>MDef| +0.2<br>Speed|
-| Spewpa| +45<br>HP| +1.2x<br>Phys DMG| +6<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Vivillon<br>Meadow| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Archipelago| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Continental| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Elegant| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Garden| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>High Plains| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Icy Snow| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Jungle| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Marine| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Modern| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Monsoon| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Ocean| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Polar| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>River| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Sandstorm| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Savanna| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Sun| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Tundra| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Pokeball| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Vivillon<br>Fancy| +80<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Litleo| +62<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Pyroar<br>M| +86<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Pyroar<br>F| +86<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Flabebe<br>Red Flower| +44<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Flabebe<br>Yellow Flower| +44<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Flabebe<br>Orange Flower| +44<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Flabebe<br>Blue Flower| +44<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Flabebe<br>White Flower| +44<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Floette<br>Red Flower| +54<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Floette<br>Yellow Flower| +54<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Floette<br>Orange Flower| +54<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Floette<br>Blue Flower| +54<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Floette<br>White Flower| +54<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Floette<br>Eternal Flower| +54<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Florges<br>Red Flower| +78<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +15<br>MDef| +0.4<br>Speed|
-| Florges<br>Yellow Flower| +78<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +15<br>MDef| +0.4<br>Speed|
-| Florges<br>Orange Flower| +78<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +15<br>MDef| +0.4<br>Speed|
-| Florges<br>Blue Flower| +78<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +15<br>MDef| +0.4<br>Speed|
-| Florges<br>White Flower| +78<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +15<br>MDef| +0.4<br>Speed|
-| Skiddo| +66<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Gogoat| +123<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Pancham| +67<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Pangoro| +95<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Furfrou| +75<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Furfrou<br>Heart Trim| +75<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Furfrou<br>Star Trim| +75<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Furfrou<br>Diamond Trim| +75<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Furfrou<br>Debutante Trim| +75<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Furfrou<br>Matron Trim| +75<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Furfrou<br>Dandy Trim| +75<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Furfrou<br>La Reine Trim| +75<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Furfrou<br>Kabuki Trim| +75<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Furfrou<br>Pharaoh Trim| +75<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Espurr| +62<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Meowstic<br>M| +74<br>HP| +1.5x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Meowstic<br>F| +74<br>HP| +1.5x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Honedge| +45<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Doublade| +59<br>HP| +2.1x<br>Phys DMG| +15<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Aegislash<br>Shield| +60<br>HP| +1.5x<br>Phys DMG| +14<br>PDef| +1.5x<br>Magi DMG| +14<br>MDef| +0.3<br>Speed|
-| Aegislash<br>Blade| +60<br>HP| +2.4x<br>Phys DMG| +5<br>PDef| +2.4x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Spritzee| +78<br>HP| +1.5x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Aromatisse| +101<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Swirlix| +62<br>HP| +1.5x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Slurpuff| +82<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Inkay| +53<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Malamar| +86<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Binacle| +42<br>HP| +1.5x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Barbaracle| +72<br>HP| +2.0x<br>Phys DMG| +11<br>PDef| +1.5x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Skrelp| +50<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Dragalge| +65<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +2.0x<br>Magi DMG| +12<br>MDef| +0.2<br>Speed|
-| Clauncher| +50<br>HP| +1.5x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Clawitzer| +71<br>HP| +1.7x<br>Phys DMG| +8<br>PDef| +2.2x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Helioptile| +44<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Heliolisk| +62<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +2.1x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Tyrunt| +58<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Tyrantrum| +82<br>HP| +2.2x<br>Phys DMG| +11<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Amaura| +77<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.7x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Aurorus| +123<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Sylveon| +95<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +13<br>MDef| +0.3<br>Speed|
-| Hawlucha| +78<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Dedenne| +67<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Carbink| +50<br>HP| +1.5x<br>Phys DMG| +15<br>PDef| +1.5x<br>Magi DMG| +15<br>MDef| +0.2<br>Speed|
-| Goomy| +45<br>HP| +1.5x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Sliggoo| +68<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Goodra| +90<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +15<br>MDef| +0.4<br>Speed|
-| Klefki| +57<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Phantump| +43<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Trevenant| +85<br>HP| +2.1x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Pumpkaboo<br>Small Size| +44<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Pumpkaboo<br>Average Size| +49<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Pumpkaboo<br>Large Size| +54<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Pumpkaboo<br>Super Size| +59<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Gourgeist<br>Small Size| +55<br>HP| +1.9x<br>Phys DMG| +12<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Gourgeist<br>Average Size| +65<br>HP| +1.9x<br>Phys DMG| +12<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Gourgeist<br>Large Size| +75<br>HP| +1.9x<br>Phys DMG| +12<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Gourgeist<br>Super Size| +85<br>HP| +2.0x<br>Phys DMG| +12<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Bergmite| +55<br>HP| +1.7x<br>Phys DMG| +8<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Avalugg| +95<br>HP| +2.2x<br>Phys DMG| +18<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Noibat| +40<br>HP| +1.3x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Noivern| +85<br>HP| +1.7x<br>Phys DMG| +8<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Xerneas| +126<br>HP| +2.3x<br>Phys DMG| +9<br>PDef| +2.3x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Xerneas<br>Neutral| +126<br>HP| +2.3x<br>Phys DMG| +9<br>PDef| +2.3x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Yveltal| +126<br>HP| +2.3x<br>Phys DMG| +9<br>PDef| +2.3x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Zygarde<br>50%| +108<br>HP| +2.0x<br>Phys DMG| +12<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Zygarde<br>10%| +54<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Zygarde<br>100%| +216<br>HP| +2.0x<br>Phys DMG| +12<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Diancie| +50<br>HP| +2.0x<br>Phys DMG| +15<br>PDef| +2.0x<br>Magi DMG| +15<br>MDef| +0.2<br>Speed|
-| Diancie<br>Mega| +50<br>HP| +2.6x<br>Phys DMG| +11<br>PDef| +2.6x<br>Magi DMG| +11<br>MDef| +0.6<br>Speed|
-| Hoopa| +80<br>HP| +2.1x<br>Phys DMG| +6<br>PDef| +2.5x<br>Magi DMG| +13<br>MDef| +0.3<br>Speed|
-| Hoopa<br>Unbound| +80<br>HP| +2.6x<br>Phys DMG| +6<br>PDef| +2.7x<br>Magi DMG| +13<br>MDef| +0.4<br>Speed|
-| Volcanion| +80<br>HP| +2.1x<br>Phys DMG| +12<br>PDef| +2.3x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Rowlet| +68<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Dartrix| +78<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Decidueye| +78<br>HP| +2.1x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.3<br>Speed|
-| Litten| +45<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Torracat| +65<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Incineroar| +95<br>HP| +2.1x<br>Phys DMG| +9<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Popplio| +50<br>HP| +1.5x<br>Phys DMG| +5<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Brionne| +60<br>HP| +1.7x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Primarina| +80<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +2.3x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Pikipek| +35<br>HP| +1.8x<br>Phys DMG| +3<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Trumbeak| +55<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Toucannon| +80<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Yungoos| +48<br>HP| +1.7x<br>Phys DMG| +3<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Gumshoos| +88<br>HP| +2.1x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Grubbin| +47<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Charjabug| +57<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Vikavolt| +77<br>HP| +1.7x<br>Phys DMG| +9<br>PDef| +2.5x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Crabrawler| +47<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Crabominable| +97<br>HP| +2.3x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Oricorio<br>Baile Style| +75<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Oricorio<br>Pom-Pom Style| +75<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Oricorio<br>Pa'u Style| +75<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Oricorio<br>Sensu Style| +75<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Cutiefly| +40<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Ribombee| +60<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Rockruff| +45<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.3x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Lycanroc<br>Midday| +75<br>HP| +2.1x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Lycanroc<br>Midnight| +85<br>HP| +2.1x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Lycanroc<br>Dusk| +75<br>HP| +2.2x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Wishiwashi<br>Solo| +45<br>HP| +1.2x<br>Phys DMG| +2<br>PDef| +1.2x<br>Magi DMG| +2<br>MDef| +0.2<br>Speed|
-| Wishiwashi<br>School| +45<br>HP| +2.4x<br>Phys DMG| +13<br>PDef| +2.4x<br>Magi DMG| +13<br>MDef| +0.1<br>Speed|
-| Mareanie| +50<br>HP| +1.5x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Toxapex| +50<br>HP| +1.6x<br>Phys DMG| +15<br>PDef| +1.5x<br>Magi DMG| +14<br>MDef| +0.2<br>Speed|
-| Mudbray| +70<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Mudsdale| +100<br>HP| +2.2x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Dewpider| +38<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +7<br>MDef| +0.1<br>Speed|
-| Araquanid| +68<br>HP| +1.7x<br>Phys DMG| +9<br>PDef| +1.5x<br>Magi DMG| +13<br>MDef| +0.2<br>Speed|
-| Fomantis| +40<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.5x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Lurantis| +70<br>HP| +2.0x<br>Phys DMG| +9<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Morelull| +40<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.1<br>Speed|
-| Shiinotic| +60<br>HP| +1.4x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +10<br>MDef| +0.1<br>Speed|
-| Salandit| +48<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Salazzle| +68<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.1x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Stufful| +70<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Bewear| +120<br>HP| +2.2x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Bounsweet| +42<br>HP| +1.3x<br>Phys DMG| +3<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Steenee| +52<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Tsareena| +72<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +1.5x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Comfey| +51<br>HP| +1.5x<br>Phys DMG| +9<br>PDef| +1.8x<br>Magi DMG| +11<br>MDef| +0.5<br>Speed|
-| Oranguru| +90<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Passimian| +100<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Wimpod| +25<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.2x<br>Magi DMG| +3<br>MDef| +0.4<br>Speed|
-| Golisopod| +75<br>HP| +2.2x<br>Phys DMG| +14<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Sandygast| +55<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Palossand| +85<br>HP| +1.8x<br>Phys DMG| +11<br>PDef| +2.0x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Pyukumuku| +55<br>HP| +1.6x<br>Phys DMG| +13<br>PDef| +1.3x<br>Magi DMG| +13<br>MDef| +0.0<br>Speed|
-| Type: Null| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Silvally| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Fighting| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Flying| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Poison| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Ground| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Rock| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Bug| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Ghost| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Steel| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Fire| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Water| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Grass| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Electric| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Psychic| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Ice| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Dragon| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Dark| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Silvally<br>Fairy| +95<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Minior<br>Red Core| +60<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Minior<br>Orange Core| +60<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Minior<br>Yellow Core| +60<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Minior<br>Green Core| +60<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Minior<br>Blue Core| +60<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Minior<br>Indigo Core| +60<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Minior<br>Violet Core| +60<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Minior<br>Meteor| +60<br>HP| +1.6x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +10<br>MDef| +0.3<br>Speed|
-| Komala| +65<br>HP| +2.1x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Turtonator| +60<br>HP| +1.8x<br>Phys DMG| +13<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Togedemaru| +65<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Mimikyu| +55<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.5x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Mimikyu<br>Busted| +55<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.5x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Bruxish| +68<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Drampa| +78<br>HP| +1.6x<br>Phys DMG| +8<br>PDef| +2.4x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Dhelmise| +70<br>HP| +2.3x<br>Phys DMG| +10<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Jangmo-o| +45<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Hakamo-o| +55<br>HP| +1.8x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Kommo-o| +75<br>HP| +2.1x<br>Phys DMG| +12<br>PDef| +2.0x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Tapu Koko| +70<br>HP| +2.1x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.7<br>Speed|
-| Tapu Lele| +70<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +2.3x<br>Magi DMG| +11<br>MDef| +0.5<br>Speed|
-| Tapu Bulu| +70<br>HP| +2.3x<br>Phys DMG| +11<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Tapu Fini| +70<br>HP| +1.8x<br>Phys DMG| +11<br>PDef| +1.9x<br>Magi DMG| +13<br>MDef| +0.4<br>Speed|
-| Cosmog| +43<br>HP| +1.3x<br>Phys DMG| +3<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Cosmoem| +43<br>HP| +1.3x<br>Phys DMG| +13<br>PDef| +1.3x<br>Magi DMG| +13<br>MDef| +0.2<br>Speed|
-| Solgaleo| +137<br>HP| +2.4x<br>Phys DMG| +10<br>PDef| +2.1x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Lunala| +137<br>HP| +2.1x<br>Phys DMG| +8<br>PDef| +2.4x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Nihilego| +109<br>HP| +1.5x<br>Phys DMG| +4<br>PDef| +2.3x<br>Magi DMG| +13<br>MDef| +0.5<br>Speed|
-| Buzzwole| +107<br>HP| +2.4x<br>Phys DMG| +13<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Pheromosa| +71<br>HP| +2.4x<br>Phys DMG| +3<br>PDef| +2.4x<br>Magi DMG| +3<br>MDef| +0.8<br>Speed|
-| Xurkitree| +83<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +2.7x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Celesteela| +97<br>HP| +2.0x<br>Phys DMG| +10<br>PDef| +2.1x<br>Magi DMG| +10<br>MDef| +0.3<br>Speed|
-| Kartana| +59<br>HP| +2.8x<br>Phys DMG| +13<br>PDef| +1.6x<br>Magi DMG| +3<br>MDef| +0.5<br>Speed|
-| Guzzlord| +223<br>HP| +2.0x<br>Phys DMG| +5<br>PDef| +2.0x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Necrozma| +97<br>HP| +2.1x<br>Phys DMG| +10<br>PDef| +2.3x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Necrozma<br>Dusk Mane| +97<br>HP| +2.6x<br>Phys DMG| +12<br>PDef| +2.1x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Necrozma<br>Dawn Wings| +97<br>HP| +2.1x<br>Phys DMG| +10<br>PDef| +2.6x<br>Magi DMG| +12<br>MDef| +0.4<br>Speed|
-| Necrozma<br>Ultra| +97<br>HP| +2.7x<br>Phys DMG| +9<br>PDef| +2.7x<br>Magi DMG| +9<br>MDef| +0.6<br>Speed|
-| Magearna| +80<br>HP| +1.9x<br>Phys DMG| +11<br>PDef| +2.3x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Magearna<br>Original| +80<br>HP| +1.9x<br>Phys DMG| +11<br>PDef| +2.3x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Marshadow| +90<br>HP| +2.2x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.6<br>Speed|
-| Poipole| +67<br>HP| +1.7x<br>Phys DMG| +6<br>PDef| +1.7x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Naganadel| +73<br>HP| +1.7x<br>Phys DMG| +7<br>PDef| +2.3x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Stakataka| +61<br>HP| +2.3x<br>Phys DMG| +21<br>PDef| +1.5x<br>Magi DMG| +10<br>MDef| +0.1<br>Speed|
-| Blacephalon| +53<br>HP| +2.3x<br>Phys DMG| +5<br>PDef| +2.5x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Zeraora| +88<br>HP| +2.1x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.7<br>Speed|
-| Meltan| +46<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Melmetal| +135<br>HP| +2.4x<br>Phys DMG| +14<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Grookey| +50<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Thwackey| +70<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Rillaboom| +100<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Scorbunny| +50<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Raboot| +65<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Cinderace| +80<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Sobble| +50<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Drizzile| +65<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Inteleon| +70<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +2.2x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Skowvet| +70<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Greedent| +120<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.1<br>Speed|
-| Rookidee| +38<br>HP| +1.5x<br>Phys DMG| +3<br>PDef| +1.3x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Corvisquire| +68<br>HP| +1.7x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Corviknight| +98<br>HP| +1.9x<br>Phys DMG| +10<br>PDef| +1.5x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Corviknight<br>Gigantamax| +98<br>HP| +1.9x<br>Phys DMG| +10<br>PDef| +1.5x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Blipbug| +25<br>HP| +1.2x<br>Phys DMG| +2<br>PDef| +1.2x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Dottler| +50<br>HP| +1.4x<br>Phys DMG| +8<br>PDef| +1.5x<br>Magi DMG| +9<br>MDef| +0.1<br>Speed|
-| Orbeetle| +60<br>HP| +1.4x<br>Phys DMG| +11<br>PDef| +1.8x<br>Magi DMG| +12<br>MDef| +0.5<br>Speed|
-| Orbeetle<br>Gigantamax| +60<br>HP| +1.4x<br>Phys DMG| +11<br>PDef| +1.8x<br>Magi DMG| +12<br>MDef| +0.5<br>Speed|
-| Nickit| +40<br>HP| +1.3x<br>Phys DMG| +2<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Thievul| +70<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Gossifleur| +40<br>HP| +1.4x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Eldegoss| +60<br>HP| +1.5x<br>Phys DMG| +9<br>PDef| +1.8x<br>Magi DMG| +12<br>MDef| +0.3<br>Speed|
-| Wooloo| +42<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Dubwool| +72<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Chewtle| +50<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Drednaw| +90<br>HP| +2.1x<br>Phys DMG| +9<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Drednaw<br>Gigantamax| +90<br>HP| +2.1x<br>Phys DMG| +9<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Yamper| +59<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Boltund| +69<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Rolycoly| +30<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.1<br>Speed|
-| Carkol| +80<br>HP| +1.6x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Coalossal| +110<br>HP| +1.8x<br>Phys DMG| +12<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.1<br>Speed|
-| Coalossal<br>Gigantamax| +110<br>HP| +1.8x<br>Phys DMG| +12<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.1<br>Speed|
-| Applin| +40<br>HP| +1.4x<br>Phys DMG| +8<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.1<br>Speed|
-| Flapple| +70<br>HP| +2.1x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Flapple<br>Gigantamax| +70<br>HP| +2.1x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Appletun| +110<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Appletun<br>Gigantamax| +110<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Silicobra| +52<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Sandaconda| +72<br>HP| +2.1x<br>Phys DMG| +12<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Sandaconda<br>Gigantamax| +72<br>HP| +2.1x<br>Phys DMG| +12<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Cramorant| +70<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Cramorant<br>Gulping| +70<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Cramorant<br>Gorging| +70<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.4<br>Speed|
-| Arrokuda| +41<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.3<br>Speed|
-| Barraskewda| +61<br>HP| +2.2x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.7<br>Speed|
-| Toxel| +40<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.5x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Toxtricity<br>Amped| +75<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Toxtricity<br>Low Key| +75<br>HP| +2.0x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Toxtricity<br>Gigantamax| +<br>HP| +0x<br>Phys DMG| +0<br>PDef| +0x<br>Magi DMG| +0<br>MDef| +0<br>Speed|
-| Sizzlipede| +50<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Centiskorch| +100<br>HP| +2.1x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Centiskorch<br>Gigantamax| +100<br>HP| +2.1x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Clobbopus| +50<br>HP| +1.7x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Grapploct| +80<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.2<br>Speed|
-| Sinistea<br>Phony| +40<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Sinistea<br>Antique| +40<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Polteageist<br>Phony| +60<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.3x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Polteageist<br>Antique| +60<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.3x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Hatenna| +42<br>HP| +1.3x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.2<br>Speed|
-| Hattrem| +57<br>HP| +1.4x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Hatterene| +57<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +2.4x<br>Magi DMG| +10<br>MDef| +0.1<br>Speed|
-| Hatterene<br>Gigantamax| +57<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +2.4x<br>Magi DMG| +10<br>MDef| +0.1<br>Speed|
-| Impidimp| +45<br>HP| +1.4x<br>Phys DMG| +3<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Morgrem| +65<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.8x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Grimmsnarl| +95<br>HP| +2.2x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Grimmsnarl<br>Gigantamax| +95<br>HP| +2.2x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Obstagoon| +93<br>HP| +1.9x<br>Phys DMG| +10<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Perrserker| +70<br>HP| +2.1x<br>Phys DMG| +10<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Cursola| +60<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +2.5x<br>Magi DMG| +13<br>MDef| +0.1<br>Speed|
-| Sirfetch'd| +62<br>HP| +2.4x<br>Phys DMG| +9<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Mr. Rime| +80<br>HP| +1.9x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +10<br>MDef| +0.3<br>Speed|
-| Runerigus| +58<br>HP| +1.9x<br>Phys DMG| +14<br>PDef| +1.5x<br>Magi DMG| +10<br>MDef| +0.1<br>Speed|
-| Milcery| +45<br>HP| +1.4x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Alcremie<br>Vanilla Cream| +65<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +12<br>MDef| +0.3<br>Speed|
-| Alcremie<br>Ruby Cream| +65<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +12<br>MDef| +0.3<br>Speed|
-| Alcremie<br>Matcha Cream| +65<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +12<br>MDef| +0.3<br>Speed|
-| Alcremie<br>Mint Cream| +65<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +12<br>MDef| +0.3<br>Speed|
-| Alcremie<br>Lemon Cream| +65<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +12<br>MDef| +0.3<br>Speed|
-| Alcremie<br>Salted Cream| +65<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +12<br>MDef| +0.3<br>Speed|
-| Alcremie<br>Ruby Swirl| +65<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +12<br>MDef| +0.3<br>Speed|
-| Alcremie<br>Caramel Swirl| +65<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +12<br>MDef| +0.3<br>Speed|
-| Alcremie<br>Rainbow Cream| +65<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +12<br>MDef| +0.3<br>Speed|
-| Alcremie<br>Gigantamax| +65<br>HP| +1.6x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +12<br>MDef| +0.3<br>Speed|
-| Falinks| +65<br>HP| +2.0x<br>Phys DMG| +10<br>PDef| +1.7x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Pincurchin| +48<br>HP| +2.0x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.1<br>Speed|
-| Snom| +30<br>HP| +1.2x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.1<br>Speed|
-| Frosmoth| +70<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.2x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Stonjourner| +100<br>HP| +2.2x<br>Phys DMG| +13<br>PDef| +1.2x<br>Magi DMG| +2<br>MDef| +0.3<br>Speed|
-| Eiscue| +75<br>HP| +1.8x<br>Phys DMG| +11<br>PDef| +1.6x<br>Magi DMG| +9<br>MDef| +0.2<br>Speed|
-| Eiscue<br>Noice| +75<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.7<br>Speed|
-| Indeedee<br>M| +60<br>HP| +1.6x<br>Phys DMG| +5<br>PDef| +2.0x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Indeedee<br>F| +70<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Morpeko| +58<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Morpeko<br>Hangry| +58<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.7x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Cufant| +72<br>HP| +1.8x<br>Phys DMG| +4<br>PDef| +1.4x<br>Magi DMG| +4<br>MDef| +0.2<br>Speed|
-| Copperajah| +122<br>HP| +2.3x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Copperajah<br>Gigantamax| +122<br>HP| +2.3x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Dracozolt| +90<br>HP| +2.0x<br>Phys DMG| +9<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| Arctozolt| +90<br>HP| +2.0x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.3<br>Speed|
-| Dracovish| +90<br>HP| +1.9x<br>Phys DMG| +10<br>PDef| +1.7x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Arctovish| +90<br>HP| +1.9x<br>Phys DMG| +10<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Duraludon| +70<br>HP| +1.9x<br>Phys DMG| +11<br>PDef| +2.2x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Duraludon<br>Gigantamax| +70<br>HP| +1.9x<br>Phys DMG| +11<br>PDef| +2.2x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Dreepy| +28<br>HP| +1.6x<br>Phys DMG| +3<br>PDef| +1.4x<br>Magi DMG| +3<br>MDef| +0.4<br>Speed|
-| Drakloak| +68<br>HP| +1.8x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Dragapult| +88<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +2.0x<br>Magi DMG| +7<br>MDef| +0.7<br>Speed|
-| Zacian| +92<br>HP| +2.3x<br>Phys DMG| +11<br>PDef| +1.8x<br>Magi DMG| +11<br>MDef| +0.7<br>Speed|
-| Zacian<br>Crowned| +92<br>HP| +2.7x<br>Phys DMG| +11<br>PDef| +1.8x<br>Magi DMG| +11<br>MDef| +0.7<br>Speed|
-| Zamazenta| +92<br>HP| +2.3x<br>Phys DMG| +11<br>PDef| +1.8x<br>Magi DMG| +11<br>MDef| +0.7<br>Speed|
-| Zamazenta<br>Crowned| +92<br>HP| +2.3x<br>Phys DMG| +14<br>PDef| +1.8x<br>Magi DMG| +14<br>MDef| +0.6<br>Speed|
-| Eternatus| +140<br>HP| +1.9x<br>Phys DMG| +9<br>PDef| +2.5x<br>Magi DMG| +9<br>MDef| +0.7<br>Speed|
-| Eternatus<br>Eternamax| +255<br>HP| +2.1x<br>Phys DMG| +25<br>PDef| +2.2x<br>Magi DMG| +25<br>MDef| +0.7<br>Speed|
-| Incineraffe| +90<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +2.2x<br>Magi DMG| +13<br>MDef| +0.5<br>Speed|
-| Syclar| +40<br>HP| +1.8x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +3<br>MDef| +0.5<br>Speed|
-| Syclant| +70<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +2.1x<br>Magi DMG| +6<br>MDef| +0.6<br>Speed|
-| Revenankh| +90<br>HP| +2.0x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
-| Embirch| +60<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Flarelm| +90<br>HP| +1.5x<br>Phys DMG| +9<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Pyroak| +120<br>HP| +1.7x<br>Phys DMG| +10<br>PDef| +1.9x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Breezi| +50<br>HP| +1.5x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Fidgit| +95<br>HP| +1.8x<br>Phys DMG| +10<br>PDef| +1.9x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Rebble| +45<br>HP| +1.2x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Tactite| +70<br>HP| +1.4x<br>Phys DMG| +6<br>PDef| +2.0x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Stratagem| +90<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +2.2x<br>Magi DMG| +7<br>MDef| +0.7<br>Speed|
-| Privatyke| +65<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +6<br>MDef| +0.2<br>Speed|
-| Arghonaut| +105<br>HP| +2.1x<br>Phys DMG| +9<br>PDef| +1.7x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Nohface| +<br>HP| +0x<br>Phys DMG| +0<br>PDef| +0x<br>Magi DMG| +0<br>MDef| +0<br>Speed|
-| Kitsunoh| +80<br>HP| +2.0x<br>Phys DMG| +8<br>PDef| +1.6x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Monohm| +<br>HP| +0x<br>Phys DMG| +0<br>PDef| +0x<br>Magi DMG| +0<br>MDef| +0<br>Speed|
-| Duohm| +<br>HP| +0x<br>Phys DMG| +0<br>PDef| +0x<br>Magi DMG| +0<br>MDef| +0<br>Speed|
-| Cyclohm| +108<br>HP| +1.6x<br>Phys DMG| +11<br>PDef| +2.1x<br>Magi DMG| +7<br>MDef| +0.4<br>Speed|
-| C-1| +<br>HP| +0x<br>Phys DMG| +0<br>PDef| +0x<br>Magi DMG| +0<br>MDef| +0<br>Speed|
-| Colossoil| +133<br>HP| +2.2x<br>Phys DMG| +7<br>PDef| +1.7x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Protowatt| +<br>HP| +0x<br>Phys DMG| +0<br>PDef| +0x<br>Magi DMG| +0<br>MDef| +0<br>Speed|
-| Krilowatt| +151<br>HP| +1.8x<br>Phys DMG| +7<br>PDef| +1.8x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Voodoll| +55<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +5<br>MDef| +0.3<br>Speed|
-| Voodoom| +90<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +2.0x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Scratchet| +55<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.2x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Tomohawk| +105<br>HP| +1.6x<br>Phys DMG| +9<br>PDef| +2.1x<br>Magi DMG| +8<br>MDef| +0.4<br>Speed|
-| Necturine| +49<br>HP| +1.6x<br>Phys DMG| +6<br>PDef| +1.5x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Necturna| +64<br>HP| +2.2x<br>Phys DMG| +10<br>PDef| +1.9x<br>Magi DMG| +12<br>MDef| +0.4<br>Speed|
-| Mollux| +95<br>HP| +1.4x<br>Phys DMG| +8<br>PDef| +2.3x<br>Magi DMG| +10<br>MDef| +0.4<br>Speed|
-| Cupra| +50<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +3<br>MDef| +0.2<br>Speed|
-| Argalis| +60<br>HP| +1.9x<br>Phys DMG| +8<br>PDef| +1.9x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Aurumoth| +110<br>HP| +2.2x<br>Phys DMG| +9<br>PDef| +2.2x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Brattler| +80<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.2x<br>Magi DMG| +9<br>MDef| +0.1<br>Speed|
-| Malaconda| +115<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +1.4x<br>Magi DMG| +13<br>MDef| +0.3<br>Speed|
-| Cawdet| +35<br>HP| +1.7x<br>Phys DMG| +8<br>PDef| +1.4x<br>Magi DMG| +5<br>MDef| +0.4<br>Speed|
-| Cawmodore| +50<br>HP| +1.9x<br>Phys DMG| +13<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.6<br>Speed|
-| Volkritter| +60<br>HP| +1.3x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Volkraken| +100<br>HP| +1.4x<br>Phys DMG| +8<br>PDef| +2.4x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Snugglow| +40<br>HP| +1.4x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.3<br>Speed|
-| Plasmanta| +60<br>HP| +1.6x<br>Phys DMG| +11<br>PDef| +2.3x<br>Magi DMG| +9<br>MDef| +0.5<br>Speed|
-| Floatoy| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.7x<br>Magi DMG| +3<br>MDef| +0.4<br>Speed|
-| Caimanoe| +73<br>HP| +1.9x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Naviathan| +103<br>HP| +2.1x<br>Phys DMG| +9<br>PDef| +1.9x<br>Magi DMG| +6<br>MDef| +0.5<br>Speed|
-| Crucibelle| +106<br>HP| +2.0x<br>Phys DMG| +6<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Crucibelle<br>Mega| +106<br>HP| +2.4x<br>Phys DMG| +7<br>PDef| +1.9x<br>Magi DMG| +12<br>MDef| +0.6<br>Speed|
-| Pluffle| +74<br>HP| +1.4x<br>Phys DMG| +5<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Kerfluffle| +84<br>HP| +1.8x<br>Phys DMG| +8<br>PDef| +2.1x<br>Magi DMG| +8<br>MDef| +0.6<br>Speed|
-| Pajantom| +84<br>HP| +2.3x<br>Phys DMG| +7<br>PDef| +1.5x<br>Magi DMG| +11<br>MDef| +0.5<br>Speed|
-| Mumbao| +55<br>HP| +1.3x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.3<br>Speed|
-| Jumbao| +92<br>HP| +1.6x<br>Phys DMG| +9<br>PDef| +2.2x<br>Magi DMG| +10<br>MDef| +0.5<br>Speed|
-| Fawnifer| +49<br>HP| +1.6x<br>Phys DMG| +4<br>PDef| +1.5x<br>Magi DMG| +4<br>MDef| +0.4<br>Speed|
-| Electrelk| +59<br>HP| +1.8x<br>Phys DMG| +6<br>PDef| +1.6x<br>Magi DMG| +5<br>MDef| +0.5<br>Speed|
-| Caribolt| +84<br>HP| +2.1x<br>Phys DMG| +8<br>PDef| +1.8x<br>Magi DMG| +8<br>MDef| +0.5<br>Speed|
-| Smogecko| +48<br>HP| +1.7x<br>Phys DMG| +4<br>PDef| +1.6x<br>Magi DMG| +4<br>MDef| +0.3<br>Speed|
-| Smoguana| +68<br>HP| +1.9x<br>Phys DMG| +5<br>PDef| +1.7x<br>Magi DMG| +6<br>MDef| +0.4<br>Speed|
-| Smokomodo| +88<br>HP| +2.2x<br>Phys DMG| +6<br>PDef| +1.9x<br>Magi DMG| +7<br>MDef| +0.5<br>Speed|
-| Swirlpool| +61<br>HP| +1.5x<br>Phys DMG| +7<br>PDef| +1.5x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Coribalis| +76<br>HP| +1.7x<br>Phys DMG| +9<br>PDef| +1.6x<br>Magi DMG| +7<br>MDef| +0.2<br>Speed|
-| Snaelstrom| +91<br>HP| +1.9x<br>Phys DMG| +11<br>PDef| +1.8x<br>Magi DMG| +9<br>MDef| +0.3<br>Speed|
-| Justyke| +72<br>HP| +1.7x<br>Phys DMG| +5<br>PDef| +1.8x<br>Magi DMG| +6<br>MDef| +0.1<br>Speed|
-| Equilibra| +102<br>HP| +1.5x<br>Phys DMG| +9<br>PDef| +2.3x<br>Magi DMG| +11<br>MDef| +0.3<br>Speed|
+| Bulbasaur| +45<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Ivysaur| +60<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Venusaur| +80<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Venusaur<br>Mega| +80<br>HP| +2.0x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.4<br>Speed|
+| Charmander| +39<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Charmeleon| +58<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Charizard| +78<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Charizard<br>Mega X| +78<br>HP| +2.3x<br>P-DMG| +11<br>P-Def| +2.3x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Charizard<br>Mega Y| +78<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.6x<br>M-DMG| +11<br>M-Def| +0.5<br>Speed|
+| Charizard<br>Gigantamax| +78<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.6x<br>M-DMG| +11<br>M-Def| +0.5<br>Speed|
+| Squirtle| +44<br>HP| +1.5x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Wartortle| +59<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Blastoise| +79<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.9x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Blastoise<br>Mega| +79<br>HP| +2.0x<br>P-DMG| +12<br>P-Def| +2.4x<br>M-DMG| +11<br>M-Def| +0.4<br>Speed|
+| Caterpie| +45<br>HP| +1.3x<br>P-DMG| +3<br>P-Def| +1.2x<br>M-DMG| +2<br>M-Def| +0.2<br>Speed|
+| Metapod| +50<br>HP| +1.2x<br>P-DMG| +5<br>P-Def| +1.2x<br>M-DMG| +2<br>M-Def| +0.1<br>Speed|
+| Butterfree| +60<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Butterfree<br>Gigantamax| +60<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Weedle| +40<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.2x<br>M-DMG| +2<br>M-Def| +0.2<br>Speed|
+| Kakuna| +45<br>HP| +1.2x<br>P-DMG| +5<br>P-Def| +1.2x<br>M-DMG| +2<br>M-Def| +0.2<br>Speed|
+| Beedrill| +65<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Beedrill<br>Mega| +65<br>HP| +2.5x<br>P-DMG| +4<br>P-Def| +1.1x<br>M-DMG| +8<br>M-Def| +0.7<br>Speed|
+| Pidgey| +40<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Pidgeotto| +63<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Pidgeot| +83<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Pidgeot<br>Mega| +83<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +2.4x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Rattata| +30<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.2x<br>M-DMG| +3<br>M-Def| +0.4<br>Speed|
+| Rattata<br>Alola| +30<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.2x<br>M-DMG| +3<br>M-Def| +0.4<br>Speed|
+| Raticate| +55<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Raticate<br>Alola| +75<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Spearow| +40<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Fearow| +65<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Ekans| +30<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Arbok| +60<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Pikachu| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Cosplay| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Rock Star| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Belle| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Pop Star| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Ph. D| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Libre| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Original Cap| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Hoenn Cap| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Sinnoh Cap| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Unova Cap| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Kalos Cap| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Alola Cap| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Partner Cap| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>Partner| +45<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Pikachu<br>Gigantamax| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Raichu| +60<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Raichu<br>Alola| +60<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Sandshrew| +50<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +1.2x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Sandshrew<br>Alola| +50<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.1x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Sandslash| +75<br>HP| +2.0x<br>P-DMG| +11<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Sandslash<br>Alola| +75<br>HP| +2.0x<br>P-DMG| +12<br>P-Def| +1.2x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Nidoran-F| +55<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Nidorina| +70<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Nidoqueen| +90<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Nidoran-M| +46<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Nidorino| +61<br>HP| +1.7x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Nidoking| +81<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Clefairy| +70<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Clefable| +95<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Vulpix| +38<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Vulpix<br>Alola| +38<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Ninetales| +73<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Ninetales<br>Alola| +73<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Jigglypuff| +115<br>HP| +1.4x<br>P-DMG| +2<br>P-Def| +1.4x<br>M-DMG| +2<br>M-Def| +0.1<br>Speed|
+| Wigglytuff| +140<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Zubat| +40<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.3x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Golbat| +75<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Oddish| +45<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Gloom| +60<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Vileplume| +75<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +2.1x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Paras| +35<br>HP| +1.7x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Parasect| +60<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Venonat| +60<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Venomoth| +70<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Diglett| +10<br>HP| +1.6x<br>P-DMG| +2<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.5<br>Speed|
+| Diglett<br>Alola| +10<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.5<br>Speed|
+| Dugtrio| +35<br>HP| +2.0x<br>P-DMG| +5<br>P-Def| +1.5x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Dugtrio<br>Alola| +35<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Meowth| +40<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.5<br>Speed|
+| Meowth<br>Alola| +40<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.5<br>Speed|
+| Meowth<br>Galar| +50<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Meowth<br>Gigantamax| +40<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.5<br>Speed|
+| Persian| +65<br>HP| +1.7x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Persian<br>Alola| +65<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Psyduck| +50<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Golduck| +80<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Mankey| +40<br>HP| +1.8x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Primeape| +65<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Growlithe| +55<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Arcanine| +90<br>HP| +2.1x<br>P-DMG| +8<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Poliwag| +40<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.5<br>Speed|
+| Poliwhirl| +65<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Poliwrath| +90<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.7x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Abra| +25<br>HP| +1.2x<br>P-DMG| +1<br>P-Def| +2.0x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Kadabra| +40<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +2.2x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Alakazam| +55<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +2.4x<br>M-DMG| +9<br>M-Def| +0.6<br>Speed|
+| Alakazam<br>Mega| +55<br>HP| +1.5x<br>P-DMG| +6<br>P-Def| +2.8x<br>M-DMG| +10<br>M-Def| +0.8<br>Speed|
+| Machop| +70<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Machoke| +80<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Machamp| +90<br>HP| +2.3x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Machamp<br>Gigantamax| +90<br>HP| +2.3x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Bellsprout| +50<br>HP| +1.8x<br>P-DMG| +3<br>P-Def| +1.7x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Weepinbell| +65<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Victreebel| +80<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Tentacool| +40<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.5x<br>M-DMG| +10<br>M-Def| +0.3<br>Speed|
+| Tentacruel| +80<br>HP| +1.7x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +12<br>M-Def| +0.5<br>Speed|
+| Geodude| +40<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Geodude<br>Alola| +40<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Graveler| +55<br>HP| +1.9x<br>P-DMG| +11<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Graveler<br>Alola| +55<br>HP| +1.9x<br>P-DMG| +11<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Golem| +80<br>HP| +2.2x<br>P-DMG| +13<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Golem<br>Alola| +80<br>HP| +2.2x<br>P-DMG| +13<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Ponyta| +50<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Ponyta<br>Galar| +50<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Rapidash| +65<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Rapidash<br>Galar| +65<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Slowpoke| +90<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Slowbro| +95<br>HP| +1.8x<br>P-DMG| +11<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Slowbro<br>Mega| +95<br>HP| +1.8x<br>P-DMG| +18<br>P-Def| +2.3x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Magnemite| +25<br>HP| +1.4x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Magneton| +50<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Farfetch'd| +52<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Farfetch'd<br>Galar| +52<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Doduo| +35<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.4<br>Speed|
+| Dodrio| +60<br>HP| +2.1x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Seel| +65<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Dewgong| +90<br>HP| +1.7x<br>P-DMG| +8<br>P-Def| +1.7x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Grimer| +80<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Grimer<br>Alola| +80<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Muk| +105<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +10<br>M-Def| +0.2<br>Speed|
+| Muk<br>Alola| +105<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +10<br>M-Def| +0.2<br>Speed|
+| Shellder| +30<br>HP| +1.6x<br>P-DMG| +10<br>P-Def| +1.4x<br>M-DMG| +2<br>M-Def| +0.2<br>Speed|
+| Cloyster| +50<br>HP| +1.9x<br>P-DMG| +18<br>P-Def| +1.9x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Gastly| +30<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +2.0x<br>M-DMG| +3<br>M-Def| +0.4<br>Speed|
+| Haunter| +45<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +2.1x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Gengar| +60<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.3x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Gengar<br>Mega| +60<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +2.7x<br>M-DMG| +9<br>M-Def| +0.7<br>Speed|
+| Onix| +35<br>HP| +1.4x<br>P-DMG| +16<br>P-Def| +1.3x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Drowzee| +60<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Hypno| +85<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Krabby| +30<br>HP| +2.0x<br>P-DMG| +9<br>P-Def| +1.2x<br>M-DMG| +2<br>M-Def| +0.2<br>Speed|
+| Kingler| +55<br>HP| +2.3x<br>P-DMG| +11<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Kingler<br>Gigantamax| +55<br>HP| +2.3x<br>P-DMG| +11<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Voltorb| +40<br>HP| +1.3x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Electrode| +60<br>HP| +1.5x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.8<br>Speed|
+| Exeggcute| +60<br>HP| +1.4x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Exeggutor| +95<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +2.2x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Exeggutor<br>Alola| +95<br>HP| +2.0x<br>P-DMG| +8<br>P-Def| +2.2x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Cubone| +50<br>HP| +1.5x<br>P-DMG| +9<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Marowak| +60<br>HP| +1.8x<br>P-DMG| +11<br>P-Def| +1.5x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Marowak<br>Alola| +60<br>HP| +1.8x<br>P-DMG| +11<br>P-Def| +1.5x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Hitmonlee| +50<br>HP| +2.2x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +11<br>M-Def| +0.4<br>Speed|
+| Hitmonchan| +50<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +11<br>M-Def| +0.4<br>Speed|
+| Lickitung| +90<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.1<br>Speed|
+| Koffing| +40<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Weezing| +65<br>HP| +1.9x<br>P-DMG| +12<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Weezing<br>Galar| +65<br>HP| +1.9x<br>P-DMG| +12<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Rhyhorn| +80<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Rhydon| +105<br>HP| +2.3x<br>P-DMG| +12<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Chansey| +250<br>HP| +1.1x<br>P-DMG| +0<br>P-Def| +1.4x<br>M-DMG| +10<br>M-Def| +0.2<br>Speed|
+| Tangela| +65<br>HP| +1.6x<br>P-DMG| +11<br>P-Def| +2.0x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Kangaskhan| +105<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.4x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Kangaskhan<br>Mega| +105<br>HP| +2.2x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Horsea| +30<br>HP| +1.4x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +2<br>M-Def| +0.3<br>Speed|
+| Seadra| +55<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Goldeen| +45<br>HP| +1.7x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Seaking| +80<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Staryu| +30<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Starmie| +60<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Mr. Mime| +40<br>HP| +1.4x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +12<br>M-Def| +0.5<br>Speed|
+| Mr. Mime<br>Galar| +50<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Scyther| +70<br>HP| +2.1x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Jynx| +65<br>HP| +1.5x<br>P-DMG| +3<br>P-Def| +2.1x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Electabuzz| +65<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Magmar| +65<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Pinsir| +65<br>HP| +2.2x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Pinsir<br>Mega| +65<br>HP| +2.5x<br>P-DMG| +12<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Tauros| +75<br>HP| +2.0x<br>P-DMG| +9<br>P-Def| +1.4x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Magikarp| +20<br>HP| +1.1x<br>P-DMG| +5<br>P-Def| +1.1x<br>M-DMG| +2<br>M-Def| +0.4<br>Speed|
+| Gyarados| +95<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Gyarados<br>Mega| +95<br>HP| +2.5x<br>P-DMG| +10<br>P-Def| +1.7x<br>M-DMG| +13<br>M-Def| +0.4<br>Speed|
+| Lapras| +130<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Lapras<br>Gigantamax| +130<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Ditto| +48<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Eevee| +55<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Eevee<br>Partner| +65<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Eevee<br>Gigantamax| +55<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Vaporeon| +130<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Jolteon| +65<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +9<br>M-Def| +0.7<br>Speed|
+| Flareon| +65<br>HP| +2.3x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Porygon| +65<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Omanyte| +35<br>HP| +1.4x<br>P-DMG| +10<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Omastar| +70<br>HP| +1.6x<br>P-DMG| +12<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Kabuto| +30<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Kabutops| +60<br>HP| +2.1x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Aerodactyl| +80<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.7<br>Speed|
+| Aerodactyl<br>Mega| +80<br>HP| +2.4x<br>P-DMG| +8<br>P-Def| +1.7x<br>M-DMG| +9<br>M-Def| +0.8<br>Speed|
+| Snorlax| +160<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +11<br>M-Def| +0.1<br>Speed|
+| Snorlax<br>Gigantamax| +160<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +11<br>M-Def| +0.1<br>Speed|
+| Articuno| +90<br>HP| +1.9x<br>P-DMG| +10<br>P-Def| +1.9x<br>M-DMG| +12<br>M-Def| +0.4<br>Speed|
+| Zapdos| +90<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Moltres| +90<br>HP| +2.0x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Dratini| +41<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Dragonair| +61<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Dragonite| +91<br>HP| +2.3x<br>P-DMG| +9<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Mewtwo| +106<br>HP| +2.1x<br>P-DMG| +9<br>P-Def| +2.5x<br>M-DMG| +9<br>M-Def| +0.7<br>Speed|
+| Mewtwo<br>Mega X| +106<br>HP| +2.9x<br>P-DMG| +10<br>P-Def| +2.5x<br>M-DMG| +10<br>M-Def| +0.7<br>Speed|
+| Mewtwo<br>Mega Y| +106<br>HP| +2.5x<br>P-DMG| +7<br>P-Def| +2.9x<br>M-DMG| +12<br>M-Def| +0.7<br>Speed|
+| Mew| +100<br>HP| +2.0x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Chikorita| +45<br>HP| +1.5x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Bayleef| +60<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Meganium| +80<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.8x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Cyndaquil| +39<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Quilava| +58<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Typhlosion| +78<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Totodile| +50<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Croconaw| +65<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Feraligatr| +85<br>HP| +2.0x<br>P-DMG| +10<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Sentret| +35<br>HP| +1.5x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Furret| +85<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Hoothoot| +60<br>HP| +1.3x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Noctowl| +100<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Ledyba| +40<br>HP| +1.2x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Ledian| +55<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +11<br>M-Def| +0.4<br>Speed|
+| Spinarak| +40<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Ariados| +70<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Crobat| +85<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.7<br>Speed|
+| Chinchou| +75<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Lanturn| +125<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Pichu| +20<br>HP| +1.4x<br>P-DMG| +1<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Pichu<br>Spiky-Eared| +20<br>HP| +1.4x<br>P-DMG| +1<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Cleffa| +50<br>HP| +1.2x<br>P-DMG| +2<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Igglybuff| +90<br>HP| +1.3x<br>P-DMG| +1<br>P-Def| +1.4x<br>M-DMG| +2<br>M-Def| +0.1<br>Speed|
+| Togepi| +35<br>HP| +1.2x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Togetic| +55<br>HP| +1.4x<br>P-DMG| +8<br>P-Def| +1.8x<br>M-DMG| +10<br>M-Def| +0.2<br>Speed|
+| Natu| +40<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Xatu| +65<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Mareep| +55<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Flaaffy| +70<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Ampharos| +90<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +2.1x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Ampharos<br>Mega| +90<br>HP| +1.9x<br>P-DMG| +10<br>P-Def| +2.6x<br>M-DMG| +11<br>M-Def| +0.2<br>Speed|
+| Bellossom| +75<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +10<br>M-Def| +0.2<br>Speed|
+| Marill| +70<br>HP| +1.2x<br>P-DMG| +5<br>P-Def| +1.2x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Azumarill| +100<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +1.5x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Sudowoodo| +70<br>HP| +2.0x<br>P-DMG| +11<br>P-Def| +1.3x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Politoed| +90<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +10<br>M-Def| +0.3<br>Speed|
+| Hoppip| +35<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Skiploom| +55<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Jumpluff| +75<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.6<br>Speed|
+| Aipom| +55<br>HP| +1.7x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Sunkern| +30<br>HP| +1.3x<br>P-DMG| +3<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Sunflora| +75<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Yanma| +65<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.8x<br>M-DMG| +4<br>M-Def| +0.5<br>Speed|
+| Wooper| +55<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.2x<br>M-DMG| +2<br>M-Def| +0.1<br>Speed|
+| Quagsire| +95<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Espeon| +65<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.3x<br>M-DMG| +9<br>M-Def| +0.6<br>Speed|
+| Umbreon| +95<br>HP| +1.6x<br>P-DMG| +11<br>P-Def| +1.6x<br>M-DMG| +13<br>M-Def| +0.3<br>Speed|
+| Murkrow| +60<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.9x<br>M-DMG| +4<br>M-Def| +0.5<br>Speed|
+| Slowking| +95<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +2.0x<br>M-DMG| +11<br>M-Def| +0.1<br>Speed|
+| Misdreavus| +60<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Unown<br>A| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>B| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>C| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>D| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>E| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>F| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>G| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>H| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>I| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>J| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>K| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>L| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>M| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>N| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>O| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>P| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>Q| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>R| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>S| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>T| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>U| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>V| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>W| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>X| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>Y| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>Z| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>!| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Unown<br>?| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Wobbuffet| +190<br>HP| +1.3x<br>P-DMG| +5<br>P-Def| +1.3x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Girafarig| +70<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Pineco| +50<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Forretress| +75<br>HP| +1.9x<br>P-DMG| +14<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Dunsparce| +100<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Gligar| +65<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Steelix| +75<br>HP| +1.9x<br>P-DMG| +20<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Steelix<br>Mega| +75<br>HP| +2.2x<br>P-DMG| +23<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.1<br>Speed|
+| Snubbull| +60<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Granbull| +90<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Qwilfish| +65<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Scizor| +70<br>HP| +2.3x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Scizor<br>Mega| +70<br>HP| +2.5x<br>P-DMG| +14<br>P-Def| +1.6x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Shuckle| +20<br>HP| +1.1x<br>P-DMG| +23<br>P-Def| +1.1x<br>M-DMG| +23<br>M-Def| +0.0<br>Speed|
+| Heracross| +80<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Heracross<br>Mega| +80<br>HP| +2.9x<br>P-DMG| +11<br>P-Def| +1.4x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Sneasel| +55<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Teddiursa| +60<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Ursaring| +90<br>HP| +2.3x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Slugma| +40<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Magcargo| +60<br>HP| +1.5x<br>P-DMG| +12<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Swinub| +50<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Piloswine| +100<br>HP| +2.0x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Corsola| +65<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Corsola<br>Galar| +60<br>HP| +1.6x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +10<br>M-Def| +0.1<br>Speed|
+| Remoraid| +35<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Octillery| +75<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Delibird| +45<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Mantine| +85<br>HP| +1.4x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +14<br>M-Def| +0.3<br>Speed|
+| Skarmory| +65<br>HP| +1.8x<br>P-DMG| +14<br>P-Def| +1.4x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Houndour| +45<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.8x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Houndoom| +75<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +2.1x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Houndoom<br>Mega| +75<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +2.4x<br>M-DMG| +9<br>M-Def| +0.6<br>Speed|
+| Kingdra| +75<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Phanpy| +90<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Donphan| +90<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Porygon2| +85<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +2.0x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Stantler| +73<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Smeargle| +55<br>HP| +1.2x<br>P-DMG| +3<br>P-Def| +1.2x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Tyrogue| +35<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Hitmontop| +50<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.4x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Smoochum| +45<br>HP| +1.3x<br>P-DMG| +1<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Elekid| +45<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Magby| +45<br>HP| +1.8x<br>P-DMG| +3<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Miltank| +95<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.4x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Blissey| +255<br>HP| +1.1x<br>P-DMG| +1<br>P-Def| +1.8x<br>M-DMG| +13<br>M-Def| +0.3<br>Speed|
+| Raikou| +90<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +10<br>M-Def| +0.6<br>Speed|
+| Entei| +115<br>HP| +2.1x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Suicune| +100<br>HP| +1.8x<br>P-DMG| +11<br>P-Def| +1.9x<br>M-DMG| +11<br>M-Def| +0.4<br>Speed|
+| Larvitar| +50<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Pupitar| +70<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Tyranitar| +100<br>HP| +2.3x<br>P-DMG| +11<br>P-Def| +1.9x<br>M-DMG| +10<br>M-Def| +0.3<br>Speed|
+| Tyranitar<br>Mega| +100<br>HP| +2.6x<br>P-DMG| +15<br>P-Def| +1.9x<br>M-DMG| +12<br>M-Def| +0.4<br>Speed|
+| Lugia| +106<br>HP| +1.9x<br>P-DMG| +13<br>P-Def| +1.9x<br>M-DMG| +15<br>M-Def| +0.6<br>Speed|
+| Ho-oh| +106<br>HP| +2.3x<br>P-DMG| +9<br>P-Def| +2.1x<br>M-DMG| +15<br>M-Def| +0.5<br>Speed|
+| Celebi| +100<br>HP| +2.0x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Treecko| +40<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Grovyle| +50<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Sceptile| +70<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Sceptile<br>Mega| +70<br>HP| +2.1x<br>P-DMG| +7<br>P-Def| +2.5x<br>M-DMG| +8<br>M-Def| +0.7<br>Speed|
+| Torchic| +45<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Combusken| +60<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Blaziken| +80<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Blaziken<br>Mega| +80<br>HP| +2.6x<br>P-DMG| +8<br>P-Def| +2.3x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Mudkip| +50<br>HP| +1.7x<br>P-DMG| +5<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Marshtomp| +70<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Swampert| +100<br>HP| +2.1x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Swampert<br>Mega| +100<br>HP| +2.5x<br>P-DMG| +11<br>P-Def| +1.9x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Poochyena| +35<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Mightyena| +70<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Zigzagoon| +38<br>HP| +1.3x<br>P-DMG| +4<br>P-Def| +1.3x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Zigzagoon<br>Galar| +38<br>HP| +1.3x<br>P-DMG| +4<br>P-Def| +1.3x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Linoone| +78<br>HP| +1.7x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Linoone<br>Galar| +78<br>HP| +1.7x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Wurmple| +45<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.2x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Silcoon| +50<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.2x<br>M-DMG| +2<br>M-Def| +0.1<br>Speed|
+| Beautifly| +60<br>HP| +1.7x<br>P-DMG| +5<br>P-Def| +2.0x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Cascoon| +50<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.2x<br>M-DMG| +2<br>M-Def| +0.1<br>Speed|
+| Dustox| +60<br>HP| +1.5x<br>P-DMG| +7<br>P-Def| +1.5x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Lotad| +40<br>HP| +1.3x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Lombre| +60<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Ludicolo| +80<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +10<br>M-Def| +0.3<br>Speed|
+| Seedot| +40<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Nuzleaf| +70<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Shiftry| +90<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Taillow| +40<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.4<br>Speed|
+| Swellow| +60<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +5<br>M-Def| +0.6<br>Speed|
+| Wingull| +40<br>HP| +1.3x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +3<br>M-Def| +0.4<br>Speed|
+| Pelipper| +60<br>HP| +1.5x<br>P-DMG| +10<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Ralts| +28<br>HP| +1.2x<br>P-DMG| +2<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Kirlia| +38<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Gardevoir| +68<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.2x<br>M-DMG| +11<br>M-Def| +0.4<br>Speed|
+| Gardevoir<br>Mega| +68<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +2.6x<br>M-DMG| +13<br>M-Def| +0.5<br>Speed|
+| Surskit| +40<br>HP| +1.3x<br>P-DMG| +3<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Masquerain| +70<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Shroomish| +60<br>HP| +1.4x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Breloom| +60<br>HP| +2.3x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Slakoth| +60<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Vigoroth| +80<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Slaking| +150<br>HP| +2.6x<br>P-DMG| +10<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Nincada| +31<br>HP| +1.4x<br>P-DMG| +9<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Ninjask| +61<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.8<br>Speed|
+| Shedinja| +1<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Whismur| +64<br>HP| +1.5x<br>P-DMG| +2<br>P-Def| +1.5x<br>M-DMG| +2<br>M-Def| +0.1<br>Speed|
+| Loudred| +84<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Exploud| +104<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Makuhita| +72<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.2x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Hariyama| +144<br>HP| +2.2x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Azurill| +50<br>HP| +1.2x<br>P-DMG| +4<br>P-Def| +1.2x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Nosepass| +30<br>HP| +1.4x<br>P-DMG| +13<br>P-Def| +1.4x<br>M-DMG| +9<br>M-Def| +0.1<br>Speed|
+| Skitty| +50<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Delcatty| +70<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Sableye| +50<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Sableye<br>Mega| +50<br>HP| +1.9x<br>P-DMG| +12<br>P-Def| +1.9x<br>M-DMG| +11<br>M-Def| +0.1<br>Speed|
+| Mawile| +50<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Mawile<br>Mega| +50<br>HP| +2.0x<br>P-DMG| +12<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Aron| +50<br>HP| +1.7x<br>P-DMG| +10<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Lairon| +60<br>HP| +1.9x<br>P-DMG| +14<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Aggron| +70<br>HP| +2.1x<br>P-DMG| +18<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Aggron<br>Mega| +70<br>HP| +2.4x<br>P-DMG| +23<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Meditite| +30<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Medicham| +60<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Medicham<br>Mega| +60<br>HP| +2.0x<br>P-DMG| +8<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Electrike| +40<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Manectric| +70<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Manectric<br>Mega| +70<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +2.4x<br>M-DMG| +8<br>M-Def| +0.7<br>Speed|
+| Plusle| +60<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Minun| +60<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Volbeat| +65<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.5x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Illumise| +65<br>HP| +1.5x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Roselia| +50<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Gulpin| +70<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Swalot| +100<br>HP| +1.7x<br>P-DMG| +8<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Carvanha| +45<br>HP| +1.9x<br>P-DMG| +2<br>P-Def| +1.6x<br>M-DMG| +2<br>M-Def| +0.3<br>Speed|
+| Sharpedo| +70<br>HP| +2.2x<br>P-DMG| +4<br>P-Def| +1.9x<br>M-DMG| +4<br>M-Def| +0.5<br>Speed|
+| Sharpedo<br>Mega| +70<br>HP| +2.4x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Wailmer| +130<br>HP| +1.7x<br>P-DMG| +3<br>P-Def| +1.7x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Wailord| +170<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.9x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Numel| +60<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Camerupt| +70<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Camerupt<br>Mega| +70<br>HP| +2.2x<br>P-DMG| +10<br>P-Def| +2.5x<br>M-DMG| +10<br>M-Def| +0.1<br>Speed|
+| Torkoal| +70<br>HP| +1.9x<br>P-DMG| +14<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.1<br>Speed|
+| Spoink| +60<br>HP| +1.2x<br>P-DMG| +3<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Grumpig| +80<br>HP| +1.4x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +11<br>M-Def| +0.4<br>Speed|
+| Spinda| +60<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Trapinch| +45<br>HP| +2.0x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Vibrava| +50<br>HP| +1.7x<br>P-DMG| +5<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Flygon| +80<br>HP| +2.0x<br>P-DMG| +8<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Cacnea| +50<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.9x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Cacturne| +70<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Swablu| +45<br>HP| +1.4x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Altaria| +75<br>HP| +1.7x<br>P-DMG| +9<br>P-Def| +1.7x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Altaria<br>Mega| +75<br>HP| +2.1x<br>P-DMG| +11<br>P-Def| +2.1x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Zangoose| +73<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Seviper| +73<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Lunatone| +90<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Solrock| +90<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Barboach| +50<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Whiscash| +110<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Corphish| +43<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Crawdaunt| +63<br>HP| +2.2x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Baltoy| +40<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Claydol| +60<br>HP| +1.7x<br>P-DMG| +10<br>P-Def| +1.7x<br>M-DMG| +12<br>M-Def| +0.4<br>Speed|
+| Lileep| +66<br>HP| +1.4x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Cradily| +86<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.8x<br>M-DMG| +10<br>M-Def| +0.2<br>Speed|
+| Anorith| +45<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Armaldo| +75<br>HP| +2.2x<br>P-DMG| +10<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Feebas| +20<br>HP| +1.1x<br>P-DMG| +2<br>P-Def| +1.1x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Milotic| +95<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +12<br>M-Def| +0.4<br>Speed|
+| Castform| +70<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Castform<br>Sunny| +70<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Castform<br>Rainy| +70<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Castform<br>Snowy| +70<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Kecleon| +60<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +12<br>M-Def| +0.2<br>Speed|
+| Shuppet| +44<br>HP| +1.8x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Banette| +64<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Banette<br>Mega| +64<br>HP| +2.6x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Duskull| +20<br>HP| +1.4x<br>P-DMG| +9<br>P-Def| +1.3x<br>M-DMG| +9<br>M-Def| +0.1<br>Speed|
+| Dusclops| +40<br>HP| +1.7x<br>P-DMG| +13<br>P-Def| +1.6x<br>M-DMG| +13<br>M-Def| +0.1<br>Speed|
+| Tropius| +99<br>HP| +1.7x<br>P-DMG| +8<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Chimecho| +75<br>HP| +1.5x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Absol| +65<br>HP| +2.3x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Absol<br>Mega| +65<br>HP| +2.5x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Wynaut| +95<br>HP| +1.2x<br>P-DMG| +4<br>P-Def| +1.2x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Snorunt| +50<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Glalie| +80<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Glalie<br>Mega| +80<br>HP| +2.2x<br>P-DMG| +8<br>P-Def| +2.2x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Spheal| +70<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Sealeo| +90<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Walrein| +110<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Clamperl| +35<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Huntail| +55<br>HP| +2.0x<br>P-DMG| +10<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Gorebyss| +55<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Relicanth| +100<br>HP| +1.9x<br>P-DMG| +13<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Luvdisc| +43<br>HP| +1.3x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Bagon| +45<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Shelgon| +65<br>HP| +1.9x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Salamence| +95<br>HP| +2.4x<br>P-DMG| +8<br>P-Def| +2.1x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Salamence<br>Mega| +95<br>HP| +2.5x<br>P-DMG| +13<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.6<br>Speed|
+| Beldum| +40<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Metang| +60<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Metagross| +80<br>HP| +2.4x<br>P-DMG| +13<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Metagross<br>Mega| +80<br>HP| +2.5x<br>P-DMG| +15<br>P-Def| +2.0x<br>M-DMG| +11<br>M-Def| +0.6<br>Speed|
+| Regirock| +80<br>HP| +2.0x<br>P-DMG| +20<br>P-Def| +1.5x<br>M-DMG| +10<br>M-Def| +0.2<br>Speed|
+| Regice| +80<br>HP| +1.5x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +20<br>M-Def| +0.2<br>Speed|
+| Registeel| +80<br>HP| +1.8x<br>P-DMG| +15<br>P-Def| +1.8x<br>M-DMG| +15<br>M-Def| +0.2<br>Speed|
+| Latias| +80<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +2.1x<br>M-DMG| +13<br>M-Def| +0.6<br>Speed|
+| Latias<br>Mega| +80<br>HP| +2.0x<br>P-DMG| +12<br>P-Def| +2.4x<br>M-DMG| +15<br>M-Def| +0.6<br>Speed|
+| Latios| +80<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +2.3x<br>M-DMG| +11<br>M-Def| +0.6<br>Speed|
+| Latios<br>Mega| +80<br>HP| +2.3x<br>P-DMG| +10<br>P-Def| +2.6x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Kyogre| +100<br>HP| +2.0x<br>P-DMG| +9<br>P-Def| +2.5x<br>M-DMG| +14<br>M-Def| +0.5<br>Speed|
+| Kyogre<br>Primal| +100<br>HP| +2.5x<br>P-DMG| +9<br>P-Def| +2.8x<br>M-DMG| +16<br>M-Def| +0.5<br>Speed|
+| Groudon| +100<br>HP| +2.5x<br>P-DMG| +14<br>P-Def| +2.0x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Groudon<br>Primal| +100<br>HP| +2.8x<br>P-DMG| +16<br>P-Def| +2.5x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Rayquaza| +105<br>HP| +2.5x<br>P-DMG| +9<br>P-Def| +2.5x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Rayquaza<br>Mega| +105<br>HP| +2.8x<br>P-DMG| +10<br>P-Def| +2.8x<br>M-DMG| +10<br>M-Def| +0.6<br>Speed|
+| Jirachi| +100<br>HP| +2.0x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Deoxys| +50<br>HP| +2.5x<br>P-DMG| +5<br>P-Def| +2.5x<br>M-DMG| +5<br>M-Def| +0.8<br>Speed|
+| Deoxys<br>Attack| +50<br>HP| +2.8x<br>P-DMG| +2<br>P-Def| +2.8x<br>M-DMG| +2<br>M-Def| +0.8<br>Speed|
+| Deoxys<br>Defense| +50<br>HP| +1.7x<br>P-DMG| +16<br>P-Def| +1.7x<br>M-DMG| +16<br>M-Def| +0.5<br>Speed|
+| Deoxys<br>Speed| +50<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.9<br>Speed|
+| Turtwig| +55<br>HP| +1.7x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Grotle| +75<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Torterra| +95<br>HP| +2.1x<br>P-DMG| +10<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Chimchar| +44<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Monferno| +64<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Infernape| +76<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Piplup| +53<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Prinplup| +64<br>HP| +1.7x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Empoleon| +84<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +2.1x<br>M-DMG| +10<br>M-Def| +0.3<br>Speed|
+| Starly| +40<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Staravia| +55<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Staraptor| +85<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Bidoof| +59<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Bibarel| +79<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Kricketot| +37<br>HP| +1.2x<br>P-DMG| +4<br>P-Def| +1.2x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Kricketune| +77<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Shinx| +45<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Luxio| +60<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Luxray| +80<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Budew| +40<br>HP| +1.3x<br>P-DMG| +3<br>P-Def| +1.5x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Roserade| +60<br>HP| +1.7x<br>P-DMG| +6<br>P-Def| +2.2x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Cranidos| +67<br>HP| +2.2x<br>P-DMG| +4<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Rampardos| +97<br>HP| +2.6x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Shieldon| +30<br>HP| +1.4x<br>P-DMG| +11<br>P-Def| +1.4x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Bastiodon| +60<br>HP| +1.5x<br>P-DMG| +16<br>P-Def| +1.5x<br>M-DMG| +13<br>M-Def| +0.1<br>Speed|
+| Burmy<br>Plant Cloak| +40<br>HP| +1.3x<br>P-DMG| +4<br>P-Def| +1.3x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Burmy<br>Sandy Cloak| +40<br>HP| +1.3x<br>P-DMG| +4<br>P-Def| +1.3x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Burmy<br>Trash Cloak| +40<br>HP| +1.3x<br>P-DMG| +4<br>P-Def| +1.3x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Wormadam<br>Plant Cloak| +60<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +1.8x<br>M-DMG| +10<br>M-Def| +0.2<br>Speed|
+| Wormadam<br>Sandy Cloak| +60<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Wormadam<br>Trash Cloak| +60<br>HP| +1.7x<br>P-DMG| +9<br>P-Def| +1.7x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Mothim| +70<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Combee| +30<br>HP| +1.3x<br>P-DMG| +4<br>P-Def| +1.3x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Vespiquen| +70<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.8x<br>M-DMG| +10<br>M-Def| +0.2<br>Speed|
+| Pachirisu| +60<br>HP| +1.4x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Buizel| +55<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +3<br>M-Def| +0.4<br>Speed|
+| Floatzel| +85<br>HP| +2.0x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.6<br>Speed|
+| Cherubi| +45<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Cherrim<br>Overcast| +70<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Cherrim<br>Sunshine| +70<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Shellos<br>West Sea| +76<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Shellos<br>East Sea| +76<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Gastrodon<br>West Sea| +111<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Gastrodon<br>East Sea| +111<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Ambipom| +75<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Drifloon| +90<br>HP| +1.5x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Drifblim| +150<br>HP| +1.8x<br>P-DMG| +4<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Buneary| +55<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Lopunny| +65<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +1.5x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Lopunny<br>Mega| +65<br>HP| +2.4x<br>P-DMG| +9<br>P-Def| +1.5x<br>M-DMG| +9<br>M-Def| +0.7<br>Speed|
+| Mismagius| +60<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Honchkrow| +100<br>HP| +2.2x<br>P-DMG| +5<br>P-Def| +2.0x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Glameow| +49<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.4<br>Speed|
+| Purugly| +71<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.6<br>Speed|
+| Chingling| +45<br>HP| +1.3x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Stunky| +63<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Skuntank| +103<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.7x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Bronzor| +57<br>HP| +1.2x<br>P-DMG| +8<br>P-Def| +1.2x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Bronzong| +67<br>HP| +1.9x<br>P-DMG| +11<br>P-Def| +1.8x<br>M-DMG| +11<br>M-Def| +0.2<br>Speed|
+| Bonsly| +50<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.1x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Mime Jr.| +20<br>HP| +1.2x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Happiny| +100<br>HP| +1.1x<br>P-DMG| +0<br>P-Def| +1.1x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Chatot| +76<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.9x<br>M-DMG| +4<br>M-Def| +0.5<br>Speed|
+| Spiritomb| +50<br>HP| +1.9x<br>P-DMG| +10<br>P-Def| +1.9x<br>M-DMG| +10<br>M-Def| +0.2<br>Speed|
+| Gible| +58<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Gabite| +68<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Garchomp| +108<br>HP| +2.3x<br>P-DMG| +9<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Garchomp<br>Mega| +108<br>HP| +2.7x<br>P-DMG| +11<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Munchlax| +135<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +8<br>M-Def| +0.0<br>Speed|
+| Riolu| +40<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Lucario| +70<br>HP| +2.1x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Lucario<br>Mega| +70<br>HP| +2.5x<br>P-DMG| +8<br>P-Def| +2.4x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Hippopotas| +68<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Hippowdon| +108<br>HP| +2.1x<br>P-DMG| +11<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Skorupi| +40<br>HP| +1.5x<br>P-DMG| +9<br>P-Def| +1.3x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Drapion| +70<br>HP| +1.9x<br>P-DMG| +11<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Croagunk| +48<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Toxicroak| +83<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Carnivine| +74<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Finneon| +49<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Lumineon| +69<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Mantyke| +45<br>HP| +1.2x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +12<br>M-Def| +0.2<br>Speed|
+| Snover| +60<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Abomasnow| +90<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Abomasnow<br>Mega| +90<br>HP| +2.3x<br>P-DMG| +10<br>P-Def| +2.3x<br>M-DMG| +10<br>M-Def| +0.1<br>Speed|
+| Weavile| +70<br>HP| +2.2x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Magnezone| +70<br>HP| +1.7x<br>P-DMG| +11<br>P-Def| +2.3x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Lickilicky| +110<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Rhyperior| +115<br>HP| +2.4x<br>P-DMG| +13<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Tangrowth| +100<br>HP| +2.0x<br>P-DMG| +12<br>P-Def| +2.1x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Electivire| +75<br>HP| +2.2x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Magmortar| +75<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Togekiss| +85<br>HP| +1.5x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +11<br>M-Def| +0.4<br>Speed|
+| Yanmega| +86<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +2.2x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Leafeon| +65<br>HP| +2.1x<br>P-DMG| +13<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Glaceon| +65<br>HP| +1.6x<br>P-DMG| +11<br>P-Def| +2.3x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Gliscor| +75<br>HP| +1.9x<br>P-DMG| +12<br>P-Def| +1.4x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Mamoswine| +110<br>HP| +2.3x<br>P-DMG| +8<br>P-Def| +1.7x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Porygon-Z| +85<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +2.4x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Gallade| +68<br>HP| +2.2x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +11<br>M-Def| +0.4<br>Speed|
+| Gallade<br>Mega| +68<br>HP| +2.6x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +11<br>M-Def| +0.6<br>Speed|
+| Probopass| +60<br>HP| +1.6x<br>P-DMG| +14<br>P-Def| +1.8x<br>M-DMG| +15<br>M-Def| +0.2<br>Speed|
+| Dusknoir| +45<br>HP| +2.0x<br>P-DMG| +13<br>P-Def| +1.6x<br>M-DMG| +13<br>M-Def| +0.2<br>Speed|
+| Froslass| +70<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Rotom| +50<br>HP| +1.5x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Rotom<br>Heat| +50<br>HP| +1.6x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Rotom<br>Wash| +50<br>HP| +1.6x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Rotom<br>Frost| +50<br>HP| +1.6x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Rotom<br>Fan| +50<br>HP| +1.6x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Rotom<br>Mow| +50<br>HP| +1.6x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Uxie| +75<br>HP| +1.8x<br>P-DMG| +13<br>P-Def| +1.8x<br>M-DMG| +13<br>M-Def| +0.5<br>Speed|
+| Mesprit| +80<br>HP| +2.0x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Azelf| +75<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +2.2x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Dialga| +100<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.5x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Palkia| +90<br>HP| +2.2x<br>P-DMG| +10<br>P-Def| +2.5x<br>M-DMG| +12<br>M-Def| +0.5<br>Speed|
+| Heatran| +91<br>HP| +1.9x<br>P-DMG| +10<br>P-Def| +2.3x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Regigigas| +110<br>HP| +2.6x<br>P-DMG| +11<br>P-Def| +1.8x<br>M-DMG| +11<br>M-Def| +0.5<br>Speed|
+| Giratina| +150<br>HP| +2.0x<br>P-DMG| +12<br>P-Def| +2.0x<br>M-DMG| +12<br>M-Def| +0.5<br>Speed|
+| Giratina<br>Origin| +150<br>HP| +2.2x<br>P-DMG| +10<br>P-Def| +2.2x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Cresselia| +120<br>HP| +1.7x<br>P-DMG| +12<br>P-Def| +1.8x<br>M-DMG| +13<br>M-Def| +0.4<br>Speed|
+| Phione| +80<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Manaphy| +100<br>HP| +2.0x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Darkrai| +70<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +2.4x<br>M-DMG| +9<br>M-Def| +0.6<br>Speed|
+| Shaymin| +100<br>HP| +2.0x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Shaymin<br>Sky| +100<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.2x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Arceus| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Fire| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Water| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Electric| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Grass| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Ice| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Fighting| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Poison| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Ground| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Flying| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Psychic| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Bug| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Rock| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Ghost| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Dragon| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Dark| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Steel| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Arceus<br>Fairy| +120<br>HP| +2.2x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Victini| +100<br>HP| +2.0x<br>P-DMG| +10<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Snivy| +45<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Servine| +60<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Serperior| +75<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.6<br>Speed|
+| Tepig| +65<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Pignite| +90<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Emboar| +110<br>HP| +2.2x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Oshawott| +55<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Dewott| +75<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Samurott| +95<br>HP| +2.0x<br>P-DMG| +8<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Patrat| +45<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Watchog| +60<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Lillipup| +45<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.2x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Herdier| +65<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Stoutland| +85<br>HP| +2.1x<br>P-DMG| +9<br>P-Def| +1.4x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Purrloin| +41<br>HP| +1.5x<br>P-DMG| +3<br>P-Def| +1.5x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Liepard| +64<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pansage| +50<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Simisage| +75<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Pansear| +50<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Simisear| +75<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Panpour| +50<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Simipour| +75<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Munna| +76<br>HP| +1.2x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Musharna| +116<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +2.1x<br>M-DMG| +9<br>M-Def| +0.1<br>Speed|
+| Pidove| +50<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Tranquill| +62<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Unfezant<br>M| +80<br>HP| +2.1x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Unfezant<br>F| +80<br>HP| +2.1x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Blitzle| +45<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.5x<br>M-DMG| +3<br>M-Def| +0.4<br>Speed|
+| Zebstrika| +75<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Roggenrola| +55<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +1.2x<br>M-DMG| +2<br>M-Def| +0.1<br>Speed|
+| Boldore| +70<br>HP| +2.0x<br>P-DMG| +10<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Gigalith| +85<br>HP| +2.4x<br>P-DMG| +13<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Woobat| +65<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Swoobat| +67<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +5<br>M-Def| +0.6<br>Speed|
+| Drilbur| +60<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.3x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Excadrill| +110<br>HP| +2.4x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Audino| +103<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Audino<br>Mega| +103<br>HP| +1.6x<br>P-DMG| +12<br>P-Def| +1.8x<br>M-DMG| +12<br>M-Def| +0.2<br>Speed|
+| Timburr| +75<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.2x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Gurdurr| +85<br>HP| +2.0x<br>P-DMG| +8<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Conkeldurr| +105<br>HP| +2.4x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Tympole| +50<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Palpitoad| +75<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Seismitoad| +105<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Throh| +120<br>HP| +2.0x<br>P-DMG| +8<br>P-Def| +1.3x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Sawk| +75<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.3x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Sewaddle| +45<br>HP| +1.5x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Swadloon| +55<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +1.5x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Leavanny| +75<br>HP| +2.0x<br>P-DMG| +8<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Venipede| +30<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Whirlipede| +40<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +1.4x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Scolipede| +60<br>HP| +2.0x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Cottonee| +40<br>HP| +1.3x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Whimsicott| +60<br>HP| +1.7x<br>P-DMG| +8<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Petilil| +45<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Lilligant| +70<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Basculin<br>Red Stripe| +70<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Basculin<br>Blue Stripe| +70<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Sandile| +50<br>HP| +1.7x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Krokorok| +60<br>HP| +1.8x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Krookodile| +95<br>HP| +2.2x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Darumaka| +70<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.1x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Darumaka<br>Galar| +70<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.1x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Darmanitan| +105<br>HP| +2.4x<br>P-DMG| +5<br>P-Def| +1.3x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Darmanitan<br>Zen Mode| +105<br>HP| +1.3x<br>P-DMG| +10<br>P-Def| +2.4x<br>M-DMG| +10<br>M-Def| +0.3<br>Speed|
+| Darmanitan<br>Galar| +105<br>HP| +2.4x<br>P-DMG| +5<br>P-Def| +1.3x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Darmanitan<br>Galar Zen Mode| +105<br>HP| +2.6x<br>P-DMG| +5<br>P-Def| +1.3x<br>M-DMG| +5<br>M-Def| +0.7<br>Speed|
+| Maractus| +75<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Dwebble| +50<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Crustle| +70<br>HP| +2.0x<br>P-DMG| +12<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Scraggy| +50<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Scrafty| +65<br>HP| +1.9x<br>P-DMG| +11<br>P-Def| +1.4x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Sigilyph| +72<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Yamask| +38<br>HP| +1.3x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Yamask<br>Galar| +38<br>HP| +1.3x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Cofagrigus| +58<br>HP| +1.5x<br>P-DMG| +14<br>P-Def| +1.9x<br>M-DMG| +10<br>M-Def| +0.1<br>Speed|
+| Tirtouga| +54<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Carracosta| +74<br>HP| +2.1x<br>P-DMG| +13<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Archen| +55<br>HP| +2.1x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Archeops| +75<br>HP| +2.4x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Trubbish| +50<br>HP| +1.5x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Garbodor| +80<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Garbodor<br>Gigantamax| +80<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Zorua| +40<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.8x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Zoroark| +60<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.2x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Minccino| +55<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Cinccino| +75<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Gothita| +45<br>HP| +1.3x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Gothorita| +60<br>HP| +1.4x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Gothitelle| +70<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Solosis| +45<br>HP| +1.3x<br>P-DMG| +4<br>P-Def| +2.0x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Duosion| +65<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +2.2x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Reuniclus| +110<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.2x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Ducklett| +62<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Swanna| +75<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Vanillite| +36<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Vanillish| +51<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Vanilluxe| +71<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +2.1x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Deerling<br>Spring| +60<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Deerling<br>Summer| +60<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Deerling<br>Autumn| +60<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Deerling<br>Winter| +60<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Sawsbuck<br>Spring| +80<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Sawsbuck<br>Summer| +80<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Sawsbuck<br>Autumn| +80<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Sawsbuck<br>Winter| +80<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Emolga| +55<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Karrablast| +50<br>HP| +1.8x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Escavalier| +70<br>HP| +2.4x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +10<br>M-Def| +0.1<br>Speed|
+| Foongus| +69<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Amoonguss| +114<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Frillish<br>M| +55<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Frillish<br>F| +55<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Jellicent<br>M| +100<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +10<br>M-Def| +0.3<br>Speed|
+| Jellicent<br>F| +100<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +10<br>M-Def| +0.3<br>Speed|
+| Alomomola| +165<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Joltik| +50<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Galvantula| +70<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Ferroseed| +44<br>HP| +1.5x<br>P-DMG| +9<br>P-Def| +1.2x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Ferrothorn| +74<br>HP| +1.9x<br>P-DMG| +13<br>P-Def| +1.5x<br>M-DMG| +11<br>M-Def| +0.1<br>Speed|
+| Klink| +40<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Klang| +60<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Klinklang| +60<br>HP| +2.0x<br>P-DMG| +11<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Tynamo| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Eelektrik| +65<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Eelektross| +85<br>HP| +2.1x<br>P-DMG| +8<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Elgyem| +55<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Beheeyem| +75<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Litwick| +50<br>HP| +1.3x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Lampent| +60<br>HP| +1.4x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Chandelure| +60<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +2.5x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Axew| +46<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.3x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Fraxure| +66<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Haxorus| +76<br>HP| +2.5x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Cubchoo| +55<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Beartic| +95<br>HP| +2.3x<br>P-DMG| +8<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Cryogonal| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +13<br>M-Def| +0.5<br>Speed|
+| Shelmet| +50<br>HP| +1.4x<br>P-DMG| +8<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Accelgor| +80<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.7<br>Speed|
+| Stunfisk| +109<br>HP| +1.7x<br>P-DMG| +8<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Stunfisk<br>Galar| +109<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Mienfoo| +45<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Mienshao| +65<br>HP| +2.2x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Druddigon| +77<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Golett| +59<br>HP| +1.7x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Golurk| +89<br>HP| +2.2x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Pawniard| +45<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Bisharp| +65<br>HP| +2.2x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Bouffalant| +95<br>HP| +2.1x<br>P-DMG| +9<br>P-Def| +1.4x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Rufflet| +70<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Braviary| +100<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Vullaby| +70<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Mandibuzz| +110<br>HP| +1.6x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Heatmor| +85<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Durant| +58<br>HP| +2.1x<br>P-DMG| +11<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.5<br>Speed|
+| Deino| +52<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Zweilous| +72<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Hydreigon| +92<br>HP| +2.0x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Larvesta| +55<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Volcarona| +85<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.4x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Cobalion| +91<br>HP| +1.9x<br>P-DMG| +12<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Terrakion| +91<br>HP| +2.3x<br>P-DMG| +9<br>P-Def| +1.7x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Virizion| +91<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +12<br>M-Def| +0.5<br>Speed|
+| Tornadus| +79<br>HP| +2.1x<br>P-DMG| +7<br>P-Def| +2.2x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Tornadus<br>Therian| +79<br>HP| +2.0x<br>P-DMG| +8<br>P-Def| +2.1x<br>M-DMG| +9<br>M-Def| +0.6<br>Speed|
+| Thundurus| +79<br>HP| +2.1x<br>P-DMG| +7<br>P-Def| +2.2x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Thundurus<br>Therian| +79<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.5x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Reshiram| +100<br>HP| +2.2x<br>P-DMG| +10<br>P-Def| +2.5x<br>M-DMG| +12<br>M-Def| +0.5<br>Speed|
+| Zekrom| +100<br>HP| +2.5x<br>P-DMG| +12<br>P-Def| +2.2x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Landorus| +89<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +2.1x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Landorus<br>Therian| +89<br>HP| +2.5x<br>P-DMG| +9<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Kyurem| +125<br>HP| +2.3x<br>P-DMG| +9<br>P-Def| +2.3x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Kyurem<br>White| +125<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +2.7x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Kyurem<br>Black| +125<br>HP| +2.7x<br>P-DMG| +10<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Keldeo| +91<br>HP| +1.7x<br>P-DMG| +9<br>P-Def| +2.3x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Keldeo<br>Resolute| +91<br>HP| +1.7x<br>P-DMG| +9<br>P-Def| +2.3x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Meloetta<br>Aria| +100<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +2.3x<br>M-DMG| +12<br>M-Def| +0.5<br>Speed|
+| Meloetta<br>Pirouette| +100<br>HP| +2.3x<br>P-DMG| +9<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Genesect| +71<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Genesect<br>Shock Drive| +71<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Genesect<br>Burn Drive| +71<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Genesect<br>Chill Drive| +71<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Genesect<br>Douse Drive| +71<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Chespin| +56<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Quilladin| +61<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Chesnaught| +88<br>HP| +2.1x<br>P-DMG| +12<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Fennekin| +40<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Braixen| +59<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Delphox| +75<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Froakie| +41<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Frogadier| +54<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Greninja| +72<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Greninja<br>Ash| +72<br>HP| +2.5x<br>P-DMG| +6<br>P-Def| +2.5x<br>M-DMG| +7<br>M-Def| +0.7<br>Speed|
+| Bunnelby| +38<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Diggersby| +85<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.5x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Fletchling| +45<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Fletchinder| +62<br>HP| +1.7x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Talonflame| +78<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Scatterbug| +38<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.3x<br>M-DMG| +2<br>M-Def| +0.2<br>Speed|
+| Spewpa| +45<br>HP| +1.2x<br>P-DMG| +6<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Vivillon<br>Meadow| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Archipelago| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Continental| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Elegant| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Garden| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>High Plains| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Icy Snow| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Jungle| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Marine| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Modern| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Monsoon| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Ocean| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Polar| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>River| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Sandstorm| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Savanna| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Sun| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Tundra| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Pokeball| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Vivillon<br>Fancy| +80<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Litleo| +62<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Pyroar<br>M| +86<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Pyroar<br>F| +86<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Flabebe<br>Red Flower| +44<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Flabebe<br>Yellow Flower| +44<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Flabebe<br>Orange Flower| +44<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Flabebe<br>Blue Flower| +44<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Flabebe<br>White Flower| +44<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Floette<br>Red Flower| +54<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Floette<br>Yellow Flower| +54<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Floette<br>Orange Flower| +54<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Floette<br>Blue Flower| +54<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Floette<br>White Flower| +54<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Floette<br>Eternal Flower| +54<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Florges<br>Red Flower| +78<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +15<br>M-Def| +0.4<br>Speed|
+| Florges<br>Yellow Flower| +78<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +15<br>M-Def| +0.4<br>Speed|
+| Florges<br>Orange Flower| +78<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +15<br>M-Def| +0.4<br>Speed|
+| Florges<br>Blue Flower| +78<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +15<br>M-Def| +0.4<br>Speed|
+| Florges<br>White Flower| +78<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +15<br>M-Def| +0.4<br>Speed|
+| Skiddo| +66<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Gogoat| +123<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Pancham| +67<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Pangoro| +95<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Furfrou| +75<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Furfrou<br>Heart Trim| +75<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Furfrou<br>Star Trim| +75<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Furfrou<br>Diamond Trim| +75<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Furfrou<br>Debutante Trim| +75<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Furfrou<br>Matron Trim| +75<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Furfrou<br>Dandy Trim| +75<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Furfrou<br>La Reine Trim| +75<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Furfrou<br>Kabuki Trim| +75<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Furfrou<br>Pharaoh Trim| +75<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Espurr| +62<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Meowstic<br>M| +74<br>HP| +1.5x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Meowstic<br>F| +74<br>HP| +1.5x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Honedge| +45<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Doublade| +59<br>HP| +2.1x<br>P-DMG| +15<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Aegislash<br>Shield| +60<br>HP| +1.5x<br>P-DMG| +14<br>P-Def| +1.5x<br>M-DMG| +14<br>M-Def| +0.3<br>Speed|
+| Aegislash<br>Blade| +60<br>HP| +2.4x<br>P-DMG| +5<br>P-Def| +2.4x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Spritzee| +78<br>HP| +1.5x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Aromatisse| +101<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Swirlix| +62<br>HP| +1.5x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Slurpuff| +82<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Inkay| +53<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Malamar| +86<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Binacle| +42<br>HP| +1.5x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Barbaracle| +72<br>HP| +2.0x<br>P-DMG| +11<br>P-Def| +1.5x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Skrelp| +50<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Dragalge| +65<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +2.0x<br>M-DMG| +12<br>M-Def| +0.2<br>Speed|
+| Clauncher| +50<br>HP| +1.5x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Clawitzer| +71<br>HP| +1.7x<br>P-DMG| +8<br>P-Def| +2.2x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Helioptile| +44<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Heliolisk| +62<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +2.1x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Tyrunt| +58<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Tyrantrum| +82<br>HP| +2.2x<br>P-DMG| +11<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Amaura| +77<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.7x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Aurorus| +123<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Sylveon| +95<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +13<br>M-Def| +0.3<br>Speed|
+| Hawlucha| +78<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Dedenne| +67<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Carbink| +50<br>HP| +1.5x<br>P-DMG| +15<br>P-Def| +1.5x<br>M-DMG| +15<br>M-Def| +0.2<br>Speed|
+| Goomy| +45<br>HP| +1.5x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Sliggoo| +68<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Goodra| +90<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +15<br>M-Def| +0.4<br>Speed|
+| Klefki| +57<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Phantump| +43<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Trevenant| +85<br>HP| +2.1x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Pumpkaboo<br>Small Size| +44<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Pumpkaboo<br>Average Size| +49<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Pumpkaboo<br>Large Size| +54<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Pumpkaboo<br>Super Size| +59<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Gourgeist<br>Small Size| +55<br>HP| +1.9x<br>P-DMG| +12<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Gourgeist<br>Average Size| +65<br>HP| +1.9x<br>P-DMG| +12<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Gourgeist<br>Large Size| +75<br>HP| +1.9x<br>P-DMG| +12<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Gourgeist<br>Super Size| +85<br>HP| +2.0x<br>P-DMG| +12<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Bergmite| +55<br>HP| +1.7x<br>P-DMG| +8<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Avalugg| +95<br>HP| +2.2x<br>P-DMG| +18<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Noibat| +40<br>HP| +1.3x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Noivern| +85<br>HP| +1.7x<br>P-DMG| +8<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Xerneas| +126<br>HP| +2.3x<br>P-DMG| +9<br>P-Def| +2.3x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Xerneas<br>Neutral| +126<br>HP| +2.3x<br>P-DMG| +9<br>P-Def| +2.3x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Yveltal| +126<br>HP| +2.3x<br>P-DMG| +9<br>P-Def| +2.3x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Zygarde<br>50%| +108<br>HP| +2.0x<br>P-DMG| +12<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Zygarde<br>10%| +54<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Zygarde<br>100%| +216<br>HP| +2.0x<br>P-DMG| +12<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Diancie| +50<br>HP| +2.0x<br>P-DMG| +15<br>P-Def| +2.0x<br>M-DMG| +15<br>M-Def| +0.2<br>Speed|
+| Diancie<br>Mega| +50<br>HP| +2.6x<br>P-DMG| +11<br>P-Def| +2.6x<br>M-DMG| +11<br>M-Def| +0.6<br>Speed|
+| Hoopa| +80<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +2.5x<br>M-DMG| +13<br>M-Def| +0.3<br>Speed|
+| Hoopa<br>Unbound| +80<br>HP| +2.6x<br>P-DMG| +6<br>P-Def| +2.7x<br>M-DMG| +13<br>M-Def| +0.4<br>Speed|
+| Volcanion| +80<br>HP| +2.1x<br>P-DMG| +12<br>P-Def| +2.3x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Rowlet| +68<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Dartrix| +78<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Decidueye| +78<br>HP| +2.1x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.3<br>Speed|
+| Litten| +45<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Torracat| +65<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Incineroar| +95<br>HP| +2.1x<br>P-DMG| +9<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Popplio| +50<br>HP| +1.5x<br>P-DMG| +5<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Brionne| +60<br>HP| +1.7x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Primarina| +80<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +2.3x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Pikipek| +35<br>HP| +1.8x<br>P-DMG| +3<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Trumbeak| +55<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Toucannon| +80<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Yungoos| +48<br>HP| +1.7x<br>P-DMG| +3<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Gumshoos| +88<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Grubbin| +47<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Charjabug| +57<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Vikavolt| +77<br>HP| +1.7x<br>P-DMG| +9<br>P-Def| +2.5x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Crabrawler| +47<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Crabominable| +97<br>HP| +2.3x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Oricorio<br>Baile Style| +75<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Oricorio<br>Pom-Pom Style| +75<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Oricorio<br>Pa'u Style| +75<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Oricorio<br>Sensu Style| +75<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Cutiefly| +40<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Ribombee| +60<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Rockruff| +45<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.3x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Lycanroc<br>Midday| +75<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Lycanroc<br>Midnight| +85<br>HP| +2.1x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Lycanroc<br>Dusk| +75<br>HP| +2.2x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Wishiwashi<br>Solo| +45<br>HP| +1.2x<br>P-DMG| +2<br>P-Def| +1.2x<br>M-DMG| +2<br>M-Def| +0.2<br>Speed|
+| Wishiwashi<br>School| +45<br>HP| +2.4x<br>P-DMG| +13<br>P-Def| +2.4x<br>M-DMG| +13<br>M-Def| +0.1<br>Speed|
+| Mareanie| +50<br>HP| +1.5x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Toxapex| +50<br>HP| +1.6x<br>P-DMG| +15<br>P-Def| +1.5x<br>M-DMG| +14<br>M-Def| +0.2<br>Speed|
+| Mudbray| +70<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Mudsdale| +100<br>HP| +2.2x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Dewpider| +38<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +7<br>M-Def| +0.1<br>Speed|
+| Araquanid| +68<br>HP| +1.7x<br>P-DMG| +9<br>P-Def| +1.5x<br>M-DMG| +13<br>M-Def| +0.2<br>Speed|
+| Fomantis| +40<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.5x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Lurantis| +70<br>HP| +2.0x<br>P-DMG| +9<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Morelull| +40<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.1<br>Speed|
+| Shiinotic| +60<br>HP| +1.4x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +10<br>M-Def| +0.1<br>Speed|
+| Salandit| +48<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Salazzle| +68<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Stufful| +70<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Bewear| +120<br>HP| +2.2x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Bounsweet| +42<br>HP| +1.3x<br>P-DMG| +3<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Steenee| +52<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Tsareena| +72<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +1.5x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Comfey| +51<br>HP| +1.5x<br>P-DMG| +9<br>P-Def| +1.8x<br>M-DMG| +11<br>M-Def| +0.5<br>Speed|
+| Oranguru| +90<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Passimian| +100<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Wimpod| +25<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.2x<br>M-DMG| +3<br>M-Def| +0.4<br>Speed|
+| Golisopod| +75<br>HP| +2.2x<br>P-DMG| +14<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Sandygast| +55<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Palossand| +85<br>HP| +1.8x<br>P-DMG| +11<br>P-Def| +2.0x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Pyukumuku| +55<br>HP| +1.6x<br>P-DMG| +13<br>P-Def| +1.3x<br>M-DMG| +13<br>M-Def| +0.0<br>Speed|
+| Type: Null| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Silvally| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Fighting| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Flying| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Poison| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Ground| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Rock| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Bug| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Ghost| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Steel| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Fire| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Water| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Grass| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Electric| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Psychic| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Ice| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Dragon| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Dark| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Silvally<br>Fairy| +95<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Minior<br>Red Core| +60<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Minior<br>Orange Core| +60<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Minior<br>Yellow Core| +60<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Minior<br>Green Core| +60<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Minior<br>Blue Core| +60<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Minior<br>Indigo Core| +60<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Minior<br>Violet Core| +60<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Minior<br>Meteor| +60<br>HP| +1.6x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +10<br>M-Def| +0.3<br>Speed|
+| Komala| +65<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Turtonator| +60<br>HP| +1.8x<br>P-DMG| +13<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Togedemaru| +65<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Mimikyu| +55<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.5x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Mimikyu<br>Busted| +55<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.5x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Bruxish| +68<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Drampa| +78<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +2.4x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Dhelmise| +70<br>HP| +2.3x<br>P-DMG| +10<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Jangmo-o| +45<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Hakamo-o| +55<br>HP| +1.8x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Kommo-o| +75<br>HP| +2.1x<br>P-DMG| +12<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Tapu Koko| +70<br>HP| +2.1x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.7<br>Speed|
+| Tapu Lele| +70<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +2.3x<br>M-DMG| +11<br>M-Def| +0.5<br>Speed|
+| Tapu Bulu| +70<br>HP| +2.3x<br>P-DMG| +11<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Tapu Fini| +70<br>HP| +1.8x<br>P-DMG| +11<br>P-Def| +1.9x<br>M-DMG| +13<br>M-Def| +0.4<br>Speed|
+| Cosmog| +43<br>HP| +1.3x<br>P-DMG| +3<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Cosmoem| +43<br>HP| +1.3x<br>P-DMG| +13<br>P-Def| +1.3x<br>M-DMG| +13<br>M-Def| +0.2<br>Speed|
+| Solgaleo| +137<br>HP| +2.4x<br>P-DMG| +10<br>P-Def| +2.1x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Lunala| +137<br>HP| +2.1x<br>P-DMG| +8<br>P-Def| +2.4x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Nihilego| +109<br>HP| +1.5x<br>P-DMG| +4<br>P-Def| +2.3x<br>M-DMG| +13<br>M-Def| +0.5<br>Speed|
+| Buzzwole| +107<br>HP| +2.4x<br>P-DMG| +13<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Pheromosa| +71<br>HP| +2.4x<br>P-DMG| +3<br>P-Def| +2.4x<br>M-DMG| +3<br>M-Def| +0.8<br>Speed|
+| Xurkitree| +83<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +2.7x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Celesteela| +97<br>HP| +2.0x<br>P-DMG| +10<br>P-Def| +2.1x<br>M-DMG| +10<br>M-Def| +0.3<br>Speed|
+| Kartana| +59<br>HP| +2.8x<br>P-DMG| +13<br>P-Def| +1.6x<br>M-DMG| +3<br>M-Def| +0.5<br>Speed|
+| Guzzlord| +223<br>HP| +2.0x<br>P-DMG| +5<br>P-Def| +2.0x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Necrozma| +97<br>HP| +2.1x<br>P-DMG| +10<br>P-Def| +2.3x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Necrozma<br>Dusk Mane| +97<br>HP| +2.6x<br>P-DMG| +12<br>P-Def| +2.1x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Necrozma<br>Dawn Wings| +97<br>HP| +2.1x<br>P-DMG| +10<br>P-Def| +2.6x<br>M-DMG| +12<br>M-Def| +0.4<br>Speed|
+| Necrozma<br>Ultra| +97<br>HP| +2.7x<br>P-DMG| +9<br>P-Def| +2.7x<br>M-DMG| +9<br>M-Def| +0.6<br>Speed|
+| Magearna| +80<br>HP| +1.9x<br>P-DMG| +11<br>P-Def| +2.3x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Magearna<br>Original| +80<br>HP| +1.9x<br>P-DMG| +11<br>P-Def| +2.3x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Marshadow| +90<br>HP| +2.2x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.6<br>Speed|
+| Poipole| +67<br>HP| +1.7x<br>P-DMG| +6<br>P-Def| +1.7x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Naganadel| +73<br>HP| +1.7x<br>P-DMG| +7<br>P-Def| +2.3x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Stakataka| +61<br>HP| +2.3x<br>P-DMG| +21<br>P-Def| +1.5x<br>M-DMG| +10<br>M-Def| +0.1<br>Speed|
+| Blacephalon| +53<br>HP| +2.3x<br>P-DMG| +5<br>P-Def| +2.5x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Zeraora| +88<br>HP| +2.1x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.7<br>Speed|
+| Meltan| +46<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Melmetal| +135<br>HP| +2.4x<br>P-DMG| +14<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Grookey| +50<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Thwackey| +70<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Rillaboom| +100<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Scorbunny| +50<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Raboot| +65<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Cinderace| +80<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Sobble| +50<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Drizzile| +65<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Inteleon| +70<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +2.2x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Skowvet| +70<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Greedent| +120<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.1<br>Speed|
+| Rookidee| +38<br>HP| +1.5x<br>P-DMG| +3<br>P-Def| +1.3x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Corvisquire| +68<br>HP| +1.7x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Corviknight| +98<br>HP| +1.9x<br>P-DMG| +10<br>P-Def| +1.5x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Corviknight<br>Gigantamax| +98<br>HP| +1.9x<br>P-DMG| +10<br>P-Def| +1.5x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Blipbug| +25<br>HP| +1.2x<br>P-DMG| +2<br>P-Def| +1.2x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Dottler| +50<br>HP| +1.4x<br>P-DMG| +8<br>P-Def| +1.5x<br>M-DMG| +9<br>M-Def| +0.1<br>Speed|
+| Orbeetle| +60<br>HP| +1.4x<br>P-DMG| +11<br>P-Def| +1.8x<br>M-DMG| +12<br>M-Def| +0.5<br>Speed|
+| Orbeetle<br>Gigantamax| +60<br>HP| +1.4x<br>P-DMG| +11<br>P-Def| +1.8x<br>M-DMG| +12<br>M-Def| +0.5<br>Speed|
+| Nickit| +40<br>HP| +1.3x<br>P-DMG| +2<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Thievul| +70<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Gossifleur| +40<br>HP| +1.4x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Eldegoss| +60<br>HP| +1.5x<br>P-DMG| +9<br>P-Def| +1.8x<br>M-DMG| +12<br>M-Def| +0.3<br>Speed|
+| Wooloo| +42<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Dubwool| +72<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Chewtle| +50<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Drednaw| +90<br>HP| +2.1x<br>P-DMG| +9<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Drednaw<br>Gigantamax| +90<br>HP| +2.1x<br>P-DMG| +9<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Yamper| +59<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Boltund| +69<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Rolycoly| +30<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.1<br>Speed|
+| Carkol| +80<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Coalossal| +110<br>HP| +1.8x<br>P-DMG| +12<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.1<br>Speed|
+| Coalossal<br>Gigantamax| +110<br>HP| +1.8x<br>P-DMG| +12<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.1<br>Speed|
+| Applin| +40<br>HP| +1.4x<br>P-DMG| +8<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Flapple| +70<br>HP| +2.1x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Flapple<br>Gigantamax| +70<br>HP| +2.1x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Appletun| +110<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Appletun<br>Gigantamax| +110<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Silicobra| +52<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Sandaconda| +72<br>HP| +2.1x<br>P-DMG| +12<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Sandaconda<br>Gigantamax| +72<br>HP| +2.1x<br>P-DMG| +12<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Cramorant| +70<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Cramorant<br>Gulping| +70<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Cramorant<br>Gorging| +70<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.4<br>Speed|
+| Arrokuda| +41<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
+| Barraskewda| +61<br>HP| +2.2x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.7<br>Speed|
+| Toxel| +40<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.5x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Toxtricity<br>Amped| +75<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Toxtricity<br>Low Key| +75<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Toxtricity<br>Gigantamax| +<br>HP| +0x<br>P-DMG| +0<br>P-Def| +0x<br>M-DMG| +0<br>M-Def| +0<br>Speed|
+| Sizzlipede| +50<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Centiskorch| +100<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Centiskorch<br>Gigantamax| +100<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Clobbopus| +50<br>HP| +1.7x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Grapploct| +80<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.2<br>Speed|
+| Sinistea<br>Phony| +40<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Sinistea<br>Antique| +40<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Polteageist<br>Phony| +60<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.3x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Polteageist<br>Antique| +60<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.3x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Hatenna| +42<br>HP| +1.3x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Hattrem| +57<br>HP| +1.4x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Hatterene| +57<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +2.4x<br>M-DMG| +10<br>M-Def| +0.1<br>Speed|
+| Hatterene<br>Gigantamax| +57<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +2.4x<br>M-DMG| +10<br>M-Def| +0.1<br>Speed|
+| Impidimp| +45<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Morgrem| +65<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.8x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Grimmsnarl| +95<br>HP| +2.2x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Grimmsnarl<br>Gigantamax| +95<br>HP| +2.2x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Obstagoon| +93<br>HP| +1.9x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Perrserker| +70<br>HP| +2.1x<br>P-DMG| +10<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Cursola| +60<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +2.5x<br>M-DMG| +13<br>M-Def| +0.1<br>Speed|
+| Sirfetch'd| +62<br>HP| +2.4x<br>P-DMG| +9<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Mr. Rime| +80<br>HP| +1.9x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +10<br>M-Def| +0.3<br>Speed|
+| Runerigus| +58<br>HP| +1.9x<br>P-DMG| +14<br>P-Def| +1.5x<br>M-DMG| +10<br>M-Def| +0.1<br>Speed|
+| Milcery| +45<br>HP| +1.4x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Alcremie<br>Vanilla Cream| +65<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +12<br>M-Def| +0.3<br>Speed|
+| Alcremie<br>Ruby Cream| +65<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +12<br>M-Def| +0.3<br>Speed|
+| Alcremie<br>Matcha Cream| +65<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +12<br>M-Def| +0.3<br>Speed|
+| Alcremie<br>Mint Cream| +65<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +12<br>M-Def| +0.3<br>Speed|
+| Alcremie<br>Lemon Cream| +65<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +12<br>M-Def| +0.3<br>Speed|
+| Alcremie<br>Salted Cream| +65<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +12<br>M-Def| +0.3<br>Speed|
+| Alcremie<br>Ruby Swirl| +65<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +12<br>M-Def| +0.3<br>Speed|
+| Alcremie<br>Caramel Swirl| +65<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +12<br>M-Def| +0.3<br>Speed|
+| Alcremie<br>Rainbow Cream| +65<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +12<br>M-Def| +0.3<br>Speed|
+| Alcremie<br>Gigantamax| +65<br>HP| +1.6x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +12<br>M-Def| +0.3<br>Speed|
+| Falinks| +65<br>HP| +2.0x<br>P-DMG| +10<br>P-Def| +1.7x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Pincurchin| +48<br>HP| +2.0x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Snom| +30<br>HP| +1.2x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.1<br>Speed|
+| Frosmoth| +70<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Stonjourner| +100<br>HP| +2.2x<br>P-DMG| +13<br>P-Def| +1.2x<br>M-DMG| +2<br>M-Def| +0.3<br>Speed|
+| Eiscue| +75<br>HP| +1.8x<br>P-DMG| +11<br>P-Def| +1.6x<br>M-DMG| +9<br>M-Def| +0.2<br>Speed|
+| Eiscue<br>Noice| +75<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.7<br>Speed|
+| Indeedee<br>M| +60<br>HP| +1.6x<br>P-DMG| +5<br>P-Def| +2.0x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Indeedee<br>F| +70<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Morpeko| +58<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Morpeko<br>Hangry| +58<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Cufant| +72<br>HP| +1.8x<br>P-DMG| +4<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
+| Copperajah| +122<br>HP| +2.3x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Copperajah<br>Gigantamax| +122<br>HP| +2.3x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Dracozolt| +90<br>HP| +2.0x<br>P-DMG| +9<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Arctozolt| +90<br>HP| +2.0x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.3<br>Speed|
+| Dracovish| +90<br>HP| +1.9x<br>P-DMG| +10<br>P-Def| +1.7x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Arctovish| +90<br>HP| +1.9x<br>P-DMG| +10<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Duraludon| +70<br>HP| +1.9x<br>P-DMG| +11<br>P-Def| +2.2x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Duraludon<br>Gigantamax| +70<br>HP| +1.9x<br>P-DMG| +11<br>P-Def| +2.2x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Dreepy| +28<br>HP| +1.6x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.4<br>Speed|
+| Drakloak| +68<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Dragapult| +88<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +2.0x<br>M-DMG| +7<br>M-Def| +0.7<br>Speed|
+| Zacian| +92<br>HP| +2.3x<br>P-DMG| +11<br>P-Def| +1.8x<br>M-DMG| +11<br>M-Def| +0.7<br>Speed|
+| Zacian<br>Crowned| +92<br>HP| +2.7x<br>P-DMG| +11<br>P-Def| +1.8x<br>M-DMG| +11<br>M-Def| +0.7<br>Speed|
+| Zamazenta| +92<br>HP| +2.3x<br>P-DMG| +11<br>P-Def| +1.8x<br>M-DMG| +11<br>M-Def| +0.7<br>Speed|
+| Zamazenta<br>Crowned| +92<br>HP| +2.3x<br>P-DMG| +14<br>P-Def| +1.8x<br>M-DMG| +14<br>M-Def| +0.6<br>Speed|
+| Eternatus| +140<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +2.5x<br>M-DMG| +9<br>M-Def| +0.7<br>Speed|
+| Eternatus<br>Eternamax| +255<br>HP| +2.1x<br>P-DMG| +25<br>P-Def| +2.2x<br>M-DMG| +25<br>M-Def| +0.7<br>Speed|
+| Incineraffe| +90<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +13<br>M-Def| +0.5<br>Speed|
+| Syclar| +40<br>HP| +1.8x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +3<br>M-Def| +0.5<br>Speed|
+| Syclant| +70<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Revenankh| +90<br>HP| +2.0x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Embirch| +60<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Flarelm| +90<br>HP| +1.5x<br>P-DMG| +9<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Pyroak| +120<br>HP| +1.7x<br>P-DMG| +10<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Breezi| +50<br>HP| +1.5x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Fidgit| +95<br>HP| +1.8x<br>P-DMG| +10<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Rebble| +45<br>HP| +1.2x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Tactite| +70<br>HP| +1.4x<br>P-DMG| +6<br>P-Def| +2.0x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Stratagem| +90<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.2x<br>M-DMG| +7<br>M-Def| +0.7<br>Speed|
+| Privatyke| +65<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
+| Arghonaut| +105<br>HP| +2.1x<br>P-DMG| +9<br>P-Def| +1.7x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Nohface| +<br>HP| +0x<br>P-DMG| +0<br>P-Def| +0x<br>M-DMG| +0<br>M-Def| +0<br>Speed|
+| Kitsunoh| +80<br>HP| +2.0x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Monohm| +<br>HP| +0x<br>P-DMG| +0<br>P-Def| +0x<br>M-DMG| +0<br>M-Def| +0<br>Speed|
+| Duohm| +<br>HP| +0x<br>P-DMG| +0<br>P-Def| +0x<br>M-DMG| +0<br>M-Def| +0<br>Speed|
+| Cyclohm| +108<br>HP| +1.6x<br>P-DMG| +11<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| C-1| +<br>HP| +0x<br>P-DMG| +0<br>P-Def| +0x<br>M-DMG| +0<br>M-Def| +0<br>Speed|
+| Colossoil| +133<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Protowatt| +<br>HP| +0x<br>P-DMG| +0<br>P-Def| +0x<br>M-DMG| +0<br>M-Def| +0<br>Speed|
+| Krilowatt| +151<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Voodoll| +55<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Voodoom| +90<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Scratchet| +55<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.2x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Tomohawk| +105<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +2.1x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Necturine| +49<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Necturna| +64<br>HP| +2.2x<br>P-DMG| +10<br>P-Def| +1.9x<br>M-DMG| +12<br>M-Def| +0.4<br>Speed|
+| Mollux| +95<br>HP| +1.4x<br>P-DMG| +8<br>P-Def| +2.3x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
+| Cupra| +50<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
+| Argalis| +60<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +1.9x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Aurumoth| +110<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Brattler| +80<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.2x<br>M-DMG| +9<br>M-Def| +0.1<br>Speed|
+| Malaconda| +115<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +13<br>M-Def| +0.3<br>Speed|
+| Cawdet| +35<br>HP| +1.7x<br>P-DMG| +8<br>P-Def| +1.4x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Cawmodore| +50<br>HP| +1.9x<br>P-DMG| +13<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.6<br>Speed|
+| Volkritter| +60<br>HP| +1.3x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Volkraken| +100<br>HP| +1.4x<br>P-DMG| +8<br>P-Def| +2.4x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Snugglow| +40<br>HP| +1.4x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
+| Plasmanta| +60<br>HP| +1.6x<br>P-DMG| +11<br>P-Def| +2.3x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Floatoy| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +3<br>M-Def| +0.4<br>Speed|
+| Caimanoe| +73<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Naviathan| +103<br>HP| +2.1x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Crucibelle| +106<br>HP| +2.0x<br>P-DMG| +6<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Crucibelle<br>Mega| +106<br>HP| +2.4x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +12<br>M-Def| +0.6<br>Speed|
+| Pluffle| +74<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Kerfluffle| +84<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +2.1x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
+| Pajantom| +84<br>HP| +2.3x<br>P-DMG| +7<br>P-Def| +1.5x<br>M-DMG| +11<br>M-Def| +0.5<br>Speed|
+| Mumbao| +55<br>HP| +1.3x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
+| Jumbao| +92<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
+| Fawnifer| +49<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +4<br>M-Def| +0.4<br>Speed|
+| Electrelk| +59<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Caribolt| +84<br>HP| +2.1x<br>P-DMG| +8<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Smogecko| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.6x<br>M-DMG| +4<br>M-Def| +0.3<br>Speed|
+| Smoguana| +68<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.7x<br>M-DMG| +6<br>M-Def| +0.4<br>Speed|
+| Smokomodo| +88<br>HP| +2.2x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
+| Swirlpool| +61<br>HP| +1.5x<br>P-DMG| +7<br>P-Def| +1.5x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Coribalis| +76<br>HP| +1.7x<br>P-DMG| +9<br>P-Def| +1.6x<br>M-DMG| +7<br>M-Def| +0.2<br>Speed|
+| Snaelstrom| +91<br>HP| +1.9x<br>P-DMG| +11<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
+| Justyke| +72<br>HP| +1.7x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
+| Equilibra| +102<br>HP| +1.5x<br>P-DMG| +9<br>P-Def| +2.3x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
