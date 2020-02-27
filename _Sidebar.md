@@ -10,4 +10,5 @@
 ### Mechanics
 * [Pokemon Buffs](https://github.com/Sunfished/Pokemmon/wiki/Pokemon-Buffs)
 * [Evolving Pokemon](https://github.com/Sunfished/Pokemmon/wiki/Evolving-Pokemon)
+* [Evolution Changes](https://github.com/Sunfished/Pokemmon/wiki/Evolution-Changes)
 * [Changing Formes](https://github.com/Sunfished/Pokemmon/wiki/Changing-Formes)
