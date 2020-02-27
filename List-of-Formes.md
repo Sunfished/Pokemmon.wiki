@@ -1,0 +1,1 @@
+Currently, there is no way to obtain alternate forms of Pokemon. This does NOT include forms that can be obtained by evolving Pokemon, (ie. Spewpa can evolve to any Vivillon form).
