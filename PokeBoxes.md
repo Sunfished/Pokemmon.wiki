@@ -7,9 +7,9 @@ These contain Pokemon from the main series games
 |PokeBox|Base Stage Pokemon|Can be bought from the Professor|
 |PremierBox|Starter Pokemon|One is given to new players<br>Additional can be bought from the Professor|
 |NestBox|Baby Pokemon|Can be bought from the Professor|
-|Master|Legendary Pokemon|???|
-|Cherish|Mythical Pokemon|???|
-|Beast|Ultra Beasts|???|
+|MasterBox|Legendary Pokemon|???|
+|CherishBox|Mythical Pokemon|???|
+|BeastBox|Ultra Beasts|???|
 
 ## Special PokeBoxes
 These contain Fakemon, or Pokemon that are not canon
