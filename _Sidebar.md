@@ -7,6 +7,9 @@
 * [List of Formes](https://github.com/Sunfished/Pokemmon/wiki/List-of-Formes)
 * [List of Items](https://github.com/Sunfished/Pokemmon/wiki/List-of-Items)
 
+### Special Items
+* [PokeBoxes](https://github.com/Sunfished/Pokemmon/wiki/PokeBoxes)
+
 ### Mechanics
 * [Pokemon Buffs](https://github.com/Sunfished/Pokemmon/wiki/Pokemon-Buffs)
 * [Evolving Pokemon](https://github.com/Sunfished/Pokemmon/wiki/Evolving-Pokemon)
