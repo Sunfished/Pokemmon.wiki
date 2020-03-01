@@ -6,33 +6,33 @@ Use CTRL+F to easily find your Pokemon!
 
 | Name | Evolution |
 | ---- | --------- |
-| Bulbasaur| Ivysaur: 16 ExpCandyM|
-| Ivysaur| Venusaur: 32 ExpCandyL|
+| Bulbasaur| 16 ExpCandyM --> Ivysaur|
+| Ivysaur| 32 ExpCandyL --> Venusaur|
 | Venusaur|
-| Charmander| Charmeleon: 16 ExpCandyM|
-| Charmeleon| Charizard: 36 ExpCandyL|
+| Charmander| 16 ExpCandyM --> Charmeleon|
+| Charmeleon| 36 ExpCandyL --> Charizard|
 | Charizard|
-| Squirtle| Wartortle: 16 ExpCandyM|
-| Wartortle| Blastoise: 36 ExpCandyL|
+| Squirtle| 16 ExpCandyM --> Wartortle|
+| Wartortle| 36 ExpCandyL --> Blastoise|
 | Blastoise|
-| Caterpie| Metapod: 7 ExpCandyXS|
-| Metapod| Butterfree: 10 ExpCandyS|
+| Caterpie| 7 ExpCandyXS --> Metapod|
+| Metapod| 10 ExpCandyS --> Butterfree|
 | Butterfree|
-| Weedle| Kakuna: 7 ExpCandyXS|
-| Kakuna| Beedrill: 10 ExpCandyS|
+| Weedle| 7 ExpCandyXS --> Kakuna|
+| Kakuna| 10 ExpCandyS --> Beedrill|
 | Beedrill|
-| Pidgey| Pidgeotto: 18 ExpCandyS|
-| Pidgeotto| Pidgeot: 36 ExpCandyM|
+| Pidgey| 18 ExpCandyS --> Pidgeotto|
+| Pidgeotto| 36 ExpCandyM --> Pidgeot|
 | Pidgeot|
-| Rattata| Rattata: 20 ExpCandyXS|
-| Rattata - Alola| Raticate: 20 ExpCandyM + 1 MoonStone|
+| Rattata| 20 ExpCandyXS --> Rattata|
+| Rattata - Alola| 20 ExpCandyM + 1 MoonStone --> RaticateAlola|
 | Raticate|
 | Raticate - Alola|
-| Spearow| Fearow: 20 ExpCandyM|
+| Spearow| 20 ExpCandyM --> Fearow|
 | Fearow|
-| Ekans| Arbok: 22 ExpCandyM|
+| Ekans| 22 ExpCandyM --> Arbok|
 | Arbok|
-| Pikachu| Raichu: 1 ThunderStone<br>RaichuAlola: 1 ThunderStone + 1 Malasada|
+| Pikachu| 1 ThunderStone --> Raichu<br>1 ThunderStone + 1 Malasada --> RaichuAlola|
 | Pikachu - Cosplay|
 | Pikachu - Rock Star|
 | Pikachu - Belle|
@@ -49,203 +49,203 @@ Use CTRL+F to easily find your Pokemon!
 | Pikachu - Partner|
 | Raichu|
 | Raichu - Alola|
-| Sandshrew| Sandslash: 22 ExpCandyM|
-| Sandshrew - Alola| SandslashAlola: 1 IceStone|
+| Sandshrew| 22 ExpCandyM --> Sandslash|
+| Sandshrew - Alola| 1 IceStone --> SandslashAlola|
 | Sandslash|
 | Sandslash - Alola|
-| Nidoran-F| Nidorina: 16 ExpCandyS|
-| Nidorina| Nidoqueen: 1 MoonStone|
+| Nidoran-F| 16 ExpCandyS --> Nidorina|
+| Nidorina| 1 MoonStone --> Nidoqueen|
 | Nidoqueen|
-| Nidoran-M| Nidorino: 16 ExpCandyS|
-| Nidorino| Nidoking: 1 MoonStone|
+| Nidoran-M| 16 ExpCandyS --> Nidorino|
+| Nidorino| 1 MoonStone --> Nidoking|
 | Nidoking|
-| Clefairy| Clefable: 1 MoonStone|
+| Clefairy| 1 MoonStone --> Clefable|
 | Clefable|
-| Vulpix| Ninetales: 1 FireStone|
-| Vulpix - Alola| NinetalesAlola: 1 IceStone|
+| Vulpix| 1 FireStone --> Ninetales|
+| Vulpix - Alola| 1 IceStone --> NinetalesAlola|
 | Ninetales|
 | Ninetales - Alola|
-| Jigglypuff| Wigglytuff: 1 MoonStone|
+| Jigglypuff| 1 MoonStone --> Wigglytuff|
 | Wigglytuff|
-| Zubat| Golbat: 22 ExpCandyM|
-| Golbat| Crobat: 1 SootheBell|
-| Oddish| Gloom: 21 ExpCandyS|
-| Gloom| Vileplume: 1 LeafStone<br>Bellossom: 1 SunStone|
+| Zubat| 22 ExpCandyM --> Golbat|
+| Golbat| 1 SootheBell --> Crobat|
+| Oddish| 21 ExpCandyS --> Gloom|
+| Gloom| 1 LeafStone --> Vileplume<br>1 SunStone --> Bellossom|
 | Vileplume|
-| Paras| Parasect: 24 ExpCandyM|
+| Paras| 24 ExpCandyM --> Parasect|
 | Parasect|
-| Venonat| Venomoth: 31 ExpCandyM|
+| Venonat| 31 ExpCandyM --> Venomoth|
 | Venomoth|
-| Diglett| Dugtrio: 26 ExpCandyM|
-| Diglett - Alola| DugtrioAlola: 26 ExpCandyM|
+| Diglett| 26 ExpCandyM --> Dugtrio|
+| Diglett - Alola| 26 ExpCandyM --> DugtrioAlola|
 | Dugtrio|
 | Dugtrio - Alola|
-| Meowth| Persian: 28 ExpCandyM|
-| Meowth - Alola| PersianAlola: 1 SootheBell|
-| Meowth - Galar| Perrserker: 28 ExpCandyM|
+| Meowth| 28 ExpCandyM --> Persian|
+| Meowth - Alola| 1 SootheBell --> PersianAlola|
+| Meowth - Galar| 28 ExpCandyM --> Perrserker|
 | Persian|
 | Persian - Alola|
-| Psyduck| Golduck: 33 ExpCandyL|
+| Psyduck| 33 ExpCandyL --> Golduck|
 | Golduck|
-| Mankey| Primeape: 28 ExpCandyM|
+| Mankey| 28 ExpCandyM --> Primeape|
 | Primeape|
-| Growlithe| Arcanine: 1 FireStone|
+| Growlithe| 1 FireStone --> Arcanine|
 | Arcanine|
-| Poliwag| Poliwhirl: 25 ExpCandyS|
-| Poliwhirl| Poliwrath: 1 WaterStone<br>Politoed: 1 LinkCable + 1 KingsRock|
+| Poliwag| 25 ExpCandyS --> Poliwhirl|
+| Poliwhirl| 1 WaterStone --> Poliwrath<br>1 LinkCable + 1 KingsRock --> Politoed|
 | Poliwrath|
-| Abra| Kadabra: 16 ExpCandyM|
-| Kadabra| Alakazam: 1 LinkCable|
+| Abra| 16 ExpCandyM --> Kadabra|
+| Kadabra| 1 LinkCable --> Alakazam|
 | Alakazam|
-| Machop| Machoke: 28 ExpCandyM|
-| Machoke| Machamp: 1 LinkCable|
+| Machop| 28 ExpCandyM --> Machoke|
+| Machoke| 1 LinkCable --> Machamp|
 | Machamp|
-| Bellsprout| Weepinbell: 21 ExpCandyS|
-| Weepinbell| Victreebel: 1 LeafStone|
+| Bellsprout| 21 ExpCandyS --> Weepinbell|
+| Weepinbell| 1 LeafStone --> Victreebel|
 | Victreebel|
-| Tentacool| Tentacruel: 30 ExpCandyL|
+| Tentacool| 30 ExpCandyL --> Tentacruel|
 | Tentacruel|
-| Geodude| Graveler: 25 ExpCandyS|
-| Geodude - Alola| GravelerAlola: 25 ExpCandyS|
-| Graveler| Golem: 1 LinkCable|
-| Graveler - Alola| GolemAlola: 1 LinkCable|
+| Geodude| 25 ExpCandyS --> Graveler|
+| Geodude - Alola| 25 ExpCandyS --> GravelerAlola|
+| Graveler| 1 LinkCable --> Golem|
+| Graveler - Alola| 1 LinkCable --> GolemAlola|
 | Golem|
 | Golem - Alola|
-| Ponyta| Rapidash: 40 ExpCandyL|
-| Ponyta - Galar| RapidashGalar: 40 ExpCandyL|
+| Ponyta| 40 ExpCandyL --> Rapidash|
+| Ponyta - Galar| 40 ExpCandyL --> RapidashGalar|
 | Rapidash|
 | Rapidash - Galar|
-| Slowpoke| Slowbro: 37 ExpCandyM<br>Slowking: 1 LinkCable + 1 KingsRock|
+| Slowpoke| 37 ExpCandyM --> Slowbro<br>1 LinkCable + 1 KingsRock --> Slowking|
 | Slowbro|
-| Magnemite| Magneton: 30 ExpCandyM|
-| Magneton| Magnezone: 1 ThunderStone|
+| Magnemite| 30 ExpCandyM --> Magneton|
+| Magneton| 1 ThunderStone --> Magnezone|
 | Farfetch'd|
-| Farfetch'd - Galar| Sirfetchd: 1 GalarianLeek|
-| Doduo| Dodrio: 31 ExpCandyM|
+| Farfetch'd - Galar| 1 GalarianLeek --> Sirfetchd|
+| Doduo| 31 ExpCandyM --> Dodrio|
 | Dodrio|
-| Seel| Dewgong: 34 ExpCandyM|
+| Seel| 34 ExpCandyM --> Dewgong|
 | Dewgong|
-| Grimer| Muk: 38 ExpCandyL|
-| Grimer - Alola| MukAlola: 38 ExpCandyL|
+| Grimer| 38 ExpCandyL --> Muk|
+| Grimer - Alola| 38 ExpCandyL --> MukAlola|
 | Muk|
 | Muk - Alola|
-| Shellder| Cloyster: 1 WaterStone|
+| Shellder| 1 WaterStone --> Cloyster|
 | Cloyster|
-| Gastly| Haunter: 25 ExpCandyM|
-| Haunter| Gengar: 1 LinkCable|
+| Gastly| 25 ExpCandyM --> Haunter|
+| Haunter| 1 LinkCable --> Gengar|
 | Gengar|
-| Onix| Steelix: 1 LinkCable + 1 MetalCoat|
-| Drowzee| Hypno: 26 ExpCandyM|
+| Onix| 1 LinkCable + 1 MetalCoat --> Steelix|
+| Drowzee| 26 ExpCandyM --> Hypno|
 | Hypno|
-| Krabby| Kingler: 28 ExpCandyM|
+| Krabby| 28 ExpCandyM --> Kingler|
 | Kingler|
-| Voltorb| Electrode: 30 ExpCandyM|
+| Voltorb| 30 ExpCandyM --> Electrode|
 | Electrode|
-| Exeggcute| Exeggutor: 1 LeafStone<br>ExeggutorAlola: 1 LeafStone + 1 Malasada|
+| Exeggcute| 1 LeafStone --> Exeggutor<br>1 LeafStone + 1 Malasada --> ExeggutorAlola|
 | Exeggutor|
 | Exeggutor - Alola|
-| Cubone| Marowak: 28 ExpCandyM<br>MarowakAlola: 28 ExpCandyM + 1 MoonStone|
+| Cubone| 28 ExpCandyM --> Marowak<br>28 ExpCandyM + 1 MoonStone --> MarowakAlola|
 | Marowak|
 | Marowak - Alola|
 | Hitmonlee|
 | Hitmonchan|
-| Lickitung| Lickilicky: 1 TM|
-| Koffing| Weezing: 35 ExpCandyM<br>WeezingGalar: 1 WishingStar + 35 ExpCandyM|
+| Lickitung| 1 TM --> Lickilicky|
+| Koffing| 35 ExpCandyM --> Weezing<br>1 WishingStar + 35 ExpCandyM --> WeezingGalar|
 | Weezing|
 | Weezing - Galar|
-| Rhyhorn| Rhydon: 42 ExpCandyM|
-| Rhydon| Rhyperior: 1 LinkCable + 1 Protector|
-| Chansey| Blissey: 1 SootheBell|
-| Tangela| Tangrowth: 1 TM|
+| Rhyhorn| 42 ExpCandyM --> Rhydon|
+| Rhydon| 1 LinkCable + 1 Protector --> Rhyperior|
+| Chansey| 1 SootheBell --> Blissey|
+| Tangela| 1 TM --> Tangrowth|
 | Kangaskhan|
-| Horsea| Seadra: 32 ExpCandyM|
-| Seadra| Kingdra: 1 LinkCable + 1 DragonScale|
-| Goldeen| Seaking: 33 ExpCandyM|
+| Horsea| 32 ExpCandyM --> Seadra|
+| Seadra| 1 LinkCable + 1 DragonScale --> Kingdra|
+| Goldeen| 33 ExpCandyM --> Seaking|
 | Seaking|
-| Staryu| Starmie: 1 WaterStone|
+| Staryu| 1 WaterStone --> Starmie|
 | Starmie|
 | Mr. Mime|
-| Mr. Mime - Galar| MrRime: 42 ExpCandyL|
-| Scyther| Scizor: 1 LinkCable + 1 MetalCoat|
+| Mr. Mime - Galar| 42 ExpCandyL --> MrRime|
+| Scyther| 1 LinkCable + 1 MetalCoat --> Scizor|
 | Jynx|
-| Electabuzz| Electivire: 1 LinkCable + 1 Electrizer|
-| Magmar| Magmortar: 1 LinkCable + 1 Magmarizer|
+| Electabuzz| 1 LinkCable + 1 Electrizer --> Electivire|
+| Magmar| 1 LinkCable + 1 Magmarizer --> Magmortar|
 | Pinsir|
 | Tauros|
-| Magikarp| Gyarados: 20 ExpCandyL|
+| Magikarp| 20 ExpCandyL --> Gyarados|
 | Gyarados|
 | Lapras|
 | Ditto|
-| Eevee| Vaporeon: 1 WaterStone<br>Jolteon: 1 ThunderStone<br>Flareon: 1 FireStone<br>Espeon: 1 SunStone<br>Umbreon: 1 MoonStone<br>Glaceon: 1 IceStone<br>Leafeon: 1 LeafStone<br>Sylveon: 1 SootheBell + 1 TM|
+| Eevee| 1 WaterStone --> Vaporeon<br>1 ThunderStone --> Jolteon<br>1 FireStone --> Flareon<br>1 SunStone --> Espeon<br>1 MoonStone --> Umbreon<br>1 IceStone --> Glaceon<br>1 LeafStone --> Leafeon<br>1 SootheBell + 1 TM --> Sylveon|
 | Eevee - Partner|
 | Vaporeon|
 | Jolteon|
 | Flareon|
-| Porygon| Porygon2: 1 LinkCable + 1 UpGrade|
-| Omanyte| Omastar: 40 ExpCandyM|
+| Porygon| 1 LinkCable + 1 UpGrade --> Porygon2|
+| Omanyte| 40 ExpCandyM --> Omastar|
 | Omastar|
-| Kabuto| Kabutops: 40 ExpCandyM|
+| Kabuto| 40 ExpCandyM --> Kabutops|
 | Kabutops|
 | Aerodactyl|
 | Snorlax|
 | Articuno|
 | Zapdos|
 | Moltres|
-| Dratini| Dragonair: 30 ExpCandyM|
-| Dragonair| Dragonite: 55 ExpCandyXL|
+| Dratini| 30 ExpCandyM --> Dragonair|
+| Dragonair| 55 ExpCandyXL --> Dragonite|
 | Dragonite|
 | Mewtwo|
 | Mew|
-| Chikorita| Bayleef: 16 ExpCandyM|
-| Bayleef| Meganium: 32 ExpCandyL|
+| Chikorita| 16 ExpCandyM --> Bayleef|
+| Bayleef| 32 ExpCandyL --> Meganium|
 | Meganium|
-| Cyndaquil| Quilava: 14 ExpCandyM|
-| Quilava| Typhlosion: 36 ExpCandyL|
+| Cyndaquil| 14 ExpCandyM --> Quilava|
+| Quilava| 36 ExpCandyL --> Typhlosion|
 | Typhlosion|
-| Totodile| Croconaw: 18 ExpCandyM|
-| Croconaw| Feraligatr: 30 ExpCandyL|
+| Totodile| 18 ExpCandyM --> Croconaw|
+| Croconaw| 30 ExpCandyL --> Feraligatr|
 | Feraligatr|
-| Sentret| Furret: 15 ExpCandyM|
+| Sentret| 15 ExpCandyM --> Furret|
 | Furret|
-| Hoothoot| Noctowl: 20 ExpCandyM|
+| Hoothoot| 20 ExpCandyM --> Noctowl|
 | Noctowl|
-| Ledyba| Ledian: 18 ExpCandyS|
+| Ledyba| 18 ExpCandyS --> Ledian|
 | Ledian|
-| Spinarak| Ariados: 22 ExpCandyM|
+| Spinarak| 22 ExpCandyM --> Ariados|
 | Ariados|
 | Crobat|
-| Chinchou| Lanturn: 27 ExpCandyM|
+| Chinchou| 27 ExpCandyM --> Lanturn|
 | Lanturn|
-| Pichu| Pikachu: 1 SootheBell|
+| Pichu| 1 SootheBell --> Pikachu|
 | Pichu - Spiky-Eared|
-| Cleffa| Clefairy: 1 SootheBell|
-| Igglybuff| Jigglypuff: 1 SootheBell|
-| Togepi| Togetic: 1 SootheBell|
-| Togetic| Togekiss: 1 ShinyStone|
-| Natu| Xatu: 25 ExpCandyM|
+| Cleffa| 1 SootheBell --> Clefairy|
+| Igglybuff| 1 SootheBell --> Jigglypuff|
+| Togepi| 1 SootheBell --> Togetic|
+| Togetic| 1 ShinyStone --> Togekiss|
+| Natu| 25 ExpCandyM --> Xatu|
 | Xatu|
-| Mareep| Flaaffy: 15 ExpCandyS|
-| Flaaffy| Ampharos: 30 ExpCandyL|
+| Mareep| 15 ExpCandyS --> Flaaffy|
+| Flaaffy| 30 ExpCandyL --> Ampharos|
 | Ampharos|
 | Bellossom|
-| Marill| Azumarill: 18 ExpCandyM|
+| Marill| 18 ExpCandyM --> Azumarill|
 | Azumarill|
 | Sudowoodo|
 | Politoed|
-| Hoppip| Skiploom: 18 ExpCandyS|
-| Skiploom| Jumpluff: 27 ExpCandyM|
+| Hoppip| 18 ExpCandyS --> Skiploom|
+| Skiploom| 27 ExpCandyM --> Jumpluff|
 | Jumpluff|
-| Aipom| Ambipom: 1 TM|
-| Sunkern| Sunflora: 1 SunStone|
+| Aipom| 1 TM --> Ambipom|
+| Sunkern| 1 SunStone --> Sunflora|
 | Sunflora|
-| Yanma| Yanmega: 1 TM|
-| Wooper| Quagsire: 20 ExpCandyM|
+| Yanma| 1 TM --> Yanmega|
+| Wooper| 20 ExpCandyM --> Quagsire|
 | Quagsire|
 | Espeon|
 | Umbreon|
-| Murkrow| Honchkrow: 1 DuskStone|
+| Murkrow| 1 DuskStone --> Honchkrow|
 | Slowking|
-| Misdreavus| Mismagius: 1 DuskStone|
+| Misdreavus| 1 DuskStone --> Mismagius|
 | Unown - A|
 | Unown - B|
 | Unown - C|
@@ -276,184 +276,184 @@ Use CTRL+F to easily find your Pokemon!
 | Unown - ?|
 | Wobbuffet|
 | Girafarig|
-| Pineco| Forretress: 31 ExpCandyM|
+| Pineco| 31 ExpCandyM --> Forretress|
 | Forretress|
 | Dunsparce|
-| Gligar| Gliscor: 1 RazorFang + 1 MoonStone|
+| Gligar| 1 RazorFang + 1 MoonStone --> Gliscor|
 | Steelix|
-| Snubbull| Granbull: 23 ExpCandyM|
+| Snubbull| 23 ExpCandyM --> Granbull|
 | Granbull|
 | Qwilfish|
 | Scizor|
 | Shuckle|
 | Heracross|
-| Sneasel| Weavile: 1 RazorClaw + 1 MoonStone|
-| Teddiursa| Ursaring: 30 ExpCandyL|
+| Sneasel| 1 RazorClaw + 1 MoonStone --> Weavile|
+| Teddiursa| 30 ExpCandyL --> Ursaring|
 | Ursaring|
-| Slugma| Magcargo: 38 ExpCandyM|
+| Slugma| 38 ExpCandyM --> Magcargo|
 | Magcargo|
-| Swinub| Piloswine: 33 ExpCandyM|
-| Piloswine| Mamoswine: 1 TM|
+| Swinub| 33 ExpCandyM --> Piloswine|
+| Piloswine| 1 TM --> Mamoswine|
 | Corsola|
-| Corsola - Galar| Cursola: 38 ExpCandyL|
-| Remoraid| Octillery: 25 ExpCandyM|
+| Corsola - Galar| 38 ExpCandyL --> Cursola|
+| Remoraid| 25 ExpCandyM --> Octillery|
 | Octillery|
 | Delibird|
 | Mantine|
 | Skarmory|
-| Houndour| Houndoom: 24 ExpCandyL|
+| Houndour| 24 ExpCandyL --> Houndoom|
 | Houndoom|
 | Kingdra|
-| Phanpy| Donphan: 25 ExpCandyL|
+| Phanpy| 25 ExpCandyL --> Donphan|
 | Donphan|
-| Porygon2| PorygonZ: 1 LinkCable + 1 DubiousDisc|
+| Porygon2| 1 LinkCable + 1 DubiousDisc --> PorygonZ|
 | Stantler|
 | Smeargle|
-| Tyrogue| Hitmonlee: 1 PowerBracer<br>Hitmonchan: 1 PowerBelt<br>Hitmontop: 1 PowerAnklet|
+| Tyrogue| 1 PowerBracer --> Hitmonlee<br>1 PowerBelt --> Hitmonchan<br>1 PowerAnklet --> Hitmontop|
 | Hitmontop|
-| Smoochum| Jynx: 30 ExpCandyM|
-| Elekid| Electabuzz: 30 ExpCandyM|
-| Magby| Magmar: 30 ExpCandyM|
+| Smoochum| 30 ExpCandyM --> Jynx|
+| Elekid| 30 ExpCandyM --> Electabuzz|
+| Magby| 30 ExpCandyM --> Magmar|
 | Miltank|
 | Blissey|
 | Raikou|
 | Entei|
 | Suicune|
-| Larvitar| Pupitar: 30 ExpCandyM|
-| Pupitar| Tyranitar: 55 ExpCandyXL|
+| Larvitar| 30 ExpCandyM --> Pupitar|
+| Pupitar| 55 ExpCandyXL --> Tyranitar|
 | Tyranitar|
 | Lugia|
 | Ho-oh|
 | Celebi|
-| Treecko| Grovyle: 16 ExpCandyM|
-| Grovyle| Sceptile: 36 ExpCandyL|
+| Treecko| 16 ExpCandyM --> Grovyle|
+| Grovyle| 36 ExpCandyL --> Sceptile|
 | Sceptile|
-| Torchic| Combusken: 16 ExpCandyM|
-| Combusken| Blaziken: 36 ExpCandyL|
+| Torchic| 16 ExpCandyM --> Combusken|
+| Combusken| 36 ExpCandyL --> Blaziken|
 | Blaziken|
-| Mudkip| Marshtomp: 16 ExpCandyM|
-| Marshtomp| Swampert: 36 ExpCandyL|
+| Mudkip| 16 ExpCandyM --> Marshtomp|
+| Marshtomp| 36 ExpCandyL --> Swampert|
 | Swampert|
-| Poochyena| Mightyena: 18 ExpCandyM|
+| Poochyena| 18 ExpCandyM --> Mightyena|
 | Mightyena|
-| Zigzagoon| Linoone: 20 ExpCandyM|
-| Zigzagoon - Galar| Linoone: 20 ExpCandyM|
+| Zigzagoon| 20 ExpCandyM --> Linoone|
+| Zigzagoon - Galar| 20 ExpCandyM --> LinooneGalar|
 | Linoone|
-| Linoone - Galar| Obstagoon: 35 ExpCandyL + 1 MoonStone|
-| Wurmple| Silcoon: 7 ExpCandyXS<br>Cascoon: 7 ExpCandyXS|
-| Silcoon| Beautifly: 10 ExpCandyS|
+| Linoone - Galar| 35 ExpCandyL + 1 MoonStone --> Obstagoon|
+| Wurmple| 7 ExpCandyXS --> Silcoon<br>7 ExpCandyXS --> Cascoon|
+| Silcoon| 10 ExpCandyS --> Beautifly|
 | Beautifly|
-| Cascoon| Dustox: 10 ExpCandyS|
+| Cascoon| 10 ExpCandyS --> Dustox|
 | Dustox|
-| Lotad| Lombre: 14 ExpCandyS|
-| Lombre| Ludicolo: 1 WaterStone|
+| Lotad| 14 ExpCandyS --> Lombre|
+| Lombre| 1 WaterStone --> Ludicolo|
 | Ludicolo|
-| Seedot| Nuzleaf: 14 ExpCandyS|
-| Nuzleaf| Shiftry: 1 LeafStone|
+| Seedot| 14 ExpCandyS --> Nuzleaf|
+| Nuzleaf| 1 LeafStone --> Shiftry|
 | Shiftry|
-| Taillow| Swellow: 22 ExpCandyM|
+| Taillow| 22 ExpCandyM --> Swellow|
 | Swellow|
-| Wingull| Pelipper: 25 ExpCandyM|
+| Wingull| 25 ExpCandyM --> Pelipper|
 | Pelipper|
-| Ralts| Kirlia: 20 ExpCandyXS|
-| Kirlia| Gardevoir: 30 ExpCandyL<br>Gallade: 1 DawnStone + 1 MPheromone|
+| Ralts| 20 ExpCandyXS --> Kirlia|
+| Kirlia| 30 ExpCandyL --> Gardevoir<br>1 DawnStone + 1 MPheromone --> Gallade|
 | Gardevoir|
-| Surskit| Masquerain: 22 ExpCandyM|
+| Surskit| 22 ExpCandyM --> Masquerain|
 | Masquerain|
-| Shroomish| Breloom: 23 ExpCandyM|
+| Shroomish| 23 ExpCandyM --> Breloom|
 | Breloom|
-| Slakoth| Vigoroth: 18 ExpCandyM|
-| Vigoroth| Slaking: 36 ExpCandyXL|
+| Slakoth| 18 ExpCandyM --> Vigoroth|
+| Vigoroth| 36 ExpCandyXL --> Slaking|
 | Slaking|
-| Nincada| Ninjask: 20 ExpCandyM<br>Shedinja: 1 ShedShell|
+| Nincada| 20 ExpCandyM --> Ninjask<br>1 ShedShell --> Shedinja|
 | Ninjask|
 | Shedinja|
-| Whismur| Loudred: 20 ExpCandyS|
-| Loudred| Exploud: 40 ExpCandyM|
+| Whismur| 20 ExpCandyS --> Loudred|
+| Loudred| 40 ExpCandyM --> Exploud|
 | Exploud|
-| Makuhita| Hariyama: 24 ExpCandyM|
+| Makuhita| 24 ExpCandyM --> Hariyama|
 | Hariyama|
-| Azurill| Marill: 15 ExpCandyXS|
-| Nosepass| Probopass: 1 ThunderStone|
-| Skitty| Delcatty: 1 MoonStone|
+| Azurill| 15 ExpCandyXS --> Marill|
+| Nosepass| 1 ThunderStone --> Probopass|
+| Skitty| 1 MoonStone --> Delcatty|
 | Delcatty|
 | Sableye|
 | Mawile|
-| Aron| Lairon: 32 ExpCandyM|
-| Lairon| Aggron: 42 ExpCandyL|
+| Aron| 32 ExpCandyM --> Lairon|
+| Lairon| 42 ExpCandyL --> Aggron|
 | Aggron|
-| Meditite| Medicham: 37 ExpCandyM|
+| Meditite| 37 ExpCandyM --> Medicham|
 | Medicham|
-| Electrike| Manectric: 26 ExpCandyM|
+| Electrike| 26 ExpCandyM --> Manectric|
 | Manectric|
 | Plusle|
 | Minun|
 | Volbeat|
 | Illumise|
-| Roselia| Roserade: 1 ShinyStone|
-| Gulpin| Swalot: 26 ExpCandyM|
+| Roselia| 1 ShinyStone --> Roserade|
+| Gulpin| 26 ExpCandyM --> Swalot|
 | Swalot|
-| Carvanha| Sharpedo: 30 ExpCandyM|
+| Carvanha| 30 ExpCandyM --> Sharpedo|
 | Sharpedo|
-| Wailmer| Wailord: 40 ExpCandyL|
+| Wailmer| 40 ExpCandyL --> Wailord|
 | Wailord|
-| Numel| Camerupt: 33 ExpCandyM|
+| Numel| 33 ExpCandyM --> Camerupt|
 | Camerupt|
 | Torkoal|
-| Spoink| Grumpig: 32 ExpCandyM|
+| Spoink| 32 ExpCandyM --> Grumpig|
 | Grumpig|
 | Spinda|
-| Trapinch| Vibrava: 35 ExpCandyS|
-| Vibrava| Flygon: 45 ExpCandyL|
+| Trapinch| 35 ExpCandyS --> Vibrava|
+| Vibrava| 45 ExpCandyL --> Flygon|
 | Flygon|
-| Cacnea| Cacturne: 32 ExpCandyM|
+| Cacnea| 32 ExpCandyM --> Cacturne|
 | Cacturne|
-| Swablu| Altaria: 35 ExpCandyM|
+| Swablu| 35 ExpCandyM --> Altaria|
 | Altaria|
 | Zangoose|
 | Seviper|
 | Lunatone|
 | Solrock|
-| Barboach| Whiscash: 30 ExpCandyM|
+| Barboach| 30 ExpCandyM --> Whiscash|
 | Whiscash|
-| Corphish| Crawdaunt: 30 ExpCandyM|
+| Corphish| 30 ExpCandyM --> Crawdaunt|
 | Crawdaunt|
-| Baltoy| Claydol: 36 ExpCandyL|
+| Baltoy| 36 ExpCandyL --> Claydol|
 | Claydol|
-| Lileep| Cradily: 40 ExpCandyM|
+| Lileep| 40 ExpCandyM --> Cradily|
 | Cradily|
-| Anorith| Armaldo: 40 ExpCandyM|
+| Anorith| 40 ExpCandyM --> Armaldo|
 | Armaldo|
-| Feebas| Milotic: 1 LinkCable + 1 PrismScale|
+| Feebas| 1 LinkCable + 1 PrismScale --> Milotic|
 | Milotic|
 | Castform|
 | Castform - Sunny|
 | Castform - Rainy|
 | Castform - Snowy|
 | Kecleon|
-| Shuppet| Banette: 37 ExpCandyM|
+| Shuppet| 37 ExpCandyM --> Banette|
 | Banette|
-| Duskull| Dusclops: 37 ExpCandyM|
-| Dusclops| Dusknoir: 1 LinkCable + 1 ReaperCloth|
+| Duskull| 37 ExpCandyM --> Dusclops|
+| Dusclops| 1 LinkCable + 1 ReaperCloth --> Dusknoir|
 | Tropius|
 | Chimecho|
 | Absol|
-| Wynaut| Wobbuffet: 15 ExpCandyM|
-| Snorunt| Glalie: 42 ExpCandyM<br>Froslass: 1 DawnStone + 1 FPheromone|
+| Wynaut| 15 ExpCandyM --> Wobbuffet|
+| Snorunt| 42 ExpCandyM --> Glalie<br>1 DawnStone + 1 FPheromone --> Froslass|
 | Glalie|
-| Spheal| Sealeo: 32 ExpCandyM|
-| Sealeo| Walrein: 44 ExpCandyL|
+| Spheal| 32 ExpCandyM --> Sealeo|
+| Sealeo| 44 ExpCandyL --> Walrein|
 | Walrein|
-| Clamperl| Huntail: 1 LinkCable + 1 DeepSeaTooth<br>Gorebyss: 1 LinkCable + 1 DeepSeaScale|
+| Clamperl| 1 LinkCable + 1 DeepSeaTooth --> Huntail<br>1 LinkCable + 1 DeepSeaScale --> Gorebyss|
 | Huntail|
 | Gorebyss|
 | Relicanth|
 | Luvdisc|
-| Bagon| Shelgon: 30 ExpCandyM|
-| Shelgon| Salamence: 50 ExpCandyXL|
+| Bagon| 30 ExpCandyM --> Shelgon|
+| Shelgon| 50 ExpCandyXL --> Salamence|
 | Salamence|
-| Beldum| Metang: 20 ExpCandyM|
-| Metang| Metagross: 45 ExpCandyXL|
+| Beldum| 20 ExpCandyM --> Metang|
+| Metang| 45 ExpCandyXL --> Metagross|
 | Metagross|
 | Regirock|
 | Regice|
@@ -470,86 +470,86 @@ Use CTRL+F to easily find your Pokemon!
 | Deoxys - Attack|
 | Deoxys - Defense|
 | Deoxys - Speed|
-| Turtwig| Grotle: 18 ExpCandyM|
-| Grotle| Torterra: 32 ExpCandyL|
+| Turtwig| 18 ExpCandyM --> Grotle|
+| Grotle| 32 ExpCandyL --> Torterra|
 | Torterra|
-| Chimchar| Monferno: 14 ExpCandyM|
-| Monferno| Infernape: 36 ExpCandyL|
+| Chimchar| 14 ExpCandyM --> Monferno|
+| Monferno| 36 ExpCandyL --> Infernape|
 | Infernape|
-| Piplup| Prinplup: 16 ExpCandyM|
-| Prinplup| Empoleon: 36 ExpCandyL|
+| Piplup| 16 ExpCandyM --> Prinplup|
+| Prinplup| 36 ExpCandyL --> Empoleon|
 | Empoleon|
-| Starly| Staravia: 14 ExpCandyS|
-| Staravia| Staraptor: 34 ExpCandyM|
+| Starly| 14 ExpCandyS --> Staravia|
+| Staravia| 34 ExpCandyM --> Staraptor|
 | Staraptor|
-| Bidoof| Bibarel: 15 ExpCandyM|
+| Bidoof| 15 ExpCandyM --> Bibarel|
 | Bibarel|
-| Kricketot| Kricketune: 10 ExpCandyS|
+| Kricketot| 10 ExpCandyS --> Kricketune|
 | Kricketune|
-| Shinx| Luxio: 15 ExpCandyS|
-| Luxio| Luxray: 30 ExpCandyL|
+| Shinx| 15 ExpCandyS --> Luxio|
+| Luxio| 30 ExpCandyL --> Luxray|
 | Luxray|
-| Budew| Roselia: 1 SootheBell + 1 SunStone|
+| Budew| 1 SootheBell + 1 SunStone --> Roselia|
 | Roserade|
-| Cranidos| Rampardos: 30 ExpCandyM|
+| Cranidos| 30 ExpCandyM --> Rampardos|
 | Rampardos|
-| Shieldon| Bastiodon: 30 ExpCandyM|
+| Shieldon| 30 ExpCandyM --> Bastiodon|
 | Bastiodon|
-| Burmy - Plant Cloak| WormadamPlantCloak: 20 ExpCandyM<br>Mothim: 20 ExpCandyM + 1 MPheromone|
-| Burmy - Sandy Cloak| WormadamSandyCloak: 20 ExpCandyM<br>Mothim: 20 ExpCandyM + 1 MPheromone|
-| Burmy - Trash Cloak| WormadamTrashCloak: 20 ExpCandyM<br>Mothim: 20 ExpCandyM + 1 MPheromone|
+| Burmy - Plant Cloak| 20 ExpCandyM --> WormadamPlantCloak<br>20 ExpCandyM + 1 MPheromone --> Mothim|
+| Burmy - Sandy Cloak| 20 ExpCandyM --> WormadamSandyCloak<br>20 ExpCandyM + 1 MPheromone --> Mothim|
+| Burmy - Trash Cloak| 20 ExpCandyM --> WormadamTrashCloak<br>20 ExpCandyM + 1 MPheromone --> Mothim|
 | Wormadam - Plant Cloak|
 | Wormadam - Sandy Cloak|
 | Wormadam - Trash Cloak|
 | Mothim|
-| Combee| Vespiquen: 21 ExpCandyM + 1 FPheromone|
+| Combee| 21 ExpCandyM + 1 FPheromone --> Vespiquen|
 | Vespiquen|
 | Pachirisu|
-| Buizel| Floatzel: 26 ExpCandyM|
+| Buizel| 26 ExpCandyM --> Floatzel|
 | Floatzel|
-| Cherubi| CherrimOvercast: 25 ExpCandyM|
+| Cherubi| 25 ExpCandyM --> CherrimOvercast|
 | Cherrim - Overcast|
 | Cherrim - Sunshine|
-| Shellos - West Sea| GastrodonWestSea: 30 ExpCandyM|
-| Shellos - East Sea| GastrodonEastSea: 30 ExpCandyM|
+| Shellos - West Sea| 30 ExpCandyM --> GastrodonWestSea|
+| Shellos - East Sea| 30 ExpCandyM --> GastrodonEastSea|
 | Gastrodon - West Sea|
 | Gastrodon - East Sea|
 | Ambipom|
-| Drifloon| Drifblim: 28 ExpCandyM|
+| Drifloon| 28 ExpCandyM --> Drifblim|
 | Drifblim|
-| Buneary| Lopunny: 1 SootheBell|
+| Buneary| 1 SootheBell --> Lopunny|
 | Lopunny|
 | Mismagius|
 | Honchkrow|
-| Glameow| Purugly: 38 ExpCandyM|
+| Glameow| 38 ExpCandyM --> Purugly|
 | Purugly|
-| Chingling| Chimecho: 1 SootheBell|
-| Stunky| Skuntank: 34 ExpCandyM|
+| Chingling| 1 SootheBell --> Chimecho|
+| Stunky| 34 ExpCandyM --> Skuntank|
 | Skuntank|
-| Bronzor| Bronzong: 33 ExpCandyL|
+| Bronzor| 33 ExpCandyL --> Bronzong|
 | Bronzong|
-| Bonsly| Sudowoodo: 1 TM|
-| Mime Jr.| MrMime: 1 TM<br>MrMimeGalar: 1 TM + 1 WishingStar|
-| Happiny| Chansey: 1 OvalStone|
+| Bonsly| 1 TM --> Sudowoodo|
+| Mime Jr.| 1 TM --> MrMime<br>1 TM + 1 WishingStar --> MrMimeGalar|
+| Happiny| 1 OvalStone --> Chansey|
 | Chatot|
 | Spiritomb|
-| Gible| Gabite: 24 ExpCandyM|
-| Gabite| Garchomp: 48 ExpCandyXL|
+| Gible| 24 ExpCandyM --> Gabite|
+| Gabite| 48 ExpCandyXL --> Garchomp|
 | Garchomp|
-| Munchlax| Snorlax: 1 SootheBell|
-| Riolu| Lucario: 1 SootheBell + 1 SunStone|
+| Munchlax| 1 SootheBell --> Snorlax|
+| Riolu| 1 SootheBell + 1 SunStone --> Lucario|
 | Lucario|
-| Hippopotas| Hippowdon: 34 ExpCandyL|
+| Hippopotas| 34 ExpCandyL --> Hippowdon|
 | Hippowdon|
-| Skorupi| Drapion: 40 ExpCandyL|
+| Skorupi| 40 ExpCandyL --> Drapion|
 | Drapion|
-| Croagunk| Toxicroak: 37 ExpCandyM|
+| Croagunk| 37 ExpCandyM --> Toxicroak|
 | Toxicroak|
 | Carnivine|
-| Finneon| Lumineon: 31 ExpCandyM|
+| Finneon| 31 ExpCandyM --> Lumineon|
 | Lumineon|
-| Mantyke| Mantine: 1 ToyRemoraid|
-| Snover| Abomasnow: 40 ExpCandyM|
+| Mantyke| 1 ToyRemoraid --> Mantine|
+| Snover| 40 ExpCandyM --> Abomasnow|
 | Abomasnow|
 | Weavile|
 | Magnezone|
@@ -609,164 +609,164 @@ Use CTRL+F to easily find your Pokemon!
 | Arceus - Steel|
 | Arceus - Fairy|
 | Victini|
-| Snivy| Servine: 17 ExpCandyM|
-| Servine| Serperior: 36 ExpCandyL|
+| Snivy| 17 ExpCandyM --> Servine|
+| Servine| 36 ExpCandyL --> Serperior|
 | Serperior|
-| Tepig| Pignite: 17 ExpCandyM|
-| Pignite| Emboar: 36 ExpCandyL|
+| Tepig| 17 ExpCandyM --> Pignite|
+| Pignite| 36 ExpCandyL --> Emboar|
 | Emboar|
-| Oshawott| Dewott: 17 ExpCandyM|
-| Dewott| Samurott: 36 ExpCandyL|
+| Oshawott| 17 ExpCandyM --> Dewott|
+| Dewott| 36 ExpCandyL --> Samurott|
 | Samurott|
-| Patrat| Watchog: 20 ExpCandyM|
+| Patrat| 20 ExpCandyM --> Watchog|
 | Watchog|
-| Lillipup| Herdier: 16 ExpCandyS|
-| Herdier| Stoutland: 32 ExpCandyL|
+| Lillipup| 16 ExpCandyS --> Herdier|
+| Herdier| 32 ExpCandyL --> Stoutland|
 | Stoutland|
-| Purrloin| Liepard: 20 ExpCandyM|
+| Purrloin| 20 ExpCandyM --> Liepard|
 | Liepard|
-| Pansage| Simisage: 1 LeafStone|
+| Pansage| 1 LeafStone --> Simisage|
 | Simisage|
-| Pansear| Simisear: 1 FireStone|
+| Pansear| 1 FireStone --> Simisear|
 | Simisear|
-| Panpour| Simipour: 1 WaterStone|
+| Panpour| 1 WaterStone --> Simipour|
 | Simipour|
-| Munna| Musharna: 1 MoonStone|
+| Munna| 1 MoonStone --> Musharna|
 | Musharna|
-| Pidove| Tranquill: 21 ExpCandyS|
-| Tranquill| UnfezantM: 32 ExpCandyM<br>UnfezantF: 32 ExpCandyM|
+| Pidove| 21 ExpCandyS --> Tranquill|
+| Tranquill| 32 ExpCandyM + 1 MPheromone --> UnfezantM<br>32 ExpCandyM + 1 FPheromone --> UnfezantF|
 | Unfezant - M|
 | Unfezant - F|
-| Blitzle| Zebstrika: 27 ExpCandyM|
+| Blitzle| 27 ExpCandyM --> Zebstrika|
 | Zebstrika|
-| Roggenrola| Boldore: 25 ExpCandyS|
-| Boldore| Gigalith: 1 LinkCable|
+| Roggenrola| 25 ExpCandyS --> Boldore|
+| Boldore| 1 LinkCable --> Gigalith|
 | Gigalith|
-| Woobat| Swoobat: 1 SootheBell|
+| Woobat| 1 SootheBell --> Swoobat|
 | Swoobat|
-| Drilbur| Excadrill: 31 ExpCandyL|
+| Drilbur| 31 ExpCandyL --> Excadrill|
 | Excadrill|
 | Audino|
-| Timburr| Gurdurr: 25 ExpCandyM|
-| Gurdurr| Conkeldurr: 40 ExpCandyL|
+| Timburr| 25 ExpCandyM --> Gurdurr|
+| Gurdurr| 40 ExpCandyL --> Conkeldurr|
 | Conkeldurr|
-| Tympole| Palpitoad: 25 ExpCandyS|
-| Palpitoad| Seismitoad: 36 ExpCandyL|
+| Tympole| 25 ExpCandyS --> Palpitoad|
+| Palpitoad| 36 ExpCandyL --> Seismitoad|
 | Seismitoad|
 | Throh|
 | Sawk|
-| Sewaddle| Swadloon: 20 ExpCandyS|
-| Swadloon| Leavanny: 1 SootheBell|
+| Sewaddle| 20 ExpCandyS --> Swadloon|
+| Swadloon| 1 SootheBell --> Leavanny|
 | Leavanny|
-| Venipede| Whirlipede: 22 ExpCandyS|
-| Whirlipede| Scolipede: 30 ExpCandyM|
+| Venipede| 22 ExpCandyS --> Whirlipede|
+| Whirlipede| 30 ExpCandyM --> Scolipede|
 | Scolipede|
-| Cottonee| Whimsicott: 1 SunStone|
+| Cottonee| 1 SunStone --> Whimsicott|
 | Whimsicott|
-| Petilil| Lilligant: 1 SunStone|
+| Petilil| 1 SunStone --> Lilligant|
 | Lilligant|
 | Basculin - Red Stripe|
 | Basculin - Blue Stripe|
-| Sandile| Krokorok: 29 ExpCandyS|
-| Krokorok| Krookodile: 40 ExpCandyL|
+| Sandile| 29 ExpCandyS --> Krokorok|
+| Krokorok| 40 ExpCandyL --> Krookodile|
 | Krookodile|
-| Darumaka| Darmanitan: 35 ExpCandyM|
-| Darumaka - Galar| DarmanitanGalar: 1 IceStone|
+| Darumaka| 35 ExpCandyM --> Darmanitan|
+| Darumaka - Galar| 1 IceStone --> DarmanitanGalar|
 | Darmanitan|
 | Darmanitan - Zen Mode|
 | Darmanitan - Galar|
 | Darmanitan - Galar Zen Mode|
 | Maractus|
-| Dwebble| Crustle: 34 ExpCandyM|
+| Dwebble| 34 ExpCandyM --> Crustle|
 | Crustle|
-| Scraggy| Scrafty: 39 ExpCandyM|
+| Scraggy| 39 ExpCandyM --> Scrafty|
 | Scrafty|
 | Sigilyph|
-| Yamask| Cofagrigus: 34 ExpCandyM|
-| Yamask - Galar| Runerigus: 1 DuskStone|
+| Yamask| 34 ExpCandyM --> Cofagrigus|
+| Yamask - Galar| 1 DuskStone --> Runerigus|
 | Cofagrigus|
-| Tirtouga| Carracosta: 37 ExpCandyM|
+| Tirtouga| 37 ExpCandyM --> Carracosta|
 | Carracosta|
-| Archen| Archeops: 37 ExpCandyL|
+| Archen| 37 ExpCandyL --> Archeops|
 | Archeops|
-| Trubbish| Garbodor: 36 ExpCandyM|
+| Trubbish| 36 ExpCandyM --> Garbodor|
 | Garbodor|
-| Zorua| Zoroark: 30 ExpCandyL|
+| Zorua| 30 ExpCandyL --> Zoroark|
 | Zoroark|
-| Minccino| Cinccino: 1 ShinyStone|
+| Minccino| 1 ShinyStone --> Cinccino|
 | Cinccino|
-| Gothita| Gothorita: 32 ExpCandyS|
-| Gothorita| Gothitelle: 41 ExpCandyM|
+| Gothita| 32 ExpCandyS --> Gothorita|
+| Gothorita| 41 ExpCandyM --> Gothitelle|
 | Gothitelle|
-| Solosis| Duosion: 32 ExpCandyS|
-| Duosion| Reuniclus: 41 ExpCandyM|
+| Solosis| 32 ExpCandyS --> Duosion|
+| Duosion| 41 ExpCandyM --> Reuniclus|
 | Reuniclus|
-| Ducklett| Swanna: 35 ExpCandyM|
+| Ducklett| 35 ExpCandyM --> Swanna|
 | Swanna|
-| Vanillite| Vanillish: 35 ExpCandyS|
-| Vanillish| Vanilluxe: 47 ExpCandyL|
+| Vanillite| 35 ExpCandyS --> Vanillish|
+| Vanillish| 47 ExpCandyL --> Vanilluxe|
 | Vanilluxe|
-| Deerling - Spring| SawsbuckSpring: 34 ExpCandyM|
-| Deerling - Summer| SawsbuckSummer: 34 ExpCandyM|
-| Deerling - Autumn| SawsbuckAutumn: 34 ExpCandyM|
-| Deerling - Winter| SawsbuckWinter: 34 ExpCandyM|
+| Deerling - Spring| 34 ExpCandyM --> SawsbuckSpring|
+| Deerling - Summer| 34 ExpCandyM --> SawsbuckSummer|
+| Deerling - Autumn| 34 ExpCandyM --> SawsbuckAutumn|
+| Deerling - Winter| 34 ExpCandyM --> SawsbuckWinter|
 | Sawsbuck - Spring|
 | Sawsbuck - Summer|
 | Sawsbuck - Autumn|
 | Sawsbuck - Winter|
 | Emolga|
-| Karrablast| Escavalier: 1 LinkCable + 1 ToyShelmet|
+| Karrablast| 1 LinkCable + 1 ToyShelmet --> Escavalier|
 | Escavalier|
-| Foongus| Amoonguss: 39 ExpCandyM|
+| Foongus| 39 ExpCandyM --> Amoonguss|
 | Amoonguss|
-| Frillish - M| JellicentM: 40 ExpCandyM|
-| Frillish - F| JellicentF: 40 ExpCandyM|
+| Frillish - M| 40 ExpCandyM --> JellicentM|
+| Frillish - F| 40 ExpCandyM --> JellicentF|
 | Jellicent - M|
 | Jellicent - F|
 | Alomomola|
-| Joltik| Galvantula: 36 ExpCandyM|
+| Joltik| 36 ExpCandyM --> Galvantula|
 | Galvantula|
-| Ferroseed| Ferrothorn: 40 ExpCandyM|
+| Ferroseed| 40 ExpCandyM --> Ferrothorn|
 | Ferrothorn|
-| Klink| Klang: 38 ExpCandyM|
-| Klang| Klinklang: 49 ExpCandyL|
+| Klink| 38 ExpCandyM --> Klang|
+| Klang| 49 ExpCandyL --> Klinklang|
 | Klinklang|
-| Tynamo| Eelektrik: 39 ExpCandyM|
-| Eelektrik| Eelektross: 1 ThunderStone|
+| Tynamo| 39 ExpCandyM --> Eelektrik|
+| Eelektrik| 1 ThunderStone --> Eelektross|
 | Eelektross|
-| Elgyem| Beheeyem: 42 ExpCandyM|
+| Elgyem| 42 ExpCandyM --> Beheeyem|
 | Beheeyem|
-| Litwick| Lampent: 41 ExpCandyS|
-| Lampent| Chandelure: 1 DuskStone|
+| Litwick| 41 ExpCandyS --> Lampent|
+| Lampent| 1 DuskStone --> Chandelure|
 | Chandelure|
-| Axew| Fraxure: 38 ExpCandyM|
-| Fraxure| Haxorus: 48 ExpCandyL|
+| Axew| 38 ExpCandyM --> Fraxure|
+| Fraxure| 48 ExpCandyL --> Haxorus|
 | Haxorus|
-| Cubchoo| Beartic: 37 ExpCandyL|
+| Cubchoo| 37 ExpCandyL --> Beartic|
 | Beartic|
 | Cryogonal|
-| Shelmet| Accelgor: 1 LinkCable + 1 ToyKarrablast|
+| Shelmet| 1 LinkCable + 1 ToyKarrablast --> Accelgor|
 | Accelgor|
 | Stunfisk|
 | Stunfisk - Galar|
-| Mienfoo| Mienshao: 50 ExpCandyL|
+| Mienfoo| 50 ExpCandyL --> Mienshao|
 | Mienshao|
 | Druddigon|
-| Golett| Golurk: 43 ExpCandyM|
+| Golett| 43 ExpCandyM --> Golurk|
 | Golurk|
-| Pawniard| Bisharp: 52 ExpCandyM|
+| Pawniard| 52 ExpCandyM --> Bisharp|
 | Bisharp|
 | Bouffalant|
-| Rufflet| Braviary: 54 ExpCandyL|
+| Rufflet| 54 ExpCandyL --> Braviary|
 | Braviary|
-| Vullaby| Mandibuzz: 54 ExpCandyL|
+| Vullaby| 54 ExpCandyL --> Mandibuzz|
 | Mandibuzz|
 | Heatmor|
 | Durant|
-| Deino| Zweilous: 50 ExpCandyM|
-| Zweilous| Hydreigon: 64 ExpCandyXL|
+| Deino| 50 ExpCandyM --> Zweilous|
+| Zweilous| 64 ExpCandyXL --> Hydreigon|
 | Hydreigon|
-| Larvesta| Volcarona: 59 ExpCandyL|
+| Larvesta| 59 ExpCandyL --> Volcarona|
 | Volcarona|
 | Cobalion|
 | Terrakion|
@@ -791,23 +791,23 @@ Use CTRL+F to easily find your Pokemon!
 | Genesect - Burn Drive|
 | Genesect - Chill Drive|
 | Genesect - Douse Drive|
-| Chespin| Quilladin: 16 ExpCandyM|
-| Quilladin| Chesnaught: 36 ExpCandyL|
+| Chespin| 16 ExpCandyM --> Quilladin|
+| Quilladin| 36 ExpCandyL --> Chesnaught|
 | Chesnaught|
-| Fennekin| Braixen: 16 ExpCandyM|
-| Braixen| Delphox: 36 ExpCandyL|
+| Fennekin| 16 ExpCandyM --> Braixen|
+| Braixen| 36 ExpCandyL --> Delphox|
 | Delphox|
-| Froakie| Frogadier: 16 ExpCandyM|
-| Frogadier| Greninja: 36 ExpCandyL|
+| Froakie| 16 ExpCandyM --> Frogadier|
+| Frogadier| 36 ExpCandyL --> Greninja|
 | Greninja|
 | Greninja - Ash|
-| Bunnelby| Diggersby: 20 ExpCandyM|
+| Bunnelby| 20 ExpCandyM --> Diggersby|
 | Diggersby|
-| Fletchling| Fletchinder: 17 ExpCandyS|
-| Fletchinder| Talonflame: 35 ExpCandyM|
+| Fletchling| 17 ExpCandyS --> Fletchinder|
+| Fletchinder| 35 ExpCandyM --> Talonflame|
 | Talonflame|
-| Scatterbug| Spewpa: 9 ExpCandyXS|
-| Spewpa| VivillonMeadow: 12 ExpCandyM<br>VivillonArchipelago: 12 ExpCandyM<br>VivillonContinental: 12 ExpCandyM<br>VivillonElegant: 12 ExpCandyM<br>VivillonGarden: 12 ExpCandyM<br>VivillonHighPlains: 12 ExpCandyM<br>VivillonIcySnow: 12 ExpCandyM<br>VivillonJungle: 12 ExpCandyM<br>VivillonMarine: 12 ExpCandyM<br>VivillonModern: 12 ExpCandyM<br>VivillonMonsoon: 12 ExpCandyM<br>VivillonOcean: 12 ExpCandyM<br>VivillonPolar: 12 ExpCandyM<br>VivillonRiver: 12 ExpCandyM<br>VivillonSandstorm: 12 ExpCandyM<br>VivillonSavanna: 12 ExpCandyM<br>VivillonSun: 12 ExpCandyM<br>VivillonTundra: 12 ExpCandyM|
+| Scatterbug| 9 ExpCandyXS --> Spewpa|
+| Spewpa| 12 ExpCandyM --> VivillonMeadow<br>12 ExpCandyM --> VivillonArchipelago<br>12 ExpCandyM --> VivillonContinental<br>12 ExpCandyM --> VivillonElegant<br>12 ExpCandyM --> VivillonGarden<br>12 ExpCandyM --> VivillonHighPlains<br>12 ExpCandyM --> VivillonIcySnow<br>12 ExpCandyM --> VivillonJungle<br>12 ExpCandyM --> VivillonMarine<br>12 ExpCandyM --> VivillonModern<br>12 ExpCandyM --> VivillonMonsoon<br>12 ExpCandyM --> VivillonOcean<br>12 ExpCandyM --> VivillonPolar<br>12 ExpCandyM --> VivillonRiver<br>12 ExpCandyM --> VivillonSandstorm<br>12 ExpCandyM --> VivillonSavanna<br>12 ExpCandyM --> VivillonSun<br>12 ExpCandyM --> VivillonTundra|
 | Vivillon - Meadow|
 | Vivillon - Archipelago|
 | Vivillon - Continental|
@@ -828,28 +828,28 @@ Use CTRL+F to easily find your Pokemon!
 | Vivillon - Tundra|
 | Vivillon - Pokeball|
 | Vivillon - Fancy|
-| Litleo| PyroarM: 35 ExpCandyL<br>PyroarF: 35 ExpCandyL|
+| Litleo| 35 ExpCandyL + 1 MPheromone --> PyroarM<br>35 ExpCandyL + 1 FPheromone --> PyroarF|
 | Pyroar - M|
 | Pyroar - F|
-| Flabebe - Red Flower| FloetteRedFlower: 19 ExpCandyS|
-| Flabebe - Yellow Flower| FloetteYellowFlower: 19 ExpCandyS|
-| Flabebe - Orange Flower| FloetteOrangeFlower: 19 ExpCandyS|
-| Flabebe - Blue Flower| FloetteBlueFlower: 19 ExpCandyS|
-| Flabebe - White Flower| FloetteWhiteFlower: 19 ExpCandyS|
-| Floette - Red Flower| FlorgesRedFlower: 1 ShinyStone|
-| Floette - Yellow Flower| FlorgesYellowFlower: 1 ShinyStone|
-| Floette - Orange Flower| FlorgesOrangeFlower: 1 ShinyStone|
-| Floette - Blue Flower| FlorgesBlueFlower: 1 ShinyStone|
-| Floette - White Flower| FlorgesWhiteFlower: 1 ShinyStone|
+| Flabebe - Red Flower| 19 ExpCandyS --> FloetteRedFlower|
+| Flabebe - Yellow Flower| 19 ExpCandyS --> FloetteYellowFlower|
+| Flabebe - Orange Flower| 19 ExpCandyS --> FloetteOrangeFlower|
+| Flabebe - Blue Flower| 19 ExpCandyS --> FloetteBlueFlower|
+| Flabebe - White Flower| 19 ExpCandyS --> FloetteWhiteFlower|
+| Floette - Red Flower| 1 ShinyStone --> FlorgesRedFlower|
+| Floette - Yellow Flower| 1 ShinyStone --> FlorgesYellowFlower|
+| Floette - Orange Flower| 1 ShinyStone --> FlorgesOrangeFlower|
+| Floette - Blue Flower| 1 ShinyStone --> FlorgesBlueFlower|
+| Floette - White Flower| 1 ShinyStone --> FlorgesWhiteFlower|
 | Floette - Eternal Flower|
 | Florges - Red Flower|
 | Florges - Yellow Flower|
 | Florges - Orange Flower|
 | Florges - Blue Flower|
 | Florges - White Flower|
-| Skiddo| Gogoat: 32 ExpCandyL|
+| Skiddo| 32 ExpCandyL --> Gogoat|
 | Gogoat|
-| Pancham| Pangoro: 32 ExpCandyM + 1 DuskStone|
+| Pancham| 32 ExpCandyM + 1 DuskStone --> Pangoro|
 | Pangoro|
 | Furfrou|
 | Furfrou - Heart Trim|
@@ -861,52 +861,52 @@ Use CTRL+F to easily find your Pokemon!
 | Furfrou - La Reine Trim|
 | Furfrou - Kabuki Trim|
 | Furfrou - Pharaoh Trim|
-| Espurr| MeowsticM: 25 ExpCandyM<br>MeowsticF: 25 ExpCandyM|
+| Espurr| 25 ExpCandyM + 1 MPheromone --> MeowsticM<br>25 ExpCandyM + 1 FPheromone --> MeowsticF|
 | Meowstic - M|
 | Meowstic - F|
-| Honedge| Doublade: 35 ExpCandyM|
-| Doublade| AegislashShield: 1 DuskStone|
+| Honedge| 35 ExpCandyM --> Doublade|
+| Doublade| 1 DuskStone --> AegislashShield|
 | Aegislash - Shield|
 | Aegislash - Blade|
-| Spritzee| Aromatisse: 1 Sachet + 1 LinkCable|
+| Spritzee| 1 Sachet + 1 LinkCable --> Aromatisse|
 | Aromatisse|
-| Swirlix| Slurpuff: 1 WhippedDream + 1 LinkCable|
+| Swirlix| 1 WhippedDream + 1 LinkCable --> Slurpuff|
 | Slurpuff|
-| Inkay| Malamar: 30 ExpCandyM + 1 Metronome|
+| Inkay| 30 ExpCandyM + 1 Metronome --> Malamar|
 | Malamar|
-| Binacle| Barbaracle: 39 ExpCandyL|
+| Binacle| 39 ExpCandyL --> Barbaracle|
 | Barbaracle|
-| Skrelp| Dragalge: 48 ExpCandyM|
+| Skrelp| 48 ExpCandyM --> Dragalge|
 | Dragalge|
-| Clauncher| Clawitzer: 37 ExpCandyL|
+| Clauncher| 37 ExpCandyL --> Clawitzer|
 | Clawitzer|
-| Helioptile| Heliolisk: 1 SunStone|
+| Helioptile| 1 SunStone --> Heliolisk|
 | Heliolisk|
-| Tyrunt| Tyrantrum: 39 ExpCandyL + 1 SunStone|
+| Tyrunt| 39 ExpCandyL + 1 SunStone --> Tyrantrum|
 | Tyrantrum|
-| Amaura| Aurorus: 39 ExpCandyL + 1 MoonStone|
+| Amaura| 39 ExpCandyL + 1 MoonStone --> Aurorus|
 | Aurorus|
 | Sylveon|
 | Hawlucha|
 | Dedenne|
 | Carbink|
-| Goomy| Sliggoo: 40 ExpCandyM|
-| Sliggoo| Goodra: 50 ExpCandyXL + 1 WaterStone|
+| Goomy| 40 ExpCandyM --> Sliggoo|
+| Sliggoo| 50 ExpCandyXL + 1 WaterStone --> Goodra|
 | Goodra|
 | Klefki|
-| Phantump| Trevenant: 1 LinkCable|
+| Phantump| 1 LinkCable --> Trevenant|
 | Trevenant|
-| Pumpkaboo - Small Size| GourgeistSmallSize: 1 LinkCable|
-| Pumpkaboo - Average Size| GourgeistAverageSize: 1 LinkCable|
-| Pumpkaboo - Large Size| GourgeistLargeSize: 1 LinkCable|
-| Pumpkaboo - Super Size| GourgeistSuperSize: 1 LinkCable|
+| Pumpkaboo - Small Size| 1 LinkCable --> GourgeistSmallSize|
+| Pumpkaboo - Average Size| 1 LinkCable --> GourgeistAverageSize|
+| Pumpkaboo - Large Size| 1 LinkCable --> GourgeistLargeSize|
+| Pumpkaboo - Super Size| 1 LinkCable --> GourgeistSuperSize|
 | Gourgeist - Small Size|
 | Gourgeist - Average Size|
 | Gourgeist - Large Size|
 | Gourgeist - Super Size|
-| Bergmite| Avalugg: 37 ExpCandyL|
+| Bergmite| 37 ExpCandyL --> Avalugg|
 | Avalugg|
-| Noibat| Noivern: 48 ExpCandyL|
+| Noibat| 48 ExpCandyL --> Noivern|
 | Noivern|
 | Xerneas|
 | Xerneas - Neutral|
@@ -918,63 +918,63 @@ Use CTRL+F to easily find your Pokemon!
 | Hoopa|
 | Hoopa - Unbound|
 | Volcanion|
-| Rowlet| Dartrix: 17 ExpCandyM|
-| Dartrix| Decidueye: 34 ExpCandyL|
+| Rowlet| 17 ExpCandyM --> Dartrix|
+| Dartrix| 34 ExpCandyL --> Decidueye|
 | Decidueye|
-| Litten| Torracat: 17 ExpCandyM|
-| Torracat| Incineroar: 34 ExpCandyL|
+| Litten| 17 ExpCandyM --> Torracat|
+| Torracat| 34 ExpCandyL --> Incineroar|
 | Incineroar|
-| Popplio| Brionne: 17 ExpCandyM|
-| Brionne| Primarina: 34 ExpCandyL|
+| Popplio| 17 ExpCandyM --> Brionne|
+| Brionne| 34 ExpCandyL --> Primarina|
 | Primarina|
-| Pikipek| Trumbeak: 14 ExpCandyS|
-| Trumbeak| Toucannon: 28 ExpCandyM|
+| Pikipek| 14 ExpCandyS --> Trumbeak|
+| Trumbeak| 28 ExpCandyM --> Toucannon|
 | Toucannon|
-| Yungoos| Gumshoos: 20 ExpCandyM + 1 SunStone|
+| Yungoos| 20 ExpCandyM + 1 SunStone --> Gumshoos|
 | Gumshoos|
-| Grubbin| Charjabug: 20 ExpCandyM|
-| Charjabug| Vikavolt: 1 ThunderStone|
+| Grubbin| 20 ExpCandyM --> Charjabug|
+| Charjabug| 1 ThunderStone --> Vikavolt|
 | Vikavolt|
-| Crabrawler| Crabominable: 1 IceStone|
+| Crabrawler| 1 IceStone --> Crabominable|
 | Crabominable|
 | Oricorio - Baile Style|
 | Oricorio - Pom-Pom Style|
 | Oricorio - Pa'u Style|
 | Oricorio - Sensu Style|
-| Cutiefly| Ribombee: 25 ExpCandyM|
+| Cutiefly| 25 ExpCandyM --> Ribombee|
 | Ribombee|
-| Rockruff| LycanrocMidday: 25 ExpCandyM + 1 SunStone<br>LycanrocMidnight: 25 ExpCandyM + 1 MoonStone<br>LycanrocDusk: 25 ExpCandyM + 1 DuskStone|
+| Rockruff| 25 ExpCandyM + 1 SunStone --> LycanrocMidday<br>25 ExpCandyM + 1 MoonStone --> LycanrocMidnight<br>25 ExpCandyM + 1 DuskStone --> LycanrocDusk|
 | Lycanroc - Midday|
 | Lycanroc - Midnight|
 | Lycanroc - Dusk|
 | Wishiwashi - Solo|
 | Wishiwashi - School|
-| Mareanie| Toxapex: 38 ExpCandyM|
+| Mareanie| 38 ExpCandyM --> Toxapex|
 | Toxapex|
-| Mudbray| Mudsdale: 30 ExpCandyL|
+| Mudbray| 30 ExpCandyL --> Mudsdale|
 | Mudsdale|
-| Dewpider| Araquanid: 22 ExpCandyM|
+| Dewpider| 22 ExpCandyM --> Araquanid|
 | Araquanid|
-| Fomantis| Lurantis: 34 ExpCandyM + 1 SunStone|
+| Fomantis| 34 ExpCandyM + 1 SunStone --> Lurantis|
 | Lurantis|
-| Morelull| Shiinotic: 24 ExpCandyM|
+| Morelull| 24 ExpCandyM --> Shiinotic|
 | Shiinotic|
-| Salandit| Salazzle: 33 ExpCandyM + 1 FPheromone|
+| Salandit| 33 ExpCandyM + 1 FPheromone --> Salazzle|
 | Salazzle|
-| Stufful| Bewear: 27 ExpCandyL|
+| Stufful| 27 ExpCandyL --> Bewear|
 | Bewear|
-| Bounsweet| Steenee: 18 ExpCandyXS|
-| Steenee| Tsareena: 1 TM|
+| Bounsweet| 18 ExpCandyXS --> Steenee|
+| Steenee| 1 TM --> Tsareena|
 | Tsareena|
 | Comfey|
 | Oranguru|
 | Passimian|
-| Wimpod| Golisopod: 30 ExpCandyL|
+| Wimpod| 30 ExpCandyL --> Golisopod|
 | Golisopod|
-| Sandygast| Palossand: 42 ExpCandyM|
+| Sandygast| 42 ExpCandyM --> Palossand|
 | Palossand|
 | Pyukumuku|
-| Type: Null| Silvally: 1 SootheBell|
+| Type: Null| 1 SootheBell --> Silvally|
 | Silvally|
 | Silvally - Fighting|
 | Silvally - Flying|
@@ -1009,15 +1009,15 @@ Use CTRL+F to easily find your Pokemon!
 | Bruxish|
 | Drampa|
 | Dhelmise|
-| Jangmo-o| Hakamoo: 35 ExpCandyM|
-| Hakamo-o| Kommoo: 45 ExpCandyXL|
+| Jangmo-o| 35 ExpCandyM --> Hakamoo|
+| Hakamo-o| 45 ExpCandyXL --> Kommoo|
 | Kommo-o|
 | Tapu Koko|
 | Tapu Lele|
 | Tapu Bulu|
 | Tapu Fini|
-| Cosmog| Cosmoem: 43 ExpCandyM|
-| Cosmoem| Solgaleo: 53 ExpCandyXL + 1 SunStone<br>Lunala: 53 ExpCandyXL + 1 MoonStone|
+| Cosmog| 43 ExpCandyM --> Cosmoem|
+| Cosmoem| 53 ExpCandyXL + 1 SunStone --> Solgaleo<br>53 ExpCandyXL + 1 MoonStone --> Lunala|
 | Solgaleo|
 | Lunala|
 | Nihilego|
@@ -1034,69 +1034,71 @@ Use CTRL+F to easily find your Pokemon!
 | Magearna|
 | Magearna - Original|
 | Marshadow|
-| Poipole| Naganadel: 1 TM|
+| Poipole| 1 TM --> Naganadel|
 | Naganadel|
 | Stakataka|
 | Blacephalon|
 | Zeraora|
-| Meltan| Melmetal: 1 MeltanCandy|
+| Meltan| 1 MeltanCandy --> Melmetal|
 | Melmetal|
-| Grookey| Thwackey: 16 ExpCandyM|
-| Thwackey| Rillaboom: 35 ExpCandyL|
+| Grookey| 16 ExpCandyM --> Thwackey|
+| Thwackey| 35 ExpCandyL --> Rillaboom|
 | Rillaboom|
-| Scorbunny| Raboot: 16 ExpCandyM|
-| Raboot| Cinderace: 35 ExpCandyL|
+| Scorbunny| 16 ExpCandyM --> Raboot|
+| Raboot| 35 ExpCandyL --> Cinderace|
 | Cinderace|
-| Sobble| Drizzile: 16 ExpCandyM|
-| Drizzile| Inteleon: 35 ExpCandyL|
+| Sobble| 16 ExpCandyM --> Drizzile|
+| Drizzile| 35 ExpCandyL --> Inteleon|
 | Inteleon|
-| Skowvet| Greedent: 24 ExpCandyM|
+| Skowvet| 24 ExpCandyM --> Greedent|
 | Greedent|
-| Rookidee| Corvisquire: 18 ExpCandyS|
-| Corvisquire| Corviknight: 38 ExpCandyM|
+| Rookidee| 18 ExpCandyS --> Corvisquire|
+| Corvisquire| 38 ExpCandyM --> Corviknight|
 | Corviknight|
-| Blipbug| Dottler: 10 ExpCandyS|
-| Dottler| Orbeetle: 30 ExpCandyL|
+| Blipbug| 10 ExpCandyS --> Dottler|
+| Dottler| 30 ExpCandyL --> Orbeetle|
 | Orbeetle|
-| Nickit| Thievul: 18 ExpCandyM|
+| Nickit| 18 ExpCandyM --> Thievul|
 | Thievul|
-| Gossifleur| Eldegoss: 20 ExpCandyM|
+| Gossifleur| 20 ExpCandyM --> Eldegoss|
 | Eldegoss|
-| Wooloo| Dubwool: 24 ExpCandyM|
+| Wooloo| 24 ExpCandyM --> Dubwool|
 | Dubwool|
-| Chewtle| Drednaw: 22 ExpCandyM|
+| Chewtle| 22 ExpCandyM --> Drednaw|
 | Drednaw|
-| Yamper| Boltund: 25 ExpCandyM|
+| Yamper| 25 ExpCandyM --> Boltund|
 | Boltund|
-| Rolycoly| Carkol: 18 ExpCandyM|
-| Carkol| Coalossal: 34 ExpCandyL|
+| Rolycoly| 18 ExpCandyM --> Carkol|
+| Carkol| 34 ExpCandyL --> Coalossal|
 | Coalossal|
-| Applin| Flapple: 1 TartApple<br>Appletun: 1 SweetApple|
+| Applin| 1 TartApple --> Flapple<br>1 SweetApple --> Appletun|
 | Flapple|
 | Appletun|
-| Silicobra| Sandaconda: 36 ExpCandyL|
+| Silicobra| 36 ExpCandyL --> Sandaconda|
 | Sandaconda|
 | Cramorant|
 | Cramorant - Gulping|
 | Cramorant - Gorging|
-| Arrokuda| Barraskewda: 26 ExpCandyM|
+| Arrokuda| 26 ExpCandyM --> Barraskewda|
 | Barraskewda|
-| Toxel| ToxtricityAmped: 30 ExpCandyL + 1 ThunderStone<br>ToxtricityLowKey: 30 ExpCandyL + 1 ThunderStone|
+| Toxel| 30 ExpCandyL + 1 ThunderStone --> ToxtricityAmped<br>30 ExpCandyL + 1 ThunderStone --> ToxtricityLowKey|
 | Toxtricity - Amped|
 | Toxtricity - Low Key|
-| Sizzlipede| Centiskorch: 28 ExpCandyL|
+| Toxtricity - Amped Gigantamax|
+| Toxtricity - Low Key Gigantamax|
+| Sizzlipede| 28 ExpCandyL --> Centiskorch|
 | Centiskorch|
-| Clobbopus| Grapploct: 1 TM|
+| Clobbopus| 1 TM --> Grapploct|
 | Grapploct|
-| Sinistea - Phony| PolteageistPhony: 1 CrackedPot|
-| Sinistea - Antique| PolteageistAntique: 1 ChippedPot|
+| Sinistea - Phony| 1 CrackedPot --> PolteageistPhony|
+| Sinistea - Antique| 1 ChippedPot --> PolteageistAntique|
 | Polteageist - Phony|
 | Polteageist - Antique|
-| Hatenna| Hattrem: 32 ExpCandyS|
-| Hattrem| Hatterene: 42 ExpCandyL|
+| Hatenna| 32 ExpCandyS --> Hattrem|
+| Hattrem| 42 ExpCandyL --> Hatterene|
 | Hatterene|
-| Impidimp| Morgrem: 32 ExpCandyS|
-| Morgrem| Grimmsnarl: 42 ExpCandyL|
+| Impidimp| 32 ExpCandyS --> Morgrem|
+| Morgrem| 42 ExpCandyL --> Grimmsnarl|
 | Grimmsnarl|
 | Obstagoon|
 | Perrserker|
@@ -1104,7 +1106,7 @@ Use CTRL+F to easily find your Pokemon!
 | Sirfetch'd|
 | Mr. Rime|
 | Runerigus|
-| Milcery| AlcremieVanillaCream: 1 ExpCandyM + 1 ExpCandyM + 1 SunStone<br>AlcremieRubyCream: 1 ExpCandyM + 1 ExpCandyM + 1 SunStone<br>AlcremieMatchaCream: 1 ExpCandyM + 1 ExpCandyM + 1 MoonStone<br>AlcremieMintCream: 1 ExpCandyM + 1 ExpCandyM + 1 MoonStone<br>AlcremieLemonCream: 1 ExpCandyM + 1 ExpCandyM + 1 MoonStone<br>AlcremieSaltedCream: 1 ExpCandyM + 1 ExpCandyM + 1 MoonStone<br>AlcremieRubySwirl: 1 ExpCandyM + 1 ExpCandyM + 1 SunStone<br>AlcremieCaramelSwirl: 1 ExpCandyM + 1 ExpCandyM + 1 SunStone<br>AlcremieRainbowCream: 1 ExpCandyM + 1 ExpCandyM + 1 DuskStone|
+| Milcery| 1 ExpCandyM + 1 ExpCandyM + 1 SunStone --> AlcremieVanillaCream<br>1 ExpCandyM + 1 ExpCandyM + 1 SunStone --> AlcremieRubyCream<br>1 ExpCandyM + 1 ExpCandyM + 1 MoonStone --> AlcremieMatchaCream<br>1 ExpCandyM + 1 ExpCandyM + 1 MoonStone --> AlcremieMintCream<br>1 ExpCandyM + 1 ExpCandyM + 1 MoonStone --> AlcremieLemonCream<br>1 ExpCandyM + 1 ExpCandyM + 1 MoonStone --> AlcremieSaltedCream<br>1 ExpCandyM + 1 ExpCandyM + 1 SunStone --> AlcremieRubySwirl<br>1 ExpCandyM + 1 ExpCandyM + 1 SunStone --> AlcremieCaramelSwirl<br>1 ExpCandyM + 1 ExpCandyM + 1 DuskStone --> AlcremieRainbowCream|
 | Alcremie - Vanilla Cream|
 | Alcremie - Ruby Cream|
 | Alcremie - Matcha Cream|
@@ -1116,7 +1118,7 @@ Use CTRL+F to easily find your Pokemon!
 | Alcremie - Rainbow Cream|
 | Falinks|
 | Pincurchin|
-| Snom| Frosmoth: 1 SootheBell + 1 MoonStone|
+| Snom| 1 SootheBell + 1 MoonStone --> Frosmoth|
 | Frosmoth|
 | Stonjourner|
 | Eiscue|
@@ -1125,15 +1127,15 @@ Use CTRL+F to easily find your Pokemon!
 | Indeedee - F|
 | Morpeko|
 | Morpeko - Hangry|
-| Cufant| Copperajah: 34 ExpCandyL|
+| Cufant| 34 ExpCandyL --> Copperajah|
 | Copperajah|
 | Dracozolt|
 | Arctozolt|
 | Dracovish|
 | Arctovish|
 | Duraludon|
-| Dreepy| Drakloak: 50 ExpCandyM|
-| Drakloak| Dragapult: 60 ExpCandyXL|
+| Dreepy| 50 ExpCandyM --> Drakloak|
+| Drakloak| 60 ExpCandyXL --> Dragapult|
 | Dragapult|
 | Zacian|
 | Zacian - Crowned|
@@ -1142,63 +1144,63 @@ Use CTRL+F to easily find your Pokemon!
 | Eternatus|
 | Eternatus - Eternamax|
 | Incineraffe|
-| Syclar| Syclant: 30 ExpCandyL|
+| Syclar| 30 ExpCandyL --> Syclant|
 | Syclant|
 | Revenankh|
-| Embirch| Flarelm: 24 ExpCandyM|
-| Flarelm| Pyroak: 38 ExpCandyL|
+| Embirch| 24 ExpCandyM --> Flarelm|
+| Flarelm| 38 ExpCandyL --> Pyroak|
 | Pyroak|
-| Breezi| Fidgit: 33 ExpCandyL|
+| Breezi| 33 ExpCandyL --> Fidgit|
 | Fidgit|
-| Rebble| Tactite: 28 ExpCandyM|
-| Tactite| Stratagem: 1 LinkCable|
+| Rebble| 28 ExpCandyM --> Tactite|
+| Tactite| 1 LinkCable --> Stratagem|
 | Stratagem|
-| Privatyke| Arghonaut: 37 ExpCandyL|
+| Privatyke| 37 ExpCandyL --> Arghonaut|
 | Arghonaut|
-| Nohface| Kitsunoh: 1 ExpCandyL|
+| Nohface| 1 ExpCandyL --> Kitsunoh|
 | Kitsunoh|
-| Monohm| Duohm: 1 ExpCandyXL|
-| Duohm| Cyclohm: 1 ExpCandyL|
+| Monohm| 1 ExpCandyXS --> Duohm|
+| Duohm| 1 ExpCandyL --> Cyclohm|
 | Cyclohm|
-| C-1| Colossoil: 1 ExpCandyL|
+| C-1| 1 ExpCandyL --> Colossoil|
 | Colossoil|
-| Protowatt| Krilowatt: 1 ExpCandyL|
+| Protowatt| 1 ExpCandyL --> Krilowatt|
 | Krilowatt|
-| Voodoll| Voodoom: 32 ExpCandyL|
+| Voodoll| 32 ExpCandyL --> Voodoom|
 | Voodoom|
-| Scratchet| Tomohawk: 23 ExpCandyL|
+| Scratchet| 23 ExpCandyL --> Tomohawk|
 | Tomohawk|
-| Necturine| Necturna: 31 ExpCandyL|
+| Necturine| 31 ExpCandyL --> Necturna|
 | Necturna|
 | Mollux|
-| Cupra| Argalis: 30 ExpCandyM|
-| Argalis| Aurumoth: 50 ExpCandyXL|
+| Cupra| 30 ExpCandyM --> Argalis|
+| Argalis| 50 ExpCandyXL --> Aurumoth|
 | Aurumoth|
-| Brattler| Malaconda: 33 ExpCandyL|
+| Brattler| 33 ExpCandyL --> Malaconda|
 | Malaconda|
-| Cawdet| Cawmodore: 33 ExpCandyL|
+| Cawdet| 33 ExpCandyL --> Cawmodore|
 | Cawmodore|
-| Volkritter| Volkraken: 34 ExpCandyL|
+| Volkritter| 34 ExpCandyL --> Volkraken|
 | Volkraken|
-| Snugglow| Plasmanta: 29 ExpCandyL|
+| Snugglow| 29 ExpCandyL --> Plasmanta|
 | Plasmanta|
-| Floatoy| Caimanoe: 21 ExpCandyM|
-| Caimanoe| Naviathan: 40 ExpCandyL|
+| Floatoy| 21 ExpCandyM --> Caimanoe|
+| Caimanoe| 40 ExpCandyL --> Naviathan|
 | Naviathan|
 | Crucibelle|
-| Pluffle| Kerfluffle: 1 TM|
+| Pluffle| 1 TM --> Kerfluffle|
 | Kerfluffle|
 | Pajantom|
-| Mumbao| Jumbao: 1 SootheBell|
+| Mumbao| 1 SootheBell --> Jumbao|
 | Jumbao|
-| Fawnifer| Electrelk: 17 ExpCandyM|
-| Electrelk| Caribolt: 34 ExpCandyL|
+| Fawnifer| 17 ExpCandyM --> Electrelk|
+| Electrelk| 34 ExpCandyL --> Caribolt|
 | Caribolt|
-| Smogecko| Smoguana: 17 ExpCandyM|
-| Smoguana| Smokomodo: 34 ExpCandyL|
+| Smogecko| 17 ExpCandyM --> Smoguana|
+| Smoguana| 34 ExpCandyL --> Smokomodo|
 | Smokomodo|
-| Swirlpool| Coribalis: 17 ExpCandyM|
-| Coribalis| Snaelstrom: 34 ExpCandyL|
+| Swirlpool| 17 ExpCandyM --> Coribalis|
+| Coribalis| 34 ExpCandyL --> Snaelstrom|
 | Snaelstrom|
-| Justyke| Equilibra: 1 ExpCandyL|
+| Justyke| 1 ExpCandyL --> Equilibra|
 | Equilibra|
