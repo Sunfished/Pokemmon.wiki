@@ -24,4 +24,5 @@ Most Pokemon in this mod require special items called EXP Candy in order to evol
 * After entering Hardmode
 * After defeating all 3 Mechanical Bosses
 * After defeating a Celestial Tower
+
 Generally, stronger Pokemon evolve much later into the game, so it takes quite a bit of patience to get the one you want and it is encouraged that you cycle out between a few of them! For your starter Pokemon, they will be able to evolve after entering Hardmode, and then once more after all 3 mechanical bosses are defeated.
