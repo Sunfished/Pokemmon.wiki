@@ -15,3 +15,13 @@ Once the Professor moves in, you can buy any of the Starter Pokemon you wish! Th
 Now that you have your favorite Starter, (or whatever Pokemon you managed to get with the PokeBox), you might be wondering how you evolve this Pokemon. Evolving Pokemon in this mod is very simple: Just get the right **items** and bring it to the **Evolution Machine**. Items needed to evolve Pokemon vary intensely between the species of Pokemon, so look [here](https://github.com/Sunfished/Pokemmon/wiki/List-of-Pokemon) to see what items you need for your Pokemon. The Evolution Machine, on the other hand, is a special crafting station that is unlocked once the **Eye of Cthulhu is defeated**. The Professor will begin selling the Evolution Machine once the eye is defeated.
 
 From this point on, you should be able to collect and evolve all the Pokemon you wish! Check the pages on this wiki on the right sidebar to read up on any more info, such as [changing Pokemon Formes](https://github.com/Sunfished/Pokemmon/wiki/Changing-Formes)!
+
+## 3. Evolution Periods
+
+Most Pokemon in this mod require special items called EXP Candy in order to evolve, but each tier of EXP Candy can only be crafted once you've hit certain points of the game. As such, the main points of the game are:
+* Right at the Beginning
+* After defeating Skeletron
+* After entering Hardmode
+* After defeating all 3 Mechanical Bosses
+* After defeating a Celestial Tower
+Generally, stronger Pokemon evolve much later into the game, so it takes quite a bit of patience to get the one you want and it is encouraged that you cycle out between a few of them! For your starter Pokemon, they will be able to evolve after entering Hardmode, and then once more after all 3 mechanical bosses are defeated.
