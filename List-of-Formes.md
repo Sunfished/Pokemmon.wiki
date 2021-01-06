@@ -27,6 +27,7 @@ Currently, many formes are unobtainable, this mainly being Pokemon that change b
 | Pikachu| Kalos Cap| ???|
 | Pikachu| Alola Cap| ???|
 | Pikachu| Partner Cap| ???|
+| Pikachu| World Cap| ???|
 | Pikachu| Partner| Naturally Obtainable|
 | Pikachu| Gigantamax| ???|
 | Raichu| Alola| Evolve from Pikachu|
@@ -47,7 +48,9 @@ Currently, many formes are unobtainable, this mainly being Pokemon that change b
 | Golem| Alola| Evolve from Graveler-Alola|
 | Ponyta| Galar| Naturally Obtainable|
 | Rapidash| Galar| Evolve from Ponyta-Galar|
+| Slowpoke| Galar| Naturally Obtainable|
 | Slowbro| Mega| ???|
+| Slowbro| Galar| Evolve from Slowpoke-Galar|
 | Farfetch'd| Galar| Naturally Obtainable|
 | Grimer| Alola| Naturally Obtainable|
 | Muk| Alola| Evolve from Grimer-Alola|
@@ -65,10 +68,14 @@ Currently, many formes are unobtainable, this mainly being Pokemon that change b
 | Eevee| Gigantamax| ???|
 | Aerodactyl| Mega| ???|
 | Snorlax| Gigantamax| ???|
+| Articuno| Galar| Naturally Obtainable|
+| Zapdos| Galar| Naturally Obtainable|
+| Moltres| Galar| Naturally Obtainable|
 | Mewtwo| Mega X| ???|
 | Mewtwo| Mega Y| ???|
 | Pichu| Spiky-Eared| ???|
 | Ampharos| Mega| ???|
+| Slowking| Galar| Evolve from Slowpoke-Galar|
 | Unown| A| Naturally Obtainable|
 | Unown| B| Naturally Obtainable|
 | Unown| C| Naturally Obtainable|
@@ -326,7 +333,8 @@ Currently, many formes are unobtainable, this mainly being Pokemon that change b
 | Cramorant| Gorging| ???|
 | Toxtricity| Amped| Evolve from Toxel|
 | Toxtricity| Low Key| Evolve from Toxel|
-| Toxtricity| Gigantamax| ???|
+| Toxtricity| Amped Gigantamax| Naturally Obtainable|
+| Toxtricity| Low Key Gigantamax| Naturally Obtainable|
 | Centiskorch| Gigantamax| ???|
 | Sinistea| Phony| Naturally Obtainable|
 | Sinistea| Antique| Naturally Obtainable|
@@ -353,4 +361,9 @@ Currently, many formes are unobtainable, this mainly being Pokemon that change b
 | Zacian| Crowned| ???|
 | Zamazenta| Crowned| ???|
 | Eternatus| Eternamax| ???|
+| Urshifu| Single Strike Style| ???|
+| Urshifu| Rapid Strike Style| ???|
+| Zarude| Dada| ???|
+| Calyrex| Ice Rider| ???|
+| Calyrex| Shadow Rider| ???|
 | Crucibelle| Mega| ???|
