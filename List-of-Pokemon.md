@@ -6,8 +6,8 @@ This is the list of Pokemon in the mod, and the buffs they give the player.
 Note: To read this correctly, read up on the [Pokemon Buffs page](https://github.com/Sunfished/Pokemmon/wiki/Pokemon-Buffs)
 * Phys DMG > Physical Damage Boost. This boosts the damage of Melee and Ranged players.
 * Phys Def > Physical Defense Boost. This boosts the defense of Melee and Ranged players.
-* Magi DMG > Magic Damage Boost. This boosts the damage of ONLY Magic players.
-* Magi Def > Magic Defense Boost. This boosts the defense of ONLY Magic players.
+* Magi DMG > Magic Damage Boost. This boosts the damage of Magic and Summoner players.
+* Magi Def > Magic Defense Boost. This boosts the defense of Magic and Summoner players.
 
 Use CTRL+F to easily find your Pokemon!
 
