@@ -61,6 +61,7 @@ Use CTRL+F to easily find your Pokemon!
 | Pikachu<br>Kalos Cap| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
 | Pikachu<br>Alola Cap| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
 | Pikachu<br>Partner Cap| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
+| Pikachu<br>World Cap| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
 | Pikachu<br>Partner| +45<br>HP| +1.8x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
 | Pikachu<br>Gigantamax| +35<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.5<br>Speed|
 | Raichu| +60<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
@@ -135,8 +136,10 @@ Use CTRL+F to easily find your Pokemon!
 | Rapidash| +65<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
 | Rapidash<br>Galar| +65<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
 | Slowpoke| +90<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
+| Slowpoke<br>Galar| +90<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +4<br>M-Def| +0.1<br>Speed|
 | Slowbro| +95<br>HP| +1.8x<br>P-DMG| +11<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
 | Slowbro<br>Mega| +95<br>HP| +1.8x<br>P-DMG| +18<br>P-Def| +2.3x<br>M-DMG| +8<br>M-Def| +0.1<br>Speed|
+| Slowbro<br>Galar| +95<br>HP| +2.0x<br>P-DMG| +9<br>P-Def| +2.0x<br>M-DMG| +7<br>M-Def| +0.1<br>Speed|
 | Magnemite| +25<br>HP| +1.4x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
 | Magneton| +50<br>HP| +1.6x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
 | Farfetch'd| +52<br>HP| +1.9x<br>P-DMG| +5<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
@@ -218,8 +221,11 @@ Use CTRL+F to easily find your Pokemon!
 | Snorlax| +160<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +11<br>M-Def| +0.1<br>Speed|
 | Snorlax<br>Gigantamax| +160<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.6x<br>M-DMG| +11<br>M-Def| +0.1<br>Speed|
 | Articuno| +90<br>HP| +1.9x<br>P-DMG| +10<br>P-Def| +1.9x<br>M-DMG| +12<br>M-Def| +0.4<br>Speed|
+| Articuno<br>Galar| +90<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +2.2x<br>M-DMG| +10<br>M-Def| +0.5<br>Speed|
 | Zapdos| +90<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +2.2x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Zapdos<br>Galar| +90<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
 | Moltres| +90<br>HP| +2.0x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|
+| Moltres<br>Galar| +90<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +2.0x<br>M-DMG| +12<br>M-Def| +0.5<br>Speed|
 | Dratini| +41<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
 | Dragonair| +61<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.3<br>Speed|
 | Dragonite| +91<br>HP| +2.3x<br>P-DMG| +9<br>P-Def| +2.0x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
@@ -277,6 +283,7 @@ Use CTRL+F to easily find your Pokemon!
 | Umbreon| +95<br>HP| +1.6x<br>P-DMG| +11<br>P-Def| +1.6x<br>M-DMG| +13<br>M-Def| +0.3<br>Speed|
 | Murkrow| +60<br>HP| +1.9x<br>P-DMG| +4<br>P-Def| +1.9x<br>M-DMG| +4<br>M-Def| +0.5<br>Speed|
 | Slowking| +95<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +2.0x<br>M-DMG| +11<br>M-Def| +0.1<br>Speed|
+| Slowking<br>Galar| +95<br>HP| +1.6x<br>P-DMG| +8<br>P-Def| +2.1x<br>M-DMG| +11<br>M-Def| +0.1<br>Speed|
 | Misdreavus| +60<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
 | Unown<br>A| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
 | Unown<br>B| +48<br>HP| +1.7x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +4<br>M-Def| +0.2<br>Speed|
@@ -1156,7 +1163,8 @@ Use CTRL+F to easily find your Pokemon!
 | Toxel| +40<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.5x<br>M-DMG| +3<br>M-Def| +0.2<br>Speed|
 | Toxtricity<br>Amped| +75<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
 | Toxtricity<br>Low Key| +75<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
-| Toxtricity<br>Gigantamax| +<br>HP| +0x<br>P-DMG| +0<br>P-Def| +0x<br>M-DMG| +0<br>M-Def| +0<br>Speed|
+| Toxtricity<br>Amped Gigantamax| +75<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
+| Toxtricity<br>Low Key Gigantamax| +75<br>HP| +2.0x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
 | Sizzlipede| +50<br>HP| +1.6x<br>P-DMG| +4<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
 | Centiskorch| +100<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
 | Centiskorch<br>Gigantamax| +100<br>HP| +2.1x<br>P-DMG| +6<br>P-Def| +1.9x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
@@ -1220,6 +1228,18 @@ Use CTRL+F to easily find your Pokemon!
 | Zamazenta<br>Crowned| +92<br>HP| +2.3x<br>P-DMG| +14<br>P-Def| +1.8x<br>M-DMG| +14<br>M-Def| +0.6<br>Speed|
 | Eternatus| +140<br>HP| +1.9x<br>P-DMG| +9<br>P-Def| +2.5x<br>M-DMG| +9<br>M-Def| +0.7<br>Speed|
 | Eternatus<br>Eternamax| +255<br>HP| +2.1x<br>P-DMG| +25<br>P-Def| +2.2x<br>M-DMG| +25<br>M-Def| +0.7<br>Speed|
+| Kubfu| +60<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Urshifu<br>Single Strike Style| +100<br>HP| +2.3x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Urshifu<br>Rapid Strike Style| +100<br>HP| +2.3x<br>P-DMG| +10<br>P-Def| +1.6x<br>M-DMG| +6<br>M-Def| +0.5<br>Speed|
+| Zarude| +105<br>HP| +2.2x<br>P-DMG| +10<br>P-Def| +1.7x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Zarude<br>Dada| +105<br>HP| +2.2x<br>P-DMG| +10<br>P-Def| +1.7x<br>M-DMG| +9<br>M-Def| +0.5<br>Speed|
+| Regieleki| +80<br>HP| +2.0x<br>P-DMG| +5<br>P-Def| +2.0x<br>M-DMG| +5<br>M-Def| +1.0<br>Speed|
+| Regidrago| +200<br>HP| +2.0x<br>P-DMG| +5<br>P-Def| +2.0x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
+| Glastrier| +100<br>HP| +2.5x<br>P-DMG| +13<br>P-Def| +1.6x<br>M-DMG| +11<br>M-Def| +0.1<br>Speed|
+| Spectrier| +100<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.5x<br>M-DMG| +8<br>M-Def| +0.7<br>Speed|
+| Calyrex| +100<br>HP| +1.8x<br>P-DMG| +8<br>P-Def| +1.8x<br>M-DMG| +8<br>M-Def| +0.4<br>Speed|
+| Calyrex<br>Ice Rider| +100<br>HP| +2.6x<br>P-DMG| +15<br>P-Def| +1.9x<br>M-DMG| +13<br>M-Def| +0.2<br>Speed|
+| Calyrex<br>Shadow Rider| +100<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +2.6x<br>M-DMG| +10<br>M-Def| +0.8<br>Speed|
 | Incineraffe| +90<br>HP| +2.2x<br>P-DMG| +9<br>P-Def| +2.2x<br>M-DMG| +13<br>M-Def| +0.5<br>Speed|
 | Syclar| +40<br>HP| +1.8x<br>P-DMG| +4<br>P-Def| +1.7x<br>M-DMG| +3<br>M-Def| +0.5<br>Speed|
 | Syclant| +70<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +2.1x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
@@ -1234,14 +1254,14 @@ Use CTRL+F to easily find your Pokemon!
 | Stratagem| +90<br>HP| +1.6x<br>P-DMG| +6<br>P-Def| +2.2x<br>M-DMG| +7<br>M-Def| +0.7<br>Speed|
 | Privatyke| +65<br>HP| +1.8x<br>P-DMG| +6<br>P-Def| +1.4x<br>M-DMG| +6<br>M-Def| +0.2<br>Speed|
 | Arghonaut| +105<br>HP| +2.1x<br>P-DMG| +9<br>P-Def| +1.7x<br>M-DMG| +10<br>M-Def| +0.4<br>Speed|
-| Nohface| +<br>HP| +0x<br>P-DMG| +0<br>P-Def| +0x<br>M-DMG| +0<br>M-Def| +0<br>Speed|
+| Nohface| +50<br>HP| +1.7x<br>P-DMG| +5<br>P-Def| +1.3x<br>M-DMG| +5<br>M-Def| +0.4<br>Speed|
 | Kitsunoh| +80<br>HP| +2.0x<br>P-DMG| +8<br>P-Def| +1.6x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
-| Monohm| +<br>HP| +0x<br>P-DMG| +0<br>P-Def| +0x<br>M-DMG| +0<br>M-Def| +0<br>Speed|
-| Duohm| +<br>HP| +0x<br>P-DMG| +0<br>P-Def| +0x<br>M-DMG| +0<br>M-Def| +0<br>Speed|
+| Monohm| +53<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.7x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
+| Duohm| +88<br>HP| +1.4x<br>P-DMG| +10<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.3<br>Speed|
 | Cyclohm| +108<br>HP| +1.6x<br>P-DMG| +11<br>P-Def| +2.1x<br>M-DMG| +7<br>M-Def| +0.4<br>Speed|
-| C-1| +<br>HP| +0x<br>P-DMG| +0<br>P-Def| +0x<br>M-DMG| +0<br>M-Def| +0<br>Speed|
+| C-1| +1<br>HP| +1.0x<br>P-DMG| +0<br>P-Def| +1.0x<br>M-DMG| +0<br>M-Def| +0.0<br>Speed|
 | Colossoil| +133<br>HP| +2.2x<br>P-DMG| +7<br>P-Def| +1.7x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
-| Protowatt| +<br>HP| +0x<br>P-DMG| +0<br>P-Def| +0x<br>M-DMG| +0<br>M-Def| +0<br>Speed|
+| Protowatt| +51<br>HP| +1.4x<br>P-DMG| +3<br>P-Def| +1.4x<br>M-DMG| +3<br>M-Def| +0.3<br>Speed|
 | Krilowatt| +151<br>HP| +1.8x<br>P-DMG| +7<br>P-Def| +1.8x<br>M-DMG| +7<br>M-Def| +0.5<br>Speed|
 | Voodoll| +55<br>HP| +1.4x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +5<br>M-Def| +0.3<br>Speed|
 | Voodoom| +90<br>HP| +1.9x<br>P-DMG| +8<br>P-Def| +2.0x<br>M-DMG| +8<br>M-Def| +0.6<br>Speed|
@@ -1282,3 +1302,7 @@ Use CTRL+F to easily find your Pokemon!
 | Snaelstrom| +91<br>HP| +1.9x<br>P-DMG| +11<br>P-Def| +1.8x<br>M-DMG| +9<br>M-Def| +0.3<br>Speed|
 | Justyke| +72<br>HP| +1.7x<br>P-DMG| +5<br>P-Def| +1.8x<br>M-DMG| +6<br>M-Def| +0.1<br>Speed|
 | Equilibra| +102<br>HP| +1.5x<br>P-DMG| +9<br>P-Def| +2.3x<br>M-DMG| +11<br>M-Def| +0.3<br>Speed|
+| Solotl| +68<br>HP| +1.5x<br>P-DMG| +3<br>P-Def| +1.7x<br>M-DMG| +2<br>M-Def| +0.4<br>Speed|
+| Astrolotl| +108<br>HP| +2.1x<br>P-DMG| +7<br>P-Def| +1.9x<br>M-DMG| +6<br>M-Def| +0.6<br>Speed|
+| Miasmite| +40<br>HP| +1.9x<br>P-DMG| +6<br>P-Def| +1.5x<br>M-DMG| +5<br>M-Def| +0.2<br>Speed|
+| Miasmaw| +85<br>HP| +2.4x<br>P-DMG| +6<br>P-Def| +2.1x<br>M-DMG| +8<br>M-Def| +0.5<br>Speed|

@@ -46,6 +46,7 @@ Use CTRL+F to easily find your Pokemon!
 | Pikachu - Kalos Cap|
 | Pikachu - Alola Cap|
 | Pikachu - Partner Cap|
+| Pikachu - World Cap|
 | Pikachu - Partner|
 | Raichu|
 | Raichu - Alola|
@@ -116,7 +117,9 @@ Use CTRL+F to easily find your Pokemon!
 | Rapidash|
 | Rapidash - Galar|
 | Slowpoke| 37 ExpCandyM --> Slowbro<br>1 LinkCable + 1 KingsRock --> Slowking|
+| Slowpoke - Galar|
 | Slowbro|
+| Slowbro - Galar|
 | Magnemite| 30 ExpCandyM --> Magneton|
 | Magneton| 1 ThunderStone --> Magnezone|
 | Farfetch'd|
@@ -189,8 +192,11 @@ Use CTRL+F to easily find your Pokemon!
 | Aerodactyl|
 | Snorlax|
 | Articuno|
+| Articuno - Galar|
 | Zapdos|
+| Zapdos - Galar|
 | Moltres|
+| Moltres - Galar|
 | Dratini| 30 ExpCandyM --> Dragonair|
 | Dragonair| 55 ExpCandyXL --> Dragonite|
 | Dragonite|
@@ -245,6 +251,7 @@ Use CTRL+F to easily find your Pokemon!
 | Umbreon|
 | Murkrow| 1 DuskStone --> Honchkrow|
 | Slowking|
+| Slowking - Galar|
 | Misdreavus| 1 DuskStone --> Mismagius|
 | Unown - A|
 | Unown - B|
@@ -1143,6 +1150,18 @@ Use CTRL+F to easily find your Pokemon!
 | Zamazenta - Crowned|
 | Eternatus|
 | Eternatus - Eternamax|
+| Kubfu| 1 DuskStone --> UrshifuSingleStrikeStyle<br>1 WaterStone --> UrshifuRapidStrikeStyle|
+| Urshifu - Single Strike Style|
+| Urshifu - Rapid Strike Style|
+| Zarude|
+| Zarude - Dada|
+| Regieleki|
+| Regidrago|
+| Glastrier|
+| Spectrier|
+| Calyrex|
+| Calyrex - Ice Rider|
+| Calyrex - Shadow Rider|
 | Incineraffe|
 | Syclar| 30 ExpCandyL --> Syclant|
 | Syclant|
@@ -1159,7 +1178,7 @@ Use CTRL+F to easily find your Pokemon!
 | Arghonaut|
 | Nohface| 1 ExpCandyL --> Kitsunoh|
 | Kitsunoh|
-| Monohm| 1 ExpCandyXS --> Duohm|
+| Monohm| 1 ExpCandyM --> Duohm|
 | Duohm| 1 ExpCandyL --> Cyclohm|
 | Cyclohm|
 | C-1| 1 ExpCandyL --> Colossoil|
@@ -1202,5 +1221,9 @@ Use CTRL+F to easily find your Pokemon!
 | Swirlpool| 17 ExpCandyM --> Coribalis|
 | Coribalis| 34 ExpCandyL --> Snaelstrom|
 | Snaelstrom|
-| Justyke| 1 ExpCandyL --> Equilibra|
+| Justyke| 32 ExpCandyL --> Equilibra|
 | Equilibra|
+| Solotl| 36 ExpCandyL --> Astrolotl|
+| Astrolotl|
+| Miasmite| 30 ExpCandyL --> Miasmaw|
+| Miasmaw|
