@@ -1,10 +1,10 @@
 | Icon | Name | Description | How to Obtain |
 |:----:| ---- | ----------- | ------------- |
-| ![Exp Candy XS](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemExpCandyXS.png)| Exp Candy XS| Candy for Growing Pokemon| FallenStar,1+IronOre,1<br>FallenStar,1+LeadOre,1|
-| ![Exp Candy S](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemExpCandyS.png)| Exp Candy S| Candy for Training Pokemon| FallenStar,1+Bone,1|
-| ![Exp Candy M](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemExpCandyM.png)| Exp Candy M| Candy for Good Pokemon| FallenStar,1+CobaltOre,1<br>FallenStar,1+PalladiumOre,1|
-| ![Exp Candy L](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemExpCandyL.png)| Exp Candy L| Candy for Strong Pokemon| FallenStar,1+ChlorophyteOre,1|
-| ![Exp Candy XL](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemExpCandyXL.png)| Exp Candy XL| Candy for Legendary Pokemon| FallenStar,1+FragmentSolar,1<br>FallenStar,1+FragmentVortex,1<br>FallenStar,1+FragmentNebula,1<br>FallenStar,1+FragmentStardust,1|
+| ![Exp Candy XS](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemExpCandyXS.png)| Exp Candy XS| Candy for Growing Pokemon| Fallen Star + Iron Ore<br>Fallen Star + Lead Ore|
+| ![Exp Candy S](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemExpCandyS.png)| Exp Candy S| Candy for Training Pokemon| Fallen Star + Bone|
+| ![Exp Candy M](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemExpCandyM.png)| Exp Candy M| Candy for Good Pokemon| Fallen Star + Cobalt Ore<br>Fallen Star + Palladium Ore|
+| ![Exp Candy L](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemExpCandyL.png)| Exp Candy L| Candy for Strong Pokemon| Fallen Star + Chlorophyte Ore|
+| ![Exp Candy XL](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemExpCandyXL.png)| Exp Candy XL| Candy for Legendary Pokemon| Fallen Star + Fragment Solar<br>Fallen Star + Fragment Vortex<br>Fallen Star + Fragment Nebula<br>Fallen Star + Fragment Stardust|
 | ![Mega Stone](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemMegaStone.png)| Mega Stone| Mega Evolves Pokemon| Currently Unavailable |
 | ![Dynamax Candy](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemDynamaxCandy.png)| Dynamax Candy| Dynamaxes a Pokemon| Currently Unavailable |
 | ![Leaf Stone](https://github.com/Sunfished/Pokemmon/blob/master/Items/ItemLeafStone.png)| Leaf Stone| Evolves certain Pokemon| Fishing Crates|
