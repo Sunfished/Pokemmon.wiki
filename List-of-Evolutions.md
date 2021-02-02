@@ -6,33 +6,33 @@ Use CTRL+F to easily find your Pokemon!
 
 | Name | Evolution |
 | ---- | --------- |
-| Bulbasaur| 16 ExpCandyM --> Ivysaur|
-| Ivysaur| 32 ExpCandyL --> Venusaur|
+| Bulbasaur| 16 xp Candy M --> Ivysaur|
+| Ivysaur| 32 xp Candy L --> Venusaur|
 | Venusaur|
-| Charmander| 16 ExpCandyM --> Charmeleon|
-| Charmeleon| 36 ExpCandyL --> Charizard|
+| Charmander| 16 xp Candy M --> Charmeleon|
+| Charmeleon| 36 xp Candy L --> Charizard|
 | Charizard|
-| Squirtle| 16 ExpCandyM --> Wartortle|
-| Wartortle| 36 ExpCandyL --> Blastoise|
+| Squirtle| 16 xp Candy M --> Wartortle|
+| Wartortle| 36 xp Candy L --> Blastoise|
 | Blastoise|
-| Caterpie| 7 ExpCandyXS --> Metapod|
-| Metapod| 10 ExpCandyS --> Butterfree|
+| Caterpie| 7 xp Candy XS --> Metapod|
+| Metapod| 10 xp Candy S --> Butterfree|
 | Butterfree|
-| Weedle| 7 ExpCandyXS --> Kakuna|
-| Kakuna| 10 ExpCandyS --> Beedrill|
+| Weedle| 7 xp Candy XS --> Kakuna|
+| Kakuna| 10 xp Candy S --> Beedrill|
 | Beedrill|
-| Pidgey| 18 ExpCandyS --> Pidgeotto|
-| Pidgeotto| 36 ExpCandyM --> Pidgeot|
+| Pidgey| 18 xp Candy S --> Pidgeotto|
+| Pidgeotto| 36 xp Candy M --> Pidgeot|
 | Pidgeot|
-| Rattata| 20 ExpCandyXS --> Rattata|
-| Rattata - Alola| 20 ExpCandyM + 1 MoonStone --> RaticateAlola|
+| Rattata| 20 xp Candy XS --> Rattata|
+| Rattata - Alola| 20 xp Candy M + 1 oon Stone --> RaticateAlola|
 | Raticate|
 | Raticate - Alola|
-| Spearow| 20 ExpCandyM --> Fearow|
+| Spearow| 20 xp Candy M --> Fearow|
 | Fearow|
-| Ekans| 22 ExpCandyM --> Arbok|
+| Ekans| 22 xp Candy M --> Arbok|
 | Arbok|
-| Pikachu| 1 ThunderStone --> Raichu<br>1 ThunderStone + 1 Malasada --> RaichuAlola|
+| Pikachu| 1 hunder Stone --> Raichu<br>1 hunder Stone + 1 alasada --> RaichuAlola|
 | Pikachu - Cosplay|
 | Pikachu - Rock Star|
 | Pikachu - Belle|
@@ -50,144 +50,144 @@ Use CTRL+F to easily find your Pokemon!
 | Pikachu - Partner|
 | Raichu|
 | Raichu - Alola|
-| Sandshrew| 22 ExpCandyM --> Sandslash|
-| Sandshrew - Alola| 1 IceStone --> SandslashAlola|
+| Sandshrew| 22 xp Candy M --> Sandslash|
+| Sandshrew - Alola| 1 ce Stone --> SandslashAlola|
 | Sandslash|
 | Sandslash - Alola|
-| Nidoran-F| 16 ExpCandyS --> Nidorina|
-| Nidorina| 1 MoonStone --> Nidoqueen|
+| Nidoran-F| 16 xp Candy S --> Nidorina|
+| Nidorina| 1 oon Stone --> Nidoqueen|
 | Nidoqueen|
-| Nidoran-M| 16 ExpCandyS --> Nidorino|
-| Nidorino| 1 MoonStone --> Nidoking|
+| Nidoran-M| 16 xp Candy S --> Nidorino|
+| Nidorino| 1 oon Stone --> Nidoking|
 | Nidoking|
-| Clefairy| 1 MoonStone --> Clefable|
+| Clefairy| 1 oon Stone --> Clefable|
 | Clefable|
-| Vulpix| 1 FireStone --> Ninetales|
-| Vulpix - Alola| 1 IceStone --> NinetalesAlola|
+| Vulpix| 1 ire Stone --> Ninetales|
+| Vulpix - Alola| 1 ce Stone --> NinetalesAlola|
 | Ninetales|
 | Ninetales - Alola|
-| Jigglypuff| 1 MoonStone --> Wigglytuff|
+| Jigglypuff| 1 oon Stone --> Wigglytuff|
 | Wigglytuff|
-| Zubat| 22 ExpCandyM --> Golbat|
-| Golbat| 1 SootheBell --> Crobat|
-| Oddish| 21 ExpCandyS --> Gloom|
-| Gloom| 1 LeafStone --> Vileplume<br>1 SunStone --> Bellossom|
+| Zubat| 22 xp Candy M --> Golbat|
+| Golbat| 1 oothe Bell --> Crobat|
+| Oddish| 21 xp Candy S --> Gloom|
+| Gloom| 1 eaf Stone --> Vileplume<br>1 un Stone --> Bellossom|
 | Vileplume|
-| Paras| 24 ExpCandyM --> Parasect|
+| Paras| 24 xp Candy M --> Parasect|
 | Parasect|
-| Venonat| 31 ExpCandyM --> Venomoth|
+| Venonat| 31 xp Candy M --> Venomoth|
 | Venomoth|
-| Diglett| 26 ExpCandyM --> Dugtrio|
-| Diglett - Alola| 26 ExpCandyM --> DugtrioAlola|
+| Diglett| 26 xp Candy M --> Dugtrio|
+| Diglett - Alola| 26 xp Candy M --> DugtrioAlola|
 | Dugtrio|
 | Dugtrio - Alola|
-| Meowth| 28 ExpCandyM --> Persian|
-| Meowth - Alola| 1 SootheBell --> PersianAlola|
-| Meowth - Galar| 28 ExpCandyM --> Perrserker|
+| Meowth| 28 xp Candy M --> Persian|
+| Meowth - Alola| 1 oothe Bell --> PersianAlola|
+| Meowth - Galar| 28 xp Candy M --> Perrserker|
 | Persian|
 | Persian - Alola|
-| Psyduck| 33 ExpCandyL --> Golduck|
+| Psyduck| 33 xp Candy L --> Golduck|
 | Golduck|
-| Mankey| 28 ExpCandyM --> Primeape|
+| Mankey| 28 xp Candy M --> Primeape|
 | Primeape|
-| Growlithe| 1 FireStone --> Arcanine|
+| Growlithe| 1 ire Stone --> Arcanine|
 | Arcanine|
-| Poliwag| 25 ExpCandyS --> Poliwhirl|
-| Poliwhirl| 1 WaterStone --> Poliwrath<br>1 LinkCable + 1 KingsRock --> Politoed|
+| Poliwag| 25 xp Candy S --> Poliwhirl|
+| Poliwhirl| 1 ater Stone --> Poliwrath<br>1 ink Cable + 1 ings Rock --> Politoed|
 | Poliwrath|
-| Abra| 16 ExpCandyM --> Kadabra|
-| Kadabra| 1 LinkCable --> Alakazam|
+| Abra| 16 xp Candy M --> Kadabra|
+| Kadabra| 1 ink Cable --> Alakazam|
 | Alakazam|
-| Machop| 28 ExpCandyM --> Machoke|
-| Machoke| 1 LinkCable --> Machamp|
+| Machop| 28 xp Candy M --> Machoke|
+| Machoke| 1 ink Cable --> Machamp|
 | Machamp|
-| Bellsprout| 21 ExpCandyS --> Weepinbell|
-| Weepinbell| 1 LeafStone --> Victreebel|
+| Bellsprout| 21 xp Candy S --> Weepinbell|
+| Weepinbell| 1 eaf Stone --> Victreebel|
 | Victreebel|
-| Tentacool| 30 ExpCandyL --> Tentacruel|
+| Tentacool| 30 xp Candy L --> Tentacruel|
 | Tentacruel|
-| Geodude| 25 ExpCandyS --> Graveler|
-| Geodude - Alola| 25 ExpCandyS --> GravelerAlola|
-| Graveler| 1 LinkCable --> Golem|
-| Graveler - Alola| 1 LinkCable --> GolemAlola|
+| Geodude| 25 xp Candy S --> Graveler|
+| Geodude - Alola| 25 xp Candy S --> GravelerAlola|
+| Graveler| 1 ink Cable --> Golem|
+| Graveler - Alola| 1 ink Cable --> GolemAlola|
 | Golem|
 | Golem - Alola|
-| Ponyta| 40 ExpCandyL --> Rapidash|
-| Ponyta - Galar| 40 ExpCandyL --> RapidashGalar|
+| Ponyta| 40 xp Candy L --> Rapidash|
+| Ponyta - Galar| 40 xp Candy L --> RapidashGalar|
 | Rapidash|
 | Rapidash - Galar|
-| Slowpoke| 37 ExpCandyM --> Slowbro<br>1 LinkCable + 1 KingsRock --> Slowking|
+| Slowpoke| 37 xp Candy M --> Slowbro<br>1 ink Cable + 1 ings Rock --> Slowking|
 | Slowpoke - Galar|
 | Slowbro|
 | Slowbro - Galar|
-| Magnemite| 30 ExpCandyM --> Magneton|
-| Magneton| 1 ThunderStone --> Magnezone|
+| Magnemite| 30 xp Candy M --> Magneton|
+| Magneton| 1 hunder Stone --> Magnezone|
 | Farfetch'd|
-| Farfetch'd - Galar| 1 GalarianLeek --> Sirfetchd|
-| Doduo| 31 ExpCandyM --> Dodrio|
+| Farfetch'd - Galar| 1 alarian Leek --> Sirfetchd|
+| Doduo| 31 xp Candy M --> Dodrio|
 | Dodrio|
-| Seel| 34 ExpCandyM --> Dewgong|
+| Seel| 34 xp Candy M --> Dewgong|
 | Dewgong|
-| Grimer| 38 ExpCandyL --> Muk|
-| Grimer - Alola| 38 ExpCandyL --> MukAlola|
+| Grimer| 38 xp Candy L --> Muk|
+| Grimer - Alola| 38 xp Candy L --> MukAlola|
 | Muk|
 | Muk - Alola|
-| Shellder| 1 WaterStone --> Cloyster|
+| Shellder| 1 ater Stone --> Cloyster|
 | Cloyster|
-| Gastly| 25 ExpCandyM --> Haunter|
-| Haunter| 1 LinkCable --> Gengar|
+| Gastly| 25 xp Candy M --> Haunter|
+| Haunter| 1 ink Cable --> Gengar|
 | Gengar|
-| Onix| 1 LinkCable + 1 MetalCoat --> Steelix|
-| Drowzee| 26 ExpCandyM --> Hypno|
+| Onix| 1 ink Cable + 1 etal Coat --> Steelix|
+| Drowzee| 26 xp Candy M --> Hypno|
 | Hypno|
-| Krabby| 28 ExpCandyM --> Kingler|
+| Krabby| 28 xp Candy M --> Kingler|
 | Kingler|
-| Voltorb| 30 ExpCandyM --> Electrode|
+| Voltorb| 30 xp Candy M --> Electrode|
 | Electrode|
-| Exeggcute| 1 LeafStone --> Exeggutor<br>1 LeafStone + 1 Malasada --> ExeggutorAlola|
+| Exeggcute| 1 eaf Stone --> Exeggutor<br>1 eaf Stone + 1 alasada --> ExeggutorAlola|
 | Exeggutor|
 | Exeggutor - Alola|
-| Cubone| 28 ExpCandyM --> Marowak<br>28 ExpCandyM + 1 MoonStone --> MarowakAlola|
+| Cubone| 28 xp Candy M --> Marowak<br>28 xp Candy M + 1 oon Stone --> MarowakAlola|
 | Marowak|
 | Marowak - Alola|
 | Hitmonlee|
 | Hitmonchan|
-| Lickitung| 1 TM --> Lickilicky|
-| Koffing| 35 ExpCandyM --> Weezing<br>1 WishingStar + 35 ExpCandyM --> WeezingGalar|
+| Lickitung| 1 M --> Lickilicky|
+| Koffing| 35 xp Candy M --> Weezing<br>1 ishing Star + 35 xp Candy M --> WeezingGalar|
 | Weezing|
 | Weezing - Galar|
-| Rhyhorn| 42 ExpCandyM --> Rhydon|
-| Rhydon| 1 LinkCable + 1 Protector --> Rhyperior|
-| Chansey| 1 SootheBell --> Blissey|
-| Tangela| 1 TM --> Tangrowth|
+| Rhyhorn| 42 xp Candy M --> Rhydon|
+| Rhydon| 1 ink Cable + 1 rotector --> Rhyperior|
+| Chansey| 1 oothe Bell --> Blissey|
+| Tangela| 1 M --> Tangrowth|
 | Kangaskhan|
-| Horsea| 32 ExpCandyM --> Seadra|
-| Seadra| 1 LinkCable + 1 DragonScale --> Kingdra|
-| Goldeen| 33 ExpCandyM --> Seaking|
+| Horsea| 32 xp Candy M --> Seadra|
+| Seadra| 1 ink Cable + 1 ragon Scale --> Kingdra|
+| Goldeen| 33 xp Candy M --> Seaking|
 | Seaking|
-| Staryu| 1 WaterStone --> Starmie|
+| Staryu| 1 ater Stone --> Starmie|
 | Starmie|
 | Mr. Mime|
-| Mr. Mime - Galar| 42 ExpCandyL --> MrRime|
-| Scyther| 1 LinkCable + 1 MetalCoat --> Scizor|
+| Mr. Mime - Galar| 42 xp Candy L --> MrRime|
+| Scyther| 1 ink Cable + 1 etal Coat --> Scizor|
 | Jynx|
-| Electabuzz| 1 LinkCable + 1 Electrizer --> Electivire|
-| Magmar| 1 LinkCable + 1 Magmarizer --> Magmortar|
+| Electabuzz| 1 ink Cable + 1 lectrizer --> Electivire|
+| Magmar| 1 ink Cable + 1 agmarizer --> Magmortar|
 | Pinsir|
 | Tauros|
-| Magikarp| 20 ExpCandyL --> Gyarados|
+| Magikarp| 20 xp Candy L --> Gyarados|
 | Gyarados|
 | Lapras|
 | Ditto|
-| Eevee| 1 WaterStone --> Vaporeon<br>1 ThunderStone --> Jolteon<br>1 FireStone --> Flareon<br>1 SunStone --> Espeon<br>1 MoonStone --> Umbreon<br>1 IceStone --> Glaceon<br>1 LeafStone --> Leafeon<br>1 SootheBell + 1 TM --> Sylveon|
+| Eevee| 1 ater Stone --> Vaporeon<br>1 hunder Stone --> Jolteon<br>1 ire Stone --> Flareon<br>1 un Stone --> Espeon<br>1 oon Stone --> Umbreon<br>1 ce Stone --> Glaceon<br>1 eaf Stone --> Leafeon<br>1 oothe Bell + 1 M --> Sylveon|
 | Eevee - Partner|
 | Vaporeon|
 | Jolteon|
 | Flareon|
-| Porygon| 1 LinkCable + 1 UpGrade --> Porygon2|
-| Omanyte| 40 ExpCandyM --> Omastar|
+| Porygon| 1 ink Cable + 1 p Grade --> Porygon2|
+| Omanyte| 40 xp Candy M --> Omastar|
 | Omastar|
-| Kabuto| 40 ExpCandyM --> Kabutops|
+| Kabuto| 40 xp Candy M --> Kabutops|
 | Kabutops|
 | Aerodactyl|
 | Snorlax|
@@ -197,62 +197,62 @@ Use CTRL+F to easily find your Pokemon!
 | Zapdos - Galar|
 | Moltres|
 | Moltres - Galar|
-| Dratini| 30 ExpCandyM --> Dragonair|
-| Dragonair| 55 ExpCandyXL --> Dragonite|
+| Dratini| 30 xp Candy M --> Dragonair|
+| Dragonair| 55 xp Candy XL --> Dragonite|
 | Dragonite|
 | Mewtwo|
 | Mew|
-| Chikorita| 16 ExpCandyM --> Bayleef|
-| Bayleef| 32 ExpCandyL --> Meganium|
+| Chikorita| 16 xp Candy M --> Bayleef|
+| Bayleef| 32 xp Candy L --> Meganium|
 | Meganium|
-| Cyndaquil| 14 ExpCandyM --> Quilava|
-| Quilava| 36 ExpCandyL --> Typhlosion|
+| Cyndaquil| 14 xp Candy M --> Quilava|
+| Quilava| 36 xp Candy L --> Typhlosion|
 | Typhlosion|
-| Totodile| 18 ExpCandyM --> Croconaw|
-| Croconaw| 30 ExpCandyL --> Feraligatr|
+| Totodile| 18 xp Candy M --> Croconaw|
+| Croconaw| 30 xp Candy L --> Feraligatr|
 | Feraligatr|
-| Sentret| 15 ExpCandyM --> Furret|
+| Sentret| 15 xp Candy M --> Furret|
 | Furret|
-| Hoothoot| 20 ExpCandyM --> Noctowl|
+| Hoothoot| 20 xp Candy M --> Noctowl|
 | Noctowl|
-| Ledyba| 18 ExpCandyS --> Ledian|
+| Ledyba| 18 xp Candy S --> Ledian|
 | Ledian|
-| Spinarak| 22 ExpCandyM --> Ariados|
+| Spinarak| 22 xp Candy M --> Ariados|
 | Ariados|
 | Crobat|
-| Chinchou| 27 ExpCandyM --> Lanturn|
+| Chinchou| 27 xp Candy M --> Lanturn|
 | Lanturn|
-| Pichu| 1 SootheBell --> Pikachu|
+| Pichu| 1 oothe Bell --> Pikachu|
 | Pichu - Spiky-Eared|
-| Cleffa| 1 SootheBell --> Clefairy|
-| Igglybuff| 1 SootheBell --> Jigglypuff|
-| Togepi| 1 SootheBell --> Togetic|
-| Togetic| 1 ShinyStone --> Togekiss|
-| Natu| 25 ExpCandyM --> Xatu|
+| Cleffa| 1 oothe Bell --> Clefairy|
+| Igglybuff| 1 oothe Bell --> Jigglypuff|
+| Togepi| 1 oothe Bell --> Togetic|
+| Togetic| 1 hiny Stone --> Togekiss|
+| Natu| 25 xp Candy M --> Xatu|
 | Xatu|
-| Mareep| 15 ExpCandyS --> Flaaffy|
-| Flaaffy| 30 ExpCandyL --> Ampharos|
+| Mareep| 15 xp Candy S --> Flaaffy|
+| Flaaffy| 30 xp Candy L --> Ampharos|
 | Ampharos|
 | Bellossom|
-| Marill| 18 ExpCandyM --> Azumarill|
+| Marill| 18 xp Candy M --> Azumarill|
 | Azumarill|
 | Sudowoodo|
 | Politoed|
-| Hoppip| 18 ExpCandyS --> Skiploom|
-| Skiploom| 27 ExpCandyM --> Jumpluff|
+| Hoppip| 18 xp Candy S --> Skiploom|
+| Skiploom| 27 xp Candy M --> Jumpluff|
 | Jumpluff|
-| Aipom| 1 TM --> Ambipom|
-| Sunkern| 1 SunStone --> Sunflora|
+| Aipom| 1 M --> Ambipom|
+| Sunkern| 1 un Stone --> Sunflora|
 | Sunflora|
-| Yanma| 1 TM --> Yanmega|
-| Wooper| 20 ExpCandyM --> Quagsire|
+| Yanma| 1 M --> Yanmega|
+| Wooper| 20 xp Candy M --> Quagsire|
 | Quagsire|
 | Espeon|
 | Umbreon|
-| Murkrow| 1 DuskStone --> Honchkrow|
+| Murkrow| 1 usk Stone --> Honchkrow|
 | Slowking|
 | Slowking - Galar|
-| Misdreavus| 1 DuskStone --> Mismagius|
+| Misdreavus| 1 usk Stone --> Mismagius|
 | Unown - A|
 | Unown - B|
 | Unown - C|
@@ -283,184 +283,184 @@ Use CTRL+F to easily find your Pokemon!
 | Unown - ?|
 | Wobbuffet|
 | Girafarig|
-| Pineco| 31 ExpCandyM --> Forretress|
+| Pineco| 31 xp Candy M --> Forretress|
 | Forretress|
 | Dunsparce|
-| Gligar| 1 RazorFang + 1 MoonStone --> Gliscor|
+| Gligar| 1 azor Fang + 1 oon Stone --> Gliscor|
 | Steelix|
-| Snubbull| 23 ExpCandyM --> Granbull|
+| Snubbull| 23 xp Candy M --> Granbull|
 | Granbull|
 | Qwilfish|
 | Scizor|
 | Shuckle|
 | Heracross|
-| Sneasel| 1 RazorClaw + 1 MoonStone --> Weavile|
-| Teddiursa| 30 ExpCandyL --> Ursaring|
+| Sneasel| 1 azor Claw + 1 oon Stone --> Weavile|
+| Teddiursa| 30 xp Candy L --> Ursaring|
 | Ursaring|
-| Slugma| 38 ExpCandyM --> Magcargo|
+| Slugma| 38 xp Candy M --> Magcargo|
 | Magcargo|
-| Swinub| 33 ExpCandyM --> Piloswine|
-| Piloswine| 1 TM --> Mamoswine|
+| Swinub| 33 xp Candy M --> Piloswine|
+| Piloswine| 1 M --> Mamoswine|
 | Corsola|
-| Corsola - Galar| 38 ExpCandyL --> Cursola|
-| Remoraid| 25 ExpCandyM --> Octillery|
+| Corsola - Galar| 38 xp Candy L --> Cursola|
+| Remoraid| 25 xp Candy M --> Octillery|
 | Octillery|
 | Delibird|
 | Mantine|
 | Skarmory|
-| Houndour| 24 ExpCandyL --> Houndoom|
+| Houndour| 24 xp Candy L --> Houndoom|
 | Houndoom|
 | Kingdra|
-| Phanpy| 25 ExpCandyL --> Donphan|
+| Phanpy| 25 xp Candy L --> Donphan|
 | Donphan|
-| Porygon2| 1 LinkCable + 1 DubiousDisc --> PorygonZ|
+| Porygon2| 1 ink Cable + 1 ubious Disc --> PorygonZ|
 | Stantler|
 | Smeargle|
-| Tyrogue| 1 PowerBracer --> Hitmonlee<br>1 PowerBelt --> Hitmonchan<br>1 PowerAnklet --> Hitmontop|
+| Tyrogue| 1 ower Bracer --> Hitmonlee<br>1 ower Belt --> Hitmonchan<br>1 ower Anklet --> Hitmontop|
 | Hitmontop|
-| Smoochum| 30 ExpCandyM --> Jynx|
-| Elekid| 30 ExpCandyM --> Electabuzz|
-| Magby| 30 ExpCandyM --> Magmar|
+| Smoochum| 30 xp Candy M --> Jynx|
+| Elekid| 30 xp Candy M --> Electabuzz|
+| Magby| 30 xp Candy M --> Magmar|
 | Miltank|
 | Blissey|
 | Raikou|
 | Entei|
 | Suicune|
-| Larvitar| 30 ExpCandyM --> Pupitar|
-| Pupitar| 55 ExpCandyXL --> Tyranitar|
+| Larvitar| 30 xp Candy M --> Pupitar|
+| Pupitar| 55 xp Candy XL --> Tyranitar|
 | Tyranitar|
 | Lugia|
 | Ho-oh|
 | Celebi|
-| Treecko| 16 ExpCandyM --> Grovyle|
-| Grovyle| 36 ExpCandyL --> Sceptile|
+| Treecko| 16 xp Candy M --> Grovyle|
+| Grovyle| 36 xp Candy L --> Sceptile|
 | Sceptile|
-| Torchic| 16 ExpCandyM --> Combusken|
-| Combusken| 36 ExpCandyL --> Blaziken|
+| Torchic| 16 xp Candy M --> Combusken|
+| Combusken| 36 xp Candy L --> Blaziken|
 | Blaziken|
-| Mudkip| 16 ExpCandyM --> Marshtomp|
-| Marshtomp| 36 ExpCandyL --> Swampert|
+| Mudkip| 16 xp Candy M --> Marshtomp|
+| Marshtomp| 36 xp Candy L --> Swampert|
 | Swampert|
-| Poochyena| 18 ExpCandyM --> Mightyena|
+| Poochyena| 18 xp Candy M --> Mightyena|
 | Mightyena|
-| Zigzagoon| 20 ExpCandyM --> Linoone|
-| Zigzagoon - Galar| 20 ExpCandyM --> LinooneGalar|
+| Zigzagoon| 20 xp Candy M --> Linoone|
+| Zigzagoon - Galar| 20 xp Candy M --> LinooneGalar|
 | Linoone|
-| Linoone - Galar| 35 ExpCandyL + 1 MoonStone --> Obstagoon|
-| Wurmple| 7 ExpCandyXS --> Silcoon<br>7 ExpCandyXS --> Cascoon|
-| Silcoon| 10 ExpCandyS --> Beautifly|
+| Linoone - Galar| 35 xp Candy L + 1 oon Stone --> Obstagoon|
+| Wurmple| 7 xp Candy XS --> Silcoon<br>7 xp Candy XS --> Cascoon|
+| Silcoon| 10 xp Candy S --> Beautifly|
 | Beautifly|
-| Cascoon| 10 ExpCandyS --> Dustox|
+| Cascoon| 10 xp Candy S --> Dustox|
 | Dustox|
-| Lotad| 14 ExpCandyS --> Lombre|
-| Lombre| 1 WaterStone --> Ludicolo|
+| Lotad| 14 xp Candy S --> Lombre|
+| Lombre| 1 ater Stone --> Ludicolo|
 | Ludicolo|
-| Seedot| 14 ExpCandyS --> Nuzleaf|
-| Nuzleaf| 1 LeafStone --> Shiftry|
+| Seedot| 14 xp Candy S --> Nuzleaf|
+| Nuzleaf| 1 eaf Stone --> Shiftry|
 | Shiftry|
-| Taillow| 22 ExpCandyM --> Swellow|
+| Taillow| 22 xp Candy M --> Swellow|
 | Swellow|
-| Wingull| 25 ExpCandyM --> Pelipper|
+| Wingull| 25 xp Candy M --> Pelipper|
 | Pelipper|
-| Ralts| 20 ExpCandyXS --> Kirlia|
-| Kirlia| 30 ExpCandyL --> Gardevoir<br>1 DawnStone + 1 MPheromone --> Gallade|
+| Ralts| 20 xp Candy XS --> Kirlia|
+| Kirlia| 30 xp Candy L --> Gardevoir<br>1 awn Stone + 1 Pheromone --> Gallade|
 | Gardevoir|
-| Surskit| 22 ExpCandyM --> Masquerain|
+| Surskit| 22 xp Candy M --> Masquerain|
 | Masquerain|
-| Shroomish| 23 ExpCandyM --> Breloom|
+| Shroomish| 23 xp Candy M --> Breloom|
 | Breloom|
-| Slakoth| 18 ExpCandyM --> Vigoroth|
-| Vigoroth| 36 ExpCandyXL --> Slaking|
+| Slakoth| 18 xp Candy M --> Vigoroth|
+| Vigoroth| 36 xp Candy XL --> Slaking|
 | Slaking|
-| Nincada| 20 ExpCandyM --> Ninjask<br>1 ShedShell --> Shedinja|
+| Nincada| 20 xp Candy M --> Ninjask<br>1 hed Shell --> Shedinja|
 | Ninjask|
 | Shedinja|
-| Whismur| 20 ExpCandyS --> Loudred|
-| Loudred| 40 ExpCandyM --> Exploud|
+| Whismur| 20 xp Candy S --> Loudred|
+| Loudred| 40 xp Candy M --> Exploud|
 | Exploud|
-| Makuhita| 24 ExpCandyM --> Hariyama|
+| Makuhita| 24 xp Candy M --> Hariyama|
 | Hariyama|
-| Azurill| 15 ExpCandyXS --> Marill|
-| Nosepass| 1 ThunderStone --> Probopass|
-| Skitty| 1 MoonStone --> Delcatty|
+| Azurill| 15 xp Candy XS --> Marill|
+| Nosepass| 1 hunder Stone --> Probopass|
+| Skitty| 1 oon Stone --> Delcatty|
 | Delcatty|
 | Sableye|
 | Mawile|
-| Aron| 32 ExpCandyM --> Lairon|
-| Lairon| 42 ExpCandyL --> Aggron|
+| Aron| 32 xp Candy M --> Lairon|
+| Lairon| 42 xp Candy L --> Aggron|
 | Aggron|
-| Meditite| 37 ExpCandyM --> Medicham|
+| Meditite| 37 xp Candy M --> Medicham|
 | Medicham|
-| Electrike| 26 ExpCandyM --> Manectric|
+| Electrike| 26 xp Candy M --> Manectric|
 | Manectric|
 | Plusle|
 | Minun|
 | Volbeat|
 | Illumise|
-| Roselia| 1 ShinyStone --> Roserade|
-| Gulpin| 26 ExpCandyM --> Swalot|
+| Roselia| 1 hiny Stone --> Roserade|
+| Gulpin| 26 xp Candy M --> Swalot|
 | Swalot|
-| Carvanha| 30 ExpCandyM --> Sharpedo|
+| Carvanha| 30 xp Candy M --> Sharpedo|
 | Sharpedo|
-| Wailmer| 40 ExpCandyL --> Wailord|
+| Wailmer| 40 xp Candy L --> Wailord|
 | Wailord|
-| Numel| 33 ExpCandyM --> Camerupt|
+| Numel| 33 xp Candy M --> Camerupt|
 | Camerupt|
 | Torkoal|
-| Spoink| 32 ExpCandyM --> Grumpig|
+| Spoink| 32 xp Candy M --> Grumpig|
 | Grumpig|
 | Spinda|
-| Trapinch| 35 ExpCandyS --> Vibrava|
-| Vibrava| 45 ExpCandyL --> Flygon|
+| Trapinch| 35 xp Candy S --> Vibrava|
+| Vibrava| 45 xp Candy L --> Flygon|
 | Flygon|
-| Cacnea| 32 ExpCandyM --> Cacturne|
+| Cacnea| 32 xp Candy M --> Cacturne|
 | Cacturne|
-| Swablu| 35 ExpCandyM --> Altaria|
+| Swablu| 35 xp Candy M --> Altaria|
 | Altaria|
 | Zangoose|
 | Seviper|
 | Lunatone|
 | Solrock|
-| Barboach| 30 ExpCandyM --> Whiscash|
+| Barboach| 30 xp Candy M --> Whiscash|
 | Whiscash|
-| Corphish| 30 ExpCandyM --> Crawdaunt|
+| Corphish| 30 xp Candy M --> Crawdaunt|
 | Crawdaunt|
-| Baltoy| 36 ExpCandyL --> Claydol|
+| Baltoy| 36 xp Candy L --> Claydol|
 | Claydol|
-| Lileep| 40 ExpCandyM --> Cradily|
+| Lileep| 40 xp Candy M --> Cradily|
 | Cradily|
-| Anorith| 40 ExpCandyM --> Armaldo|
+| Anorith| 40 xp Candy M --> Armaldo|
 | Armaldo|
-| Feebas| 1 LinkCable + 1 PrismScale --> Milotic|
+| Feebas| 1 ink Cable + 1 rism Scale --> Milotic|
 | Milotic|
 | Castform|
 | Castform - Sunny|
 | Castform - Rainy|
 | Castform - Snowy|
 | Kecleon|
-| Shuppet| 37 ExpCandyM --> Banette|
+| Shuppet| 37 xp Candy M --> Banette|
 | Banette|
-| Duskull| 37 ExpCandyM --> Dusclops|
-| Dusclops| 1 LinkCable + 1 ReaperCloth --> Dusknoir|
+| Duskull| 37 xp Candy M --> Dusclops|
+| Dusclops| 1 ink Cable + 1 eaper Cloth --> Dusknoir|
 | Tropius|
 | Chimecho|
 | Absol|
-| Wynaut| 15 ExpCandyM --> Wobbuffet|
-| Snorunt| 42 ExpCandyM --> Glalie<br>1 DawnStone + 1 FPheromone --> Froslass|
+| Wynaut| 15 xp Candy M --> Wobbuffet|
+| Snorunt| 42 xp Candy M --> Glalie<br>1 awn Stone + 1 Pheromone --> Froslass|
 | Glalie|
-| Spheal| 32 ExpCandyM --> Sealeo|
-| Sealeo| 44 ExpCandyL --> Walrein|
+| Spheal| 32 xp Candy M --> Sealeo|
+| Sealeo| 44 xp Candy L --> Walrein|
 | Walrein|
-| Clamperl| 1 LinkCable + 1 DeepSeaTooth --> Huntail<br>1 LinkCable + 1 DeepSeaScale --> Gorebyss|
+| Clamperl| 1 ink Cable + 1 eep Sea Tooth --> Huntail<br>1 ink Cable + 1 eep Sea Scale --> Gorebyss|
 | Huntail|
 | Gorebyss|
 | Relicanth|
 | Luvdisc|
-| Bagon| 30 ExpCandyM --> Shelgon|
-| Shelgon| 50 ExpCandyXL --> Salamence|
+| Bagon| 30 xp Candy M --> Shelgon|
+| Shelgon| 50 xp Candy XL --> Salamence|
 | Salamence|
-| Beldum| 20 ExpCandyM --> Metang|
-| Metang| 45 ExpCandyXL --> Metagross|
+| Beldum| 20 xp Candy M --> Metang|
+| Metang| 45 xp Candy XL --> Metagross|
 | Metagross|
 | Regirock|
 | Regice|
@@ -477,86 +477,86 @@ Use CTRL+F to easily find your Pokemon!
 | Deoxys - Attack|
 | Deoxys - Defense|
 | Deoxys - Speed|
-| Turtwig| 18 ExpCandyM --> Grotle|
-| Grotle| 32 ExpCandyL --> Torterra|
+| Turtwig| 18 xp Candy M --> Grotle|
+| Grotle| 32 xp Candy L --> Torterra|
 | Torterra|
-| Chimchar| 14 ExpCandyM --> Monferno|
-| Monferno| 36 ExpCandyL --> Infernape|
+| Chimchar| 14 xp Candy M --> Monferno|
+| Monferno| 36 xp Candy L --> Infernape|
 | Infernape|
-| Piplup| 16 ExpCandyM --> Prinplup|
-| Prinplup| 36 ExpCandyL --> Empoleon|
+| Piplup| 16 xp Candy M --> Prinplup|
+| Prinplup| 36 xp Candy L --> Empoleon|
 | Empoleon|
-| Starly| 14 ExpCandyS --> Staravia|
-| Staravia| 34 ExpCandyM --> Staraptor|
+| Starly| 14 xp Candy S --> Staravia|
+| Staravia| 34 xp Candy M --> Staraptor|
 | Staraptor|
-| Bidoof| 15 ExpCandyM --> Bibarel|
+| Bidoof| 15 xp Candy M --> Bibarel|
 | Bibarel|
-| Kricketot| 10 ExpCandyS --> Kricketune|
+| Kricketot| 10 xp Candy S --> Kricketune|
 | Kricketune|
-| Shinx| 15 ExpCandyS --> Luxio|
-| Luxio| 30 ExpCandyL --> Luxray|
+| Shinx| 15 xp Candy S --> Luxio|
+| Luxio| 30 xp Candy L --> Luxray|
 | Luxray|
-| Budew| 1 SootheBell + 1 SunStone --> Roselia|
+| Budew| 1 oothe Bell + 1 un Stone --> Roselia|
 | Roserade|
-| Cranidos| 30 ExpCandyM --> Rampardos|
+| Cranidos| 30 xp Candy M --> Rampardos|
 | Rampardos|
-| Shieldon| 30 ExpCandyM --> Bastiodon|
+| Shieldon| 30 xp Candy M --> Bastiodon|
 | Bastiodon|
-| Burmy - Plant Cloak| 20 ExpCandyM --> WormadamPlantCloak<br>20 ExpCandyM + 1 MPheromone --> Mothim|
-| Burmy - Sandy Cloak| 20 ExpCandyM --> WormadamSandyCloak<br>20 ExpCandyM + 1 MPheromone --> Mothim|
-| Burmy - Trash Cloak| 20 ExpCandyM --> WormadamTrashCloak<br>20 ExpCandyM + 1 MPheromone --> Mothim|
+| Burmy - Plant Cloak| 20 xp Candy M --> WormadamPlantCloak<br>20 xp Candy M + 1 Pheromone --> Mothim|
+| Burmy - Sandy Cloak| 20 xp Candy M --> WormadamSandyCloak<br>20 xp Candy M + 1 Pheromone --> Mothim|
+| Burmy - Trash Cloak| 20 xp Candy M --> WormadamTrashCloak<br>20 xp Candy M + 1 Pheromone --> Mothim|
 | Wormadam - Plant Cloak|
 | Wormadam - Sandy Cloak|
 | Wormadam - Trash Cloak|
 | Mothim|
-| Combee| 21 ExpCandyM + 1 FPheromone --> Vespiquen|
+| Combee| 21 xp Candy M + 1 Pheromone --> Vespiquen|
 | Vespiquen|
 | Pachirisu|
-| Buizel| 26 ExpCandyM --> Floatzel|
+| Buizel| 26 xp Candy M --> Floatzel|
 | Floatzel|
-| Cherubi| 25 ExpCandyM --> CherrimOvercast|
+| Cherubi| 25 xp Candy M --> CherrimOvercast|
 | Cherrim - Overcast|
 | Cherrim - Sunshine|
-| Shellos - West Sea| 30 ExpCandyM --> GastrodonWestSea|
-| Shellos - East Sea| 30 ExpCandyM --> GastrodonEastSea|
+| Shellos - West Sea| 30 xp Candy M --> GastrodonWestSea|
+| Shellos - East Sea| 30 xp Candy M --> GastrodonEastSea|
 | Gastrodon - West Sea|
 | Gastrodon - East Sea|
 | Ambipom|
-| Drifloon| 28 ExpCandyM --> Drifblim|
+| Drifloon| 28 xp Candy M --> Drifblim|
 | Drifblim|
-| Buneary| 1 SootheBell --> Lopunny|
+| Buneary| 1 oothe Bell --> Lopunny|
 | Lopunny|
 | Mismagius|
 | Honchkrow|
-| Glameow| 38 ExpCandyM --> Purugly|
+| Glameow| 38 xp Candy M --> Purugly|
 | Purugly|
-| Chingling| 1 SootheBell --> Chimecho|
-| Stunky| 34 ExpCandyM --> Skuntank|
+| Chingling| 1 oothe Bell --> Chimecho|
+| Stunky| 34 xp Candy M --> Skuntank|
 | Skuntank|
-| Bronzor| 33 ExpCandyL --> Bronzong|
+| Bronzor| 33 xp Candy L --> Bronzong|
 | Bronzong|
-| Bonsly| 1 TM --> Sudowoodo|
-| Mime Jr.| 1 TM --> MrMime<br>1 TM + 1 WishingStar --> MrMimeGalar|
-| Happiny| 1 OvalStone --> Chansey|
+| Bonsly| 1 M --> Sudowoodo|
+| Mime Jr.| 1 M --> MrMime<br>1 M + 1 ishing Star --> MrMimeGalar|
+| Happiny| 1 val Stone --> Chansey|
 | Chatot|
 | Spiritomb|
-| Gible| 24 ExpCandyM --> Gabite|
-| Gabite| 48 ExpCandyXL --> Garchomp|
+| Gible| 24 xp Candy M --> Gabite|
+| Gabite| 48 xp Candy XL --> Garchomp|
 | Garchomp|
-| Munchlax| 1 SootheBell --> Snorlax|
-| Riolu| 1 SootheBell + 1 SunStone --> Lucario|
+| Munchlax| 1 oothe Bell --> Snorlax|
+| Riolu| 1 oothe Bell + 1 un Stone --> Lucario|
 | Lucario|
-| Hippopotas| 34 ExpCandyL --> Hippowdon|
+| Hippopotas| 34 xp Candy L --> Hippowdon|
 | Hippowdon|
-| Skorupi| 40 ExpCandyL --> Drapion|
+| Skorupi| 40 xp Candy L --> Drapion|
 | Drapion|
-| Croagunk| 37 ExpCandyM --> Toxicroak|
+| Croagunk| 37 xp Candy M --> Toxicroak|
 | Toxicroak|
 | Carnivine|
-| Finneon| 31 ExpCandyM --> Lumineon|
+| Finneon| 31 xp Candy M --> Lumineon|
 | Lumineon|
-| Mantyke| 1 ToyRemoraid --> Mantine|
-| Snover| 40 ExpCandyM --> Abomasnow|
+| Mantyke| 1 oy Remoraid --> Mantine|
+| Snover| 40 xp Candy M --> Abomasnow|
 | Abomasnow|
 | Weavile|
 | Magnezone|
@@ -616,164 +616,164 @@ Use CTRL+F to easily find your Pokemon!
 | Arceus - Steel|
 | Arceus - Fairy|
 | Victini|
-| Snivy| 17 ExpCandyM --> Servine|
-| Servine| 36 ExpCandyL --> Serperior|
+| Snivy| 17 xp Candy M --> Servine|
+| Servine| 36 xp Candy L --> Serperior|
 | Serperior|
-| Tepig| 17 ExpCandyM --> Pignite|
-| Pignite| 36 ExpCandyL --> Emboar|
+| Tepig| 17 xp Candy M --> Pignite|
+| Pignite| 36 xp Candy L --> Emboar|
 | Emboar|
-| Oshawott| 17 ExpCandyM --> Dewott|
-| Dewott| 36 ExpCandyL --> Samurott|
+| Oshawott| 17 xp Candy M --> Dewott|
+| Dewott| 36 xp Candy L --> Samurott|
 | Samurott|
-| Patrat| 20 ExpCandyM --> Watchog|
+| Patrat| 20 xp Candy M --> Watchog|
 | Watchog|
-| Lillipup| 16 ExpCandyS --> Herdier|
-| Herdier| 32 ExpCandyL --> Stoutland|
+| Lillipup| 16 xp Candy S --> Herdier|
+| Herdier| 32 xp Candy L --> Stoutland|
 | Stoutland|
-| Purrloin| 20 ExpCandyM --> Liepard|
+| Purrloin| 20 xp Candy M --> Liepard|
 | Liepard|
-| Pansage| 1 LeafStone --> Simisage|
+| Pansage| 1 eaf Stone --> Simisage|
 | Simisage|
-| Pansear| 1 FireStone --> Simisear|
+| Pansear| 1 ire Stone --> Simisear|
 | Simisear|
-| Panpour| 1 WaterStone --> Simipour|
+| Panpour| 1 ater Stone --> Simipour|
 | Simipour|
-| Munna| 1 MoonStone --> Musharna|
+| Munna| 1 oon Stone --> Musharna|
 | Musharna|
-| Pidove| 21 ExpCandyS --> Tranquill|
-| Tranquill| 32 ExpCandyM + 1 MPheromone --> UnfezantM<br>32 ExpCandyM + 1 FPheromone --> UnfezantF|
+| Pidove| 21 xp Candy S --> Tranquill|
+| Tranquill| 32 xp Candy M + 1 Pheromone --> UnfezantM<br>32 xp Candy M + 1 Pheromone --> UnfezantF|
 | Unfezant - M|
 | Unfezant - F|
-| Blitzle| 27 ExpCandyM --> Zebstrika|
+| Blitzle| 27 xp Candy M --> Zebstrika|
 | Zebstrika|
-| Roggenrola| 25 ExpCandyS --> Boldore|
-| Boldore| 1 LinkCable --> Gigalith|
+| Roggenrola| 25 xp Candy S --> Boldore|
+| Boldore| 1 ink Cable --> Gigalith|
 | Gigalith|
-| Woobat| 1 SootheBell --> Swoobat|
+| Woobat| 1 oothe Bell --> Swoobat|
 | Swoobat|
-| Drilbur| 31 ExpCandyL --> Excadrill|
+| Drilbur| 31 xp Candy L --> Excadrill|
 | Excadrill|
 | Audino|
-| Timburr| 25 ExpCandyM --> Gurdurr|
-| Gurdurr| 40 ExpCandyL --> Conkeldurr|
+| Timburr| 25 xp Candy M --> Gurdurr|
+| Gurdurr| 40 xp Candy L --> Conkeldurr|
 | Conkeldurr|
-| Tympole| 25 ExpCandyS --> Palpitoad|
-| Palpitoad| 36 ExpCandyL --> Seismitoad|
+| Tympole| 25 xp Candy S --> Palpitoad|
+| Palpitoad| 36 xp Candy L --> Seismitoad|
 | Seismitoad|
 | Throh|
 | Sawk|
-| Sewaddle| 20 ExpCandyS --> Swadloon|
-| Swadloon| 1 SootheBell --> Leavanny|
+| Sewaddle| 20 xp Candy S --> Swadloon|
+| Swadloon| 1 oothe Bell --> Leavanny|
 | Leavanny|
-| Venipede| 22 ExpCandyS --> Whirlipede|
-| Whirlipede| 30 ExpCandyM --> Scolipede|
+| Venipede| 22 xp Candy S --> Whirlipede|
+| Whirlipede| 30 xp Candy M --> Scolipede|
 | Scolipede|
-| Cottonee| 1 SunStone --> Whimsicott|
+| Cottonee| 1 un Stone --> Whimsicott|
 | Whimsicott|
-| Petilil| 1 SunStone --> Lilligant|
+| Petilil| 1 un Stone --> Lilligant|
 | Lilligant|
 | Basculin - Red Stripe|
 | Basculin - Blue Stripe|
-| Sandile| 29 ExpCandyS --> Krokorok|
-| Krokorok| 40 ExpCandyL --> Krookodile|
+| Sandile| 29 xp Candy S --> Krokorok|
+| Krokorok| 40 xp Candy L --> Krookodile|
 | Krookodile|
-| Darumaka| 35 ExpCandyM --> Darmanitan|
-| Darumaka - Galar| 1 IceStone --> DarmanitanGalar|
+| Darumaka| 35 xp Candy M --> Darmanitan|
+| Darumaka - Galar| 1 ce Stone --> DarmanitanGalar|
 | Darmanitan|
 | Darmanitan - Zen Mode|
 | Darmanitan - Galar|
 | Darmanitan - Galar Zen Mode|
 | Maractus|
-| Dwebble| 34 ExpCandyM --> Crustle|
+| Dwebble| 34 xp Candy M --> Crustle|
 | Crustle|
-| Scraggy| 39 ExpCandyM --> Scrafty|
+| Scraggy| 39 xp Candy M --> Scrafty|
 | Scrafty|
 | Sigilyph|
-| Yamask| 34 ExpCandyM --> Cofagrigus|
-| Yamask - Galar| 1 DuskStone --> Runerigus|
+| Yamask| 34 xp Candy M --> Cofagrigus|
+| Yamask - Galar| 1 usk Stone --> Runerigus|
 | Cofagrigus|
-| Tirtouga| 37 ExpCandyM --> Carracosta|
+| Tirtouga| 37 xp Candy M --> Carracosta|
 | Carracosta|
-| Archen| 37 ExpCandyL --> Archeops|
+| Archen| 37 xp Candy L --> Archeops|
 | Archeops|
-| Trubbish| 36 ExpCandyM --> Garbodor|
+| Trubbish| 36 xp Candy M --> Garbodor|
 | Garbodor|
-| Zorua| 30 ExpCandyL --> Zoroark|
+| Zorua| 30 xp Candy L --> Zoroark|
 | Zoroark|
-| Minccino| 1 ShinyStone --> Cinccino|
+| Minccino| 1 hiny Stone --> Cinccino|
 | Cinccino|
-| Gothita| 32 ExpCandyS --> Gothorita|
-| Gothorita| 41 ExpCandyM --> Gothitelle|
+| Gothita| 32 xp Candy S --> Gothorita|
+| Gothorita| 41 xp Candy M --> Gothitelle|
 | Gothitelle|
-| Solosis| 32 ExpCandyS --> Duosion|
-| Duosion| 41 ExpCandyM --> Reuniclus|
+| Solosis| 32 xp Candy S --> Duosion|
+| Duosion| 41 xp Candy M --> Reuniclus|
 | Reuniclus|
-| Ducklett| 35 ExpCandyM --> Swanna|
+| Ducklett| 35 xp Candy M --> Swanna|
 | Swanna|
-| Vanillite| 35 ExpCandyS --> Vanillish|
-| Vanillish| 47 ExpCandyL --> Vanilluxe|
+| Vanillite| 35 xp Candy S --> Vanillish|
+| Vanillish| 47 xp Candy L --> Vanilluxe|
 | Vanilluxe|
-| Deerling - Spring| 34 ExpCandyM --> SawsbuckSpring|
-| Deerling - Summer| 34 ExpCandyM --> SawsbuckSummer|
-| Deerling - Autumn| 34 ExpCandyM --> SawsbuckAutumn|
-| Deerling - Winter| 34 ExpCandyM --> SawsbuckWinter|
+| Deerling - Spring| 34 xp Candy M --> SawsbuckSpring|
+| Deerling - Summer| 34 xp Candy M --> SawsbuckSummer|
+| Deerling - Autumn| 34 xp Candy M --> SawsbuckAutumn|
+| Deerling - Winter| 34 xp Candy M --> SawsbuckWinter|
 | Sawsbuck - Spring|
 | Sawsbuck - Summer|
 | Sawsbuck - Autumn|
 | Sawsbuck - Winter|
 | Emolga|
-| Karrablast| 1 LinkCable + 1 ToyShelmet --> Escavalier|
+| Karrablast| 1 ink Cable + 1 oy Shelmet --> Escavalier|
 | Escavalier|
-| Foongus| 39 ExpCandyM --> Amoonguss|
+| Foongus| 39 xp Candy M --> Amoonguss|
 | Amoonguss|
-| Frillish - M| 40 ExpCandyM --> JellicentM|
-| Frillish - F| 40 ExpCandyM --> JellicentF|
+| Frillish - M| 40 xp Candy M --> JellicentM|
+| Frillish - F| 40 xp Candy M --> JellicentF|
 | Jellicent - M|
 | Jellicent - F|
 | Alomomola|
-| Joltik| 36 ExpCandyM --> Galvantula|
+| Joltik| 36 xp Candy M --> Galvantula|
 | Galvantula|
-| Ferroseed| 40 ExpCandyM --> Ferrothorn|
+| Ferroseed| 40 xp Candy M --> Ferrothorn|
 | Ferrothorn|
-| Klink| 38 ExpCandyM --> Klang|
-| Klang| 49 ExpCandyL --> Klinklang|
+| Klink| 38 xp Candy M --> Klang|
+| Klang| 49 xp Candy L --> Klinklang|
 | Klinklang|
-| Tynamo| 39 ExpCandyM --> Eelektrik|
-| Eelektrik| 1 ThunderStone --> Eelektross|
+| Tynamo| 39 xp Candy M --> Eelektrik|
+| Eelektrik| 1 hunder Stone --> Eelektross|
 | Eelektross|
-| Elgyem| 42 ExpCandyM --> Beheeyem|
+| Elgyem| 42 xp Candy M --> Beheeyem|
 | Beheeyem|
-| Litwick| 41 ExpCandyS --> Lampent|
-| Lampent| 1 DuskStone --> Chandelure|
+| Litwick| 41 xp Candy S --> Lampent|
+| Lampent| 1 usk Stone --> Chandelure|
 | Chandelure|
-| Axew| 38 ExpCandyM --> Fraxure|
-| Fraxure| 48 ExpCandyL --> Haxorus|
+| Axew| 38 xp Candy M --> Fraxure|
+| Fraxure| 48 xp Candy L --> Haxorus|
 | Haxorus|
-| Cubchoo| 37 ExpCandyL --> Beartic|
+| Cubchoo| 37 xp Candy L --> Beartic|
 | Beartic|
 | Cryogonal|
-| Shelmet| 1 LinkCable + 1 ToyKarrablast --> Accelgor|
+| Shelmet| 1 ink Cable + 1 oy Karrablast --> Accelgor|
 | Accelgor|
 | Stunfisk|
 | Stunfisk - Galar|
-| Mienfoo| 50 ExpCandyL --> Mienshao|
+| Mienfoo| 50 xp Candy L --> Mienshao|
 | Mienshao|
 | Druddigon|
-| Golett| 43 ExpCandyM --> Golurk|
+| Golett| 43 xp Candy M --> Golurk|
 | Golurk|
-| Pawniard| 52 ExpCandyM --> Bisharp|
+| Pawniard| 52 xp Candy M --> Bisharp|
 | Bisharp|
 | Bouffalant|
-| Rufflet| 54 ExpCandyL --> Braviary|
+| Rufflet| 54 xp Candy L --> Braviary|
 | Braviary|
-| Vullaby| 54 ExpCandyL --> Mandibuzz|
+| Vullaby| 54 xp Candy L --> Mandibuzz|
 | Mandibuzz|
 | Heatmor|
 | Durant|
-| Deino| 50 ExpCandyM --> Zweilous|
-| Zweilous| 64 ExpCandyXL --> Hydreigon|
+| Deino| 50 xp Candy M --> Zweilous|
+| Zweilous| 64 xp Candy XL --> Hydreigon|
 | Hydreigon|
-| Larvesta| 59 ExpCandyL --> Volcarona|
+| Larvesta| 59 xp Candy L --> Volcarona|
 | Volcarona|
 | Cobalion|
 | Terrakion|
@@ -798,23 +798,23 @@ Use CTRL+F to easily find your Pokemon!
 | Genesect - Burn Drive|
 | Genesect - Chill Drive|
 | Genesect - Douse Drive|
-| Chespin| 16 ExpCandyM --> Quilladin|
-| Quilladin| 36 ExpCandyL --> Chesnaught|
+| Chespin| 16 xp Candy M --> Quilladin|
+| Quilladin| 36 xp Candy L --> Chesnaught|
 | Chesnaught|
-| Fennekin| 16 ExpCandyM --> Braixen|
-| Braixen| 36 ExpCandyL --> Delphox|
+| Fennekin| 16 xp Candy M --> Braixen|
+| Braixen| 36 xp Candy L --> Delphox|
 | Delphox|
-| Froakie| 16 ExpCandyM --> Frogadier|
-| Frogadier| 36 ExpCandyL --> Greninja|
+| Froakie| 16 xp Candy M --> Frogadier|
+| Frogadier| 36 xp Candy L --> Greninja|
 | Greninja|
 | Greninja - Ash|
-| Bunnelby| 20 ExpCandyM --> Diggersby|
+| Bunnelby| 20 xp Candy M --> Diggersby|
 | Diggersby|
-| Fletchling| 17 ExpCandyS --> Fletchinder|
-| Fletchinder| 35 ExpCandyM --> Talonflame|
+| Fletchling| 17 xp Candy S --> Fletchinder|
+| Fletchinder| 35 xp Candy M --> Talonflame|
 | Talonflame|
-| Scatterbug| 9 ExpCandyXS --> Spewpa|
-| Spewpa| 12 ExpCandyM --> VivillonMeadow<br>12 ExpCandyM --> VivillonArchipelago<br>12 ExpCandyM --> VivillonContinental<br>12 ExpCandyM --> VivillonElegant<br>12 ExpCandyM --> VivillonGarden<br>12 ExpCandyM --> VivillonHighPlains<br>12 ExpCandyM --> VivillonIcySnow<br>12 ExpCandyM --> VivillonJungle<br>12 ExpCandyM --> VivillonMarine<br>12 ExpCandyM --> VivillonModern<br>12 ExpCandyM --> VivillonMonsoon<br>12 ExpCandyM --> VivillonOcean<br>12 ExpCandyM --> VivillonPolar<br>12 ExpCandyM --> VivillonRiver<br>12 ExpCandyM --> VivillonSandstorm<br>12 ExpCandyM --> VivillonSavanna<br>12 ExpCandyM --> VivillonSun<br>12 ExpCandyM --> VivillonTundra|
+| Scatterbug| 9 xp Candy XS --> Spewpa|
+| Spewpa| 12 xp Candy M --> VivillonMeadow<br>12 xp Candy M --> VivillonArchipelago<br>12 xp Candy M --> VivillonContinental<br>12 xp Candy M --> VivillonElegant<br>12 xp Candy M --> VivillonGarden<br>12 xp Candy M --> VivillonHighPlains<br>12 xp Candy M --> VivillonIcySnow<br>12 xp Candy M --> VivillonJungle<br>12 xp Candy M --> VivillonMarine<br>12 xp Candy M --> VivillonModern<br>12 xp Candy M --> VivillonMonsoon<br>12 xp Candy M --> VivillonOcean<br>12 xp Candy M --> VivillonPolar<br>12 xp Candy M --> VivillonRiver<br>12 xp Candy M --> VivillonSandstorm<br>12 xp Candy M --> VivillonSavanna<br>12 xp Candy M --> VivillonSun<br>12 xp Candy M --> VivillonTundra|
 | Vivillon - Meadow|
 | Vivillon - Archipelago|
 | Vivillon - Continental|
@@ -835,28 +835,28 @@ Use CTRL+F to easily find your Pokemon!
 | Vivillon - Tundra|
 | Vivillon - Pokeball|
 | Vivillon - Fancy|
-| Litleo| 35 ExpCandyL + 1 MPheromone --> PyroarM<br>35 ExpCandyL + 1 FPheromone --> PyroarF|
+| Litleo| 35 xp Candy L + 1 Pheromone --> PyroarM<br>35 xp Candy L + 1 Pheromone --> PyroarF|
 | Pyroar - M|
 | Pyroar - F|
-| Flabebe - Red Flower| 19 ExpCandyS --> FloetteRedFlower|
-| Flabebe - Yellow Flower| 19 ExpCandyS --> FloetteYellowFlower|
-| Flabebe - Orange Flower| 19 ExpCandyS --> FloetteOrangeFlower|
-| Flabebe - Blue Flower| 19 ExpCandyS --> FloetteBlueFlower|
-| Flabebe - White Flower| 19 ExpCandyS --> FloetteWhiteFlower|
-| Floette - Red Flower| 1 ShinyStone --> FlorgesRedFlower|
-| Floette - Yellow Flower| 1 ShinyStone --> FlorgesYellowFlower|
-| Floette - Orange Flower| 1 ShinyStone --> FlorgesOrangeFlower|
-| Floette - Blue Flower| 1 ShinyStone --> FlorgesBlueFlower|
-| Floette - White Flower| 1 ShinyStone --> FlorgesWhiteFlower|
+| Flabebe - Red Flower| 19 xp Candy S --> FloetteRedFlower|
+| Flabebe - Yellow Flower| 19 xp Candy S --> FloetteYellowFlower|
+| Flabebe - Orange Flower| 19 xp Candy S --> FloetteOrangeFlower|
+| Flabebe - Blue Flower| 19 xp Candy S --> FloetteBlueFlower|
+| Flabebe - White Flower| 19 xp Candy S --> FloetteWhiteFlower|
+| Floette - Red Flower| 1 hiny Stone --> FlorgesRedFlower|
+| Floette - Yellow Flower| 1 hiny Stone --> FlorgesYellowFlower|
+| Floette - Orange Flower| 1 hiny Stone --> FlorgesOrangeFlower|
+| Floette - Blue Flower| 1 hiny Stone --> FlorgesBlueFlower|
+| Floette - White Flower| 1 hiny Stone --> FlorgesWhiteFlower|
 | Floette - Eternal Flower|
 | Florges - Red Flower|
 | Florges - Yellow Flower|
 | Florges - Orange Flower|
 | Florges - Blue Flower|
 | Florges - White Flower|
-| Skiddo| 32 ExpCandyL --> Gogoat|
+| Skiddo| 32 xp Candy L --> Gogoat|
 | Gogoat|
-| Pancham| 32 ExpCandyM + 1 DuskStone --> Pangoro|
+| Pancham| 32 xp Candy M + 1 usk Stone --> Pangoro|
 | Pangoro|
 | Furfrou|
 | Furfrou - Heart Trim|
@@ -868,52 +868,52 @@ Use CTRL+F to easily find your Pokemon!
 | Furfrou - La Reine Trim|
 | Furfrou - Kabuki Trim|
 | Furfrou - Pharaoh Trim|
-| Espurr| 25 ExpCandyM + 1 MPheromone --> MeowsticM<br>25 ExpCandyM + 1 FPheromone --> MeowsticF|
+| Espurr| 25 xp Candy M + 1 Pheromone --> MeowsticM<br>25 xp Candy M + 1 Pheromone --> MeowsticF|
 | Meowstic - M|
 | Meowstic - F|
-| Honedge| 35 ExpCandyM --> Doublade|
-| Doublade| 1 DuskStone --> AegislashShield|
+| Honedge| 35 xp Candy M --> Doublade|
+| Doublade| 1 usk Stone --> AegislashShield|
 | Aegislash - Shield|
 | Aegislash - Blade|
-| Spritzee| 1 Sachet + 1 LinkCable --> Aromatisse|
+| Spritzee| 1 achet + 1 ink Cable --> Aromatisse|
 | Aromatisse|
-| Swirlix| 1 WhippedDream + 1 LinkCable --> Slurpuff|
+| Swirlix| 1 hipped Dream + 1 ink Cable --> Slurpuff|
 | Slurpuff|
-| Inkay| 30 ExpCandyM + 1 Metronome --> Malamar|
+| Inkay| 30 xp Candy M + 1 etronome --> Malamar|
 | Malamar|
-| Binacle| 39 ExpCandyL --> Barbaracle|
+| Binacle| 39 xp Candy L --> Barbaracle|
 | Barbaracle|
-| Skrelp| 48 ExpCandyM --> Dragalge|
+| Skrelp| 48 xp Candy M --> Dragalge|
 | Dragalge|
-| Clauncher| 37 ExpCandyL --> Clawitzer|
+| Clauncher| 37 xp Candy L --> Clawitzer|
 | Clawitzer|
-| Helioptile| 1 SunStone --> Heliolisk|
+| Helioptile| 1 un Stone --> Heliolisk|
 | Heliolisk|
-| Tyrunt| 39 ExpCandyL + 1 SunStone --> Tyrantrum|
+| Tyrunt| 39 xp Candy L + 1 un Stone --> Tyrantrum|
 | Tyrantrum|
-| Amaura| 39 ExpCandyL + 1 MoonStone --> Aurorus|
+| Amaura| 39 xp Candy L + 1 oon Stone --> Aurorus|
 | Aurorus|
 | Sylveon|
 | Hawlucha|
 | Dedenne|
 | Carbink|
-| Goomy| 40 ExpCandyM --> Sliggoo|
-| Sliggoo| 50 ExpCandyXL + 1 WaterStone --> Goodra|
+| Goomy| 40 xp Candy M --> Sliggoo|
+| Sliggoo| 50 xp Candy XL + 1 ater Stone --> Goodra|
 | Goodra|
 | Klefki|
-| Phantump| 1 LinkCable --> Trevenant|
+| Phantump| 1 ink Cable --> Trevenant|
 | Trevenant|
-| Pumpkaboo - Small Size| 1 LinkCable --> GourgeistSmallSize|
-| Pumpkaboo - Average Size| 1 LinkCable --> GourgeistAverageSize|
-| Pumpkaboo - Large Size| 1 LinkCable --> GourgeistLargeSize|
-| Pumpkaboo - Super Size| 1 LinkCable --> GourgeistSuperSize|
+| Pumpkaboo - Small Size| 1 ink Cable --> GourgeistSmallSize|
+| Pumpkaboo - Average Size| 1 ink Cable --> GourgeistAverageSize|
+| Pumpkaboo - Large Size| 1 ink Cable --> GourgeistLargeSize|
+| Pumpkaboo - Super Size| 1 ink Cable --> GourgeistSuperSize|
 | Gourgeist - Small Size|
 | Gourgeist - Average Size|
 | Gourgeist - Large Size|
 | Gourgeist - Super Size|
-| Bergmite| 37 ExpCandyL --> Avalugg|
+| Bergmite| 37 xp Candy L --> Avalugg|
 | Avalugg|
-| Noibat| 48 ExpCandyL --> Noivern|
+| Noibat| 48 xp Candy L --> Noivern|
 | Noivern|
 | Xerneas|
 | Xerneas - Neutral|
@@ -925,63 +925,63 @@ Use CTRL+F to easily find your Pokemon!
 | Hoopa|
 | Hoopa - Unbound|
 | Volcanion|
-| Rowlet| 17 ExpCandyM --> Dartrix|
-| Dartrix| 34 ExpCandyL --> Decidueye|
+| Rowlet| 17 xp Candy M --> Dartrix|
+| Dartrix| 34 xp Candy L --> Decidueye|
 | Decidueye|
-| Litten| 17 ExpCandyM --> Torracat|
-| Torracat| 34 ExpCandyL --> Incineroar|
+| Litten| 17 xp Candy M --> Torracat|
+| Torracat| 34 xp Candy L --> Incineroar|
 | Incineroar|
-| Popplio| 17 ExpCandyM --> Brionne|
-| Brionne| 34 ExpCandyL --> Primarina|
+| Popplio| 17 xp Candy M --> Brionne|
+| Brionne| 34 xp Candy L --> Primarina|
 | Primarina|
-| Pikipek| 14 ExpCandyS --> Trumbeak|
-| Trumbeak| 28 ExpCandyM --> Toucannon|
+| Pikipek| 14 xp Candy S --> Trumbeak|
+| Trumbeak| 28 xp Candy M --> Toucannon|
 | Toucannon|
-| Yungoos| 20 ExpCandyM + 1 SunStone --> Gumshoos|
+| Yungoos| 20 xp Candy M + 1 un Stone --> Gumshoos|
 | Gumshoos|
-| Grubbin| 20 ExpCandyM --> Charjabug|
-| Charjabug| 1 ThunderStone --> Vikavolt|
+| Grubbin| 20 xp Candy M --> Charjabug|
+| Charjabug| 1 hunder Stone --> Vikavolt|
 | Vikavolt|
-| Crabrawler| 1 IceStone --> Crabominable|
+| Crabrawler| 1 ce Stone --> Crabominable|
 | Crabominable|
 | Oricorio - Baile Style|
 | Oricorio - Pom-Pom Style|
 | Oricorio - Pa'u Style|
 | Oricorio - Sensu Style|
-| Cutiefly| 25 ExpCandyM --> Ribombee|
+| Cutiefly| 25 xp Candy M --> Ribombee|
 | Ribombee|
-| Rockruff| 25 ExpCandyM + 1 SunStone --> LycanrocMidday<br>25 ExpCandyM + 1 MoonStone --> LycanrocMidnight<br>25 ExpCandyM + 1 DuskStone --> LycanrocDusk|
+| Rockruff| 25 xp Candy M + 1 un Stone --> LycanrocMidday<br>25 xp Candy M + 1 oon Stone --> LycanrocMidnight<br>25 xp Candy M + 1 usk Stone --> LycanrocDusk|
 | Lycanroc - Midday|
 | Lycanroc - Midnight|
 | Lycanroc - Dusk|
 | Wishiwashi - Solo|
 | Wishiwashi - School|
-| Mareanie| 38 ExpCandyM --> Toxapex|
+| Mareanie| 38 xp Candy M --> Toxapex|
 | Toxapex|
-| Mudbray| 30 ExpCandyL --> Mudsdale|
+| Mudbray| 30 xp Candy L --> Mudsdale|
 | Mudsdale|
-| Dewpider| 22 ExpCandyM --> Araquanid|
+| Dewpider| 22 xp Candy M --> Araquanid|
 | Araquanid|
-| Fomantis| 34 ExpCandyM + 1 SunStone --> Lurantis|
+| Fomantis| 34 xp Candy M + 1 un Stone --> Lurantis|
 | Lurantis|
-| Morelull| 24 ExpCandyM --> Shiinotic|
+| Morelull| 24 xp Candy M --> Shiinotic|
 | Shiinotic|
-| Salandit| 33 ExpCandyM + 1 FPheromone --> Salazzle|
+| Salandit| 33 xp Candy M + 1 Pheromone --> Salazzle|
 | Salazzle|
-| Stufful| 27 ExpCandyL --> Bewear|
+| Stufful| 27 xp Candy L --> Bewear|
 | Bewear|
-| Bounsweet| 18 ExpCandyXS --> Steenee|
-| Steenee| 1 TM --> Tsareena|
+| Bounsweet| 18 xp Candy XS --> Steenee|
+| Steenee| 1 M --> Tsareena|
 | Tsareena|
 | Comfey|
 | Oranguru|
 | Passimian|
-| Wimpod| 30 ExpCandyL --> Golisopod|
+| Wimpod| 30 xp Candy L --> Golisopod|
 | Golisopod|
-| Sandygast| 42 ExpCandyM --> Palossand|
+| Sandygast| 42 xp Candy M --> Palossand|
 | Palossand|
 | Pyukumuku|
-| Type: Null| 1 SootheBell --> Silvally|
+| Type: Null| 1 oothe Bell --> Silvally|
 | Silvally|
 | Silvally - Fighting|
 | Silvally - Flying|
@@ -1016,15 +1016,15 @@ Use CTRL+F to easily find your Pokemon!
 | Bruxish|
 | Drampa|
 | Dhelmise|
-| Jangmo-o| 35 ExpCandyM --> Hakamoo|
-| Hakamo-o| 45 ExpCandyXL --> Kommoo|
+| Jangmo-o| 35 xp Candy M --> Hakamoo|
+| Hakamo-o| 45 xp Candy XL --> Kommoo|
 | Kommo-o|
 | Tapu Koko|
 | Tapu Lele|
 | Tapu Bulu|
 | Tapu Fini|
-| Cosmog| 43 ExpCandyM --> Cosmoem|
-| Cosmoem| 53 ExpCandyXL + 1 SunStone --> Solgaleo<br>53 ExpCandyXL + 1 MoonStone --> Lunala|
+| Cosmog| 43 xp Candy M --> Cosmoem|
+| Cosmoem| 53 xp Candy XL + 1 un Stone --> Solgaleo<br>53 xp Candy XL + 1 oon Stone --> Lunala|
 | Solgaleo|
 | Lunala|
 | Nihilego|
@@ -1041,71 +1041,71 @@ Use CTRL+F to easily find your Pokemon!
 | Magearna|
 | Magearna - Original|
 | Marshadow|
-| Poipole| 1 TM --> Naganadel|
+| Poipole| 1 M --> Naganadel|
 | Naganadel|
 | Stakataka|
 | Blacephalon|
 | Zeraora|
-| Meltan| 1 MeltanCandy --> Melmetal|
+| Meltan| 1 eltan Candy --> Melmetal|
 | Melmetal|
-| Grookey| 16 ExpCandyM --> Thwackey|
-| Thwackey| 35 ExpCandyL --> Rillaboom|
+| Grookey| 16 xp Candy M --> Thwackey|
+| Thwackey| 35 xp Candy L --> Rillaboom|
 | Rillaboom|
-| Scorbunny| 16 ExpCandyM --> Raboot|
-| Raboot| 35 ExpCandyL --> Cinderace|
+| Scorbunny| 16 xp Candy M --> Raboot|
+| Raboot| 35 xp Candy L --> Cinderace|
 | Cinderace|
-| Sobble| 16 ExpCandyM --> Drizzile|
-| Drizzile| 35 ExpCandyL --> Inteleon|
+| Sobble| 16 xp Candy M --> Drizzile|
+| Drizzile| 35 xp Candy L --> Inteleon|
 | Inteleon|
-| Skowvet| 24 ExpCandyM --> Greedent|
+| Skowvet| 24 xp Candy M --> Greedent|
 | Greedent|
-| Rookidee| 18 ExpCandyS --> Corvisquire|
-| Corvisquire| 38 ExpCandyM --> Corviknight|
+| Rookidee| 18 xp Candy S --> Corvisquire|
+| Corvisquire| 38 xp Candy M --> Corviknight|
 | Corviknight|
-| Blipbug| 10 ExpCandyS --> Dottler|
-| Dottler| 30 ExpCandyL --> Orbeetle|
+| Blipbug| 10 xp Candy S --> Dottler|
+| Dottler| 30 xp Candy L --> Orbeetle|
 | Orbeetle|
-| Nickit| 18 ExpCandyM --> Thievul|
+| Nickit| 18 xp Candy M --> Thievul|
 | Thievul|
-| Gossifleur| 20 ExpCandyM --> Eldegoss|
+| Gossifleur| 20 xp Candy M --> Eldegoss|
 | Eldegoss|
-| Wooloo| 24 ExpCandyM --> Dubwool|
+| Wooloo| 24 xp Candy M --> Dubwool|
 | Dubwool|
-| Chewtle| 22 ExpCandyM --> Drednaw|
+| Chewtle| 22 xp Candy M --> Drednaw|
 | Drednaw|
-| Yamper| 25 ExpCandyM --> Boltund|
+| Yamper| 25 xp Candy M --> Boltund|
 | Boltund|
-| Rolycoly| 18 ExpCandyM --> Carkol|
-| Carkol| 34 ExpCandyL --> Coalossal|
+| Rolycoly| 18 xp Candy M --> Carkol|
+| Carkol| 34 xp Candy L --> Coalossal|
 | Coalossal|
-| Applin| 1 TartApple --> Flapple<br>1 SweetApple --> Appletun|
+| Applin| 1 art Apple --> Flapple<br>1 weet Apple --> Appletun|
 | Flapple|
 | Appletun|
-| Silicobra| 36 ExpCandyL --> Sandaconda|
+| Silicobra| 36 xp Candy L --> Sandaconda|
 | Sandaconda|
 | Cramorant|
 | Cramorant - Gulping|
 | Cramorant - Gorging|
-| Arrokuda| 26 ExpCandyM --> Barraskewda|
+| Arrokuda| 26 xp Candy M --> Barraskewda|
 | Barraskewda|
-| Toxel| 30 ExpCandyL + 1 ThunderStone --> ToxtricityAmped<br>30 ExpCandyL + 1 ThunderStone --> ToxtricityLowKey|
+| Toxel| 30 xp Candy L + 1 hunder Stone --> ToxtricityAmped<br>30 xp Candy L + 1 hunder Stone --> ToxtricityLowKey|
 | Toxtricity - Amped|
 | Toxtricity - Low Key|
 | Toxtricity - Amped Gigantamax|
 | Toxtricity - Low Key Gigantamax|
-| Sizzlipede| 28 ExpCandyL --> Centiskorch|
+| Sizzlipede| 28 xp Candy L --> Centiskorch|
 | Centiskorch|
-| Clobbopus| 1 TM --> Grapploct|
+| Clobbopus| 1 M --> Grapploct|
 | Grapploct|
-| Sinistea - Phony| 1 CrackedPot --> PolteageistPhony|
-| Sinistea - Antique| 1 ChippedPot --> PolteageistAntique|
+| Sinistea - Phony| 1 racked Pot --> PolteageistPhony|
+| Sinistea - Antique| 1 hipped Pot --> PolteageistAntique|
 | Polteageist - Phony|
 | Polteageist - Antique|
-| Hatenna| 32 ExpCandyS --> Hattrem|
-| Hattrem| 42 ExpCandyL --> Hatterene|
+| Hatenna| 32 xp Candy S --> Hattrem|
+| Hattrem| 42 xp Candy L --> Hatterene|
 | Hatterene|
-| Impidimp| 32 ExpCandyS --> Morgrem|
-| Morgrem| 42 ExpCandyL --> Grimmsnarl|
+| Impidimp| 32 xp Candy S --> Morgrem|
+| Morgrem| 42 xp Candy L --> Grimmsnarl|
 | Grimmsnarl|
 | Obstagoon|
 | Perrserker|
@@ -1113,7 +1113,7 @@ Use CTRL+F to easily find your Pokemon!
 | Sirfetch'd|
 | Mr. Rime|
 | Runerigus|
-| Milcery| 1 ExpCandyM + 1 ExpCandyM + 1 SunStone --> AlcremieVanillaCream<br>1 ExpCandyM + 1 ExpCandyM + 1 SunStone --> AlcremieRubyCream<br>1 ExpCandyM + 1 ExpCandyM + 1 MoonStone --> AlcremieMatchaCream<br>1 ExpCandyM + 1 ExpCandyM + 1 MoonStone --> AlcremieMintCream<br>1 ExpCandyM + 1 ExpCandyM + 1 MoonStone --> AlcremieLemonCream<br>1 ExpCandyM + 1 ExpCandyM + 1 MoonStone --> AlcremieSaltedCream<br>1 ExpCandyM + 1 ExpCandyM + 1 SunStone --> AlcremieRubySwirl<br>1 ExpCandyM + 1 ExpCandyM + 1 SunStone --> AlcremieCaramelSwirl<br>1 ExpCandyM + 1 ExpCandyM + 1 DuskStone --> AlcremieRainbowCream|
+| Milcery| 1 xp Candy M + 1 xp Candy M + 1 un Stone --> AlcremieVanillaCream<br>1 xp Candy M + 1 xp Candy M + 1 un Stone --> AlcremieRubyCream<br>1 xp Candy M + 1 xp Candy M + 1 oon Stone --> AlcremieMatchaCream<br>1 xp Candy M + 1 xp Candy M + 1 oon Stone --> AlcremieMintCream<br>1 xp Candy M + 1 xp Candy M + 1 oon Stone --> AlcremieLemonCream<br>1 xp Candy M + 1 xp Candy M + 1 oon Stone --> AlcremieSaltedCream<br>1 xp Candy M + 1 xp Candy M + 1 un Stone --> AlcremieRubySwirl<br>1 xp Candy M + 1 xp Candy M + 1 un Stone --> AlcremieCaramelSwirl<br>1 xp Candy M + 1 xp Candy M + 1 usk Stone --> AlcremieRainbowCream|
 | Alcremie - Vanilla Cream|
 | Alcremie - Ruby Cream|
 | Alcremie - Matcha Cream|
@@ -1125,7 +1125,7 @@ Use CTRL+F to easily find your Pokemon!
 | Alcremie - Rainbow Cream|
 | Falinks|
 | Pincurchin|
-| Snom| 1 SootheBell + 1 MoonStone --> Frosmoth|
+| Snom| 1 oothe Bell + 1 oon Stone --> Frosmoth|
 | Frosmoth|
 | Stonjourner|
 | Eiscue|
@@ -1134,15 +1134,15 @@ Use CTRL+F to easily find your Pokemon!
 | Indeedee - F|
 | Morpeko|
 | Morpeko - Hangry|
-| Cufant| 34 ExpCandyL --> Copperajah|
+| Cufant| 34 xp Candy L --> Copperajah|
 | Copperajah|
 | Dracozolt|
 | Arctozolt|
 | Dracovish|
 | Arctovish|
 | Duraludon|
-| Dreepy| 50 ExpCandyM --> Drakloak|
-| Drakloak| 60 ExpCandyXL --> Dragapult|
+| Dreepy| 50 xp Candy M --> Drakloak|
+| Drakloak| 60 xp Candy XL --> Dragapult|
 | Dragapult|
 | Zacian|
 | Zacian - Crowned|
@@ -1150,7 +1150,7 @@ Use CTRL+F to easily find your Pokemon!
 | Zamazenta - Crowned|
 | Eternatus|
 | Eternatus - Eternamax|
-| Kubfu| 1 DuskStone --> UrshifuSingleStrikeStyle<br>1 WaterStone --> UrshifuRapidStrikeStyle|
+| Kubfu| 1 usk Stone --> UrshifuSingleStrikeStyle<br>1 ater Stone --> UrshifuRapidStrikeStyle|
 | Urshifu - Single Strike Style|
 | Urshifu - Rapid Strike Style|
 | Zarude|
@@ -1163,67 +1163,67 @@ Use CTRL+F to easily find your Pokemon!
 | Calyrex - Ice Rider|
 | Calyrex - Shadow Rider|
 | Incineraffe|
-| Syclar| 30 ExpCandyL --> Syclant|
+| Syclar| 30 xp Candy L --> Syclant|
 | Syclant|
 | Revenankh|
-| Embirch| 24 ExpCandyM --> Flarelm|
-| Flarelm| 38 ExpCandyL --> Pyroak|
+| Embirch| 24 xp Candy M --> Flarelm|
+| Flarelm| 38 xp Candy L --> Pyroak|
 | Pyroak|
-| Breezi| 33 ExpCandyL --> Fidgit|
+| Breezi| 33 xp Candy L --> Fidgit|
 | Fidgit|
-| Rebble| 28 ExpCandyM --> Tactite|
-| Tactite| 1 LinkCable --> Stratagem|
+| Rebble| 28 xp Candy M --> Tactite|
+| Tactite| 1 ink Cable --> Stratagem|
 | Stratagem|
-| Privatyke| 37 ExpCandyL --> Arghonaut|
+| Privatyke| 37 xp Candy L --> Arghonaut|
 | Arghonaut|
-| Nohface| 1 ExpCandyL --> Kitsunoh|
+| Nohface| 1 xp Candy L --> Kitsunoh|
 | Kitsunoh|
-| Monohm| 1 ExpCandyM --> Duohm|
-| Duohm| 1 ExpCandyL --> Cyclohm|
+| Monohm| 1 xp Candy M --> Duohm|
+| Duohm| 1 xp Candy L --> Cyclohm|
 | Cyclohm|
-| C-1| 1 ExpCandyL --> Colossoil|
+| C-1| 1 xp Candy L --> Colossoil|
 | Colossoil|
-| Protowatt| 1 ExpCandyL --> Krilowatt|
+| Protowatt| 1 xp Candy L --> Krilowatt|
 | Krilowatt|
-| Voodoll| 32 ExpCandyL --> Voodoom|
+| Voodoll| 32 xp Candy L --> Voodoom|
 | Voodoom|
-| Scratchet| 23 ExpCandyL --> Tomohawk|
+| Scratchet| 23 xp Candy L --> Tomohawk|
 | Tomohawk|
-| Necturine| 31 ExpCandyL --> Necturna|
+| Necturine| 31 xp Candy L --> Necturna|
 | Necturna|
 | Mollux|
-| Cupra| 30 ExpCandyM --> Argalis|
-| Argalis| 50 ExpCandyXL --> Aurumoth|
+| Cupra| 30 xp Candy M --> Argalis|
+| Argalis| 50 xp Candy XL --> Aurumoth|
 | Aurumoth|
-| Brattler| 33 ExpCandyL --> Malaconda|
+| Brattler| 33 xp Candy L --> Malaconda|
 | Malaconda|
-| Cawdet| 33 ExpCandyL --> Cawmodore|
+| Cawdet| 33 xp Candy L --> Cawmodore|
 | Cawmodore|
-| Volkritter| 34 ExpCandyL --> Volkraken|
+| Volkritter| 34 xp Candy L --> Volkraken|
 | Volkraken|
-| Snugglow| 29 ExpCandyL --> Plasmanta|
+| Snugglow| 29 xp Candy L --> Plasmanta|
 | Plasmanta|
-| Floatoy| 21 ExpCandyM --> Caimanoe|
-| Caimanoe| 40 ExpCandyL --> Naviathan|
+| Floatoy| 21 xp Candy M --> Caimanoe|
+| Caimanoe| 40 xp Candy L --> Naviathan|
 | Naviathan|
 | Crucibelle|
-| Pluffle| 1 TM --> Kerfluffle|
+| Pluffle| 1 M --> Kerfluffle|
 | Kerfluffle|
 | Pajantom|
-| Mumbao| 1 SootheBell --> Jumbao|
+| Mumbao| 1 oothe Bell --> Jumbao|
 | Jumbao|
-| Fawnifer| 17 ExpCandyM --> Electrelk|
-| Electrelk| 34 ExpCandyL --> Caribolt|
+| Fawnifer| 17 xp Candy M --> Electrelk|
+| Electrelk| 34 xp Candy L --> Caribolt|
 | Caribolt|
-| Smogecko| 17 ExpCandyM --> Smoguana|
-| Smoguana| 34 ExpCandyL --> Smokomodo|
+| Smogecko| 17 xp Candy M --> Smoguana|
+| Smoguana| 34 xp Candy L --> Smokomodo|
 | Smokomodo|
-| Swirlpool| 17 ExpCandyM --> Coribalis|
-| Coribalis| 34 ExpCandyL --> Snaelstrom|
+| Swirlpool| 17 xp Candy M --> Coribalis|
+| Coribalis| 34 xp Candy L --> Snaelstrom|
 | Snaelstrom|
-| Justyke| 32 ExpCandyL --> Equilibra|
+| Justyke| 32 xp Candy L --> Equilibra|
 | Equilibra|
-| Solotl| 36 ExpCandyL --> Astrolotl|
+| Solotl| 36 xp Candy L --> Astrolotl|
 | Astrolotl|
-| Miasmite| 30 ExpCandyL --> Miasmaw|
+| Miasmite| 30 xp Candy L --> Miasmaw|
 | Miasmaw|
