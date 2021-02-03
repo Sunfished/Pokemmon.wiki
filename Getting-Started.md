@@ -6,7 +6,7 @@ These Pokemon summons are special minions, which not only fight for you, but als
 
 ## 1. Getting the Professor NPC
 
-Your first goal with the mod in a freshly made world is to try to unlock a special NPC called the Professor, a scientist that sells all sorts of important items related to this mod. He can be unlocked fairly early by **defeating King Slime**.
+Your first goal with the mod in a freshly made world is to try to unlock a special NPC called the Professor, a scientist that sells all sorts of important items related to this mod. He can be unlocked fairly early by **defeating Eye of Cthulhu**.
 
 Once the Professor moves in, you can buy any of the Starter Pokemon you wish! They are quite expensive compared to other Pokemon though, so be sure that you go with the one you want. Another item that the Professor sells is the **PokeBox**, an item similar to the PremierBox you started with. This box will give you a random base stage Pokemon, or in other words, a Pokemon who has not yet evolved, (and possibly not able to evolve). However, this box will **only** give you a Pokemon based on the bosses that have been defeated in the world, meaning that to get stronger Pokemon, you would need to defeat stronger bosses.
 
