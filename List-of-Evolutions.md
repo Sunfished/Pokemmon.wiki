@@ -6,13 +6,13 @@ Use CTRL+F to easily find your Pokemon!
 
 | Name | Evolution |
 | ---- | --------- |
-| Bulbasaur| 16 Exp Candy M --> Ivysaur|
+| Bulbasaur| 16 Exp Candy S --> Ivysaur|
 | Ivysaur| 32 Exp Candy L --> Venusaur|
 | Venusaur|
-| Charmander| 16 Exp Candy M --> Charmeleon|
+| Charmander| 16 Exp Candy S --> Charmeleon|
 | Charmeleon| 36 Exp Candy L --> Charizard|
 | Charizard|
-| Squirtle| 16 Exp Candy M --> Wartortle|
+| Squirtle| 16 Exp Candy S --> Wartortle|
 | Wartortle| 36 Exp Candy L --> Blastoise|
 | Blastoise|
 | Caterpie| 7 Exp Candy XS --> Metapod|
@@ -25,7 +25,7 @@ Use CTRL+F to easily find your Pokemon!
 | Pidgeotto| 36 Exp Candy M --> Pidgeot|
 | Pidgeot|
 | Rattata| 20 Exp Candy XS --> Rattata|
-| Rattata - Alola| 20 Exp Candy M + Moon Stone --> Raticate - Alola|
+| Rattata - Alola| 20 Exp Candy S + Moon Stone --> Raticate - Alola|
 | Raticate|
 | Raticate - Alola|
 | Spearow| 20 Exp Candy M --> Fearow|
@@ -73,7 +73,7 @@ Use CTRL+F to easily find your Pokemon!
 | Oddish| 21 Exp Candy S --> Gloom|
 | Gloom| Exp Candy M + Leaf Stone --> Vileplume<br>Exp Candy M + Sun Stone --> Bellossom|
 | Vileplume|
-| Paras| 24 Exp Candy M --> Parasect|
+| Paras| 24 Exp Candy S --> Parasect|
 | Parasect|
 | Venonat| 31 Exp Candy M --> Venomoth|
 | Venomoth|
@@ -86,19 +86,19 @@ Use CTRL+F to easily find your Pokemon!
 | Meowth - Galar| 28 Exp Candy M --> Perrserker|
 | Persian|
 | Persian - Alola|
-| Psyduck| 33 Exp Candy L --> Golduck|
+| Psyduck| 33 Exp Candy M --> Golduck|
 | Golduck|
 | Mankey| 28 Exp Candy M --> Primeape|
 | Primeape|
 | Growlithe| Exp Candy L + Fire Stone --> Arcanine|
 | Arcanine|
 | Poliwag| 25 Exp Candy S --> Poliwhirl|
-| Poliwhirl| Exp Candy L + Water Stone --> Poliwrath<br>Exp Candy L + Link Cable + Kings Rock --> Politoed|
+| Poliwhirl| Exp Candy L + Water Stone --> Poliwrath<br>Exp Candy M + Link Cable + Kings Rock --> Politoed|
 | Poliwrath|
-| Abra| 16 Exp Candy M --> Kadabra|
-| Kadabra| Exp Candy L + Link Cable --> Alakazam|
+| Abra| 16 Exp Candy S --> Kadabra|
+| Kadabra| Exp Candy M + Link Cable --> Alakazam|
 | Alakazam|
-| Machop| 28 Exp Candy M --> Machoke|
+| Machop| 28 Exp Candy S --> Machoke|
 | Machoke| Exp Candy L + Link Cable --> Machamp|
 | Machamp|
 | Bellsprout| 21 Exp Candy S --> Weepinbell|
@@ -112,8 +112,8 @@ Use CTRL+F to easily find your Pokemon!
 | Graveler - Alola| Exp Candy M + Link Cable --> Golem - Alola|
 | Golem|
 | Golem - Alola|
-| Ponyta| 40 Exp Candy L --> Rapidash|
-| Ponyta - Galar| 40 Exp Candy L --> Rapidash - Galar|
+| Ponyta| 40 Exp Candy M --> Rapidash|
+| Ponyta - Galar| 40 Exp Candy M --> Rapidash - Galar|
 | Rapidash|
 | Rapidash - Galar|
 | Slowpoke| 37 Exp Candy M --> Slowbro<br>Exp Candy M + Link Cable + Kings Rock --> Slowking|
@@ -128,14 +128,14 @@ Use CTRL+F to easily find your Pokemon!
 | Dodrio|
 | Seel| 34 Exp Candy M --> Dewgong|
 | Dewgong|
-| Grimer| 38 Exp Candy L --> Muk|
-| Grimer - Alola| 38 Exp Candy L --> Muk - Alola|
+| Grimer| 38 Exp Candy M --> Muk|
+| Grimer - Alola| 38 Exp Candy M --> Muk - Alola|
 | Muk|
 | Muk - Alola|
 | Shellder| Exp Candy L + Water Stone --> Cloyster|
 | Cloyster|
-| Gastly| 25 Exp Candy M --> Haunter|
-| Haunter| Exp Candy L + Link Cable --> Gengar|
+| Gastly| 25 Exp Candy S --> Haunter|
+| Haunter| Exp Candy M + Link Cable --> Gengar|
 | Gengar|
 | Onix| Exp Candy L + Link Cable + Metal Coat --> Steelix|
 | Drowzee| 26 Exp Candy M --> Hypno|
@@ -169,7 +169,7 @@ Use CTRL+F to easily find your Pokemon!
 | Starmie|
 | Mr. Mime|
 | Mr. Mime - Galar| 42 Exp Candy L --> Mr - Rime|
-| Scyther| Exp Candy L + Link Cable + Metal Coat --> Scizor|
+| Scyther| Exp Candy M + Link Cable + Metal Coat --> Scizor|
 | Jynx|
 | Electabuzz| Exp Candy L + Link Cable + Electrizer --> Electivire|
 | Magmar| Exp Candy L + Link Cable + Magmarizer --> Magmortar|
@@ -197,27 +197,27 @@ Use CTRL+F to easily find your Pokemon!
 | Zapdos - Galar|
 | Moltres|
 | Moltres - Galar|
-| Dratini| 30 Exp Candy M --> Dragonair|
+| Dratini| 30 Exp Candy S --> Dragonair|
 | Dragonair| 55 Exp Candy XL --> Dragonite|
 | Dragonite|
 | Mewtwo|
 | Mew|
-| Chikorita| 16 Exp Candy M --> Bayleef|
+| Chikorita| 16 Exp Candy S --> Bayleef|
 | Bayleef| 32 Exp Candy L --> Meganium|
 | Meganium|
-| Cyndaquil| 14 Exp Candy M --> Quilava|
+| Cyndaquil| 14 Exp Candy S --> Quilava|
 | Quilava| 36 Exp Candy L --> Typhlosion|
 | Typhlosion|
-| Totodile| 18 Exp Candy M --> Croconaw|
+| Totodile| 18 Exp Candy S --> Croconaw|
 | Croconaw| 30 Exp Candy L --> Feraligatr|
 | Feraligatr|
-| Sentret| 15 Exp Candy M --> Furret|
+| Sentret| 15 Exp Candy S --> Furret|
 | Furret|
 | Hoothoot| 20 Exp Candy M --> Noctowl|
 | Noctowl|
 | Ledyba| 18 Exp Candy S --> Ledian|
 | Ledian|
-| Spinarak| 22 Exp Candy M --> Ariados|
+| Spinarak| 22 Exp Candy S --> Ariados|
 | Ariados|
 | Crobat|
 | Chinchou| 27 Exp Candy M --> Lanturn|
@@ -226,7 +226,7 @@ Use CTRL+F to easily find your Pokemon!
 | Pichu - Spiky-Eared|
 | Cleffa| Exp Candy S + Soothe Bell --> Clefairy|
 | Igglybuff| Exp Candy XS + Soothe Bell --> Jigglypuff|
-| Togepi| Exp Candy M + Soothe Bell --> Togetic|
+| Togepi| Exp Candy S + Soothe Bell --> Togetic|
 | Togetic| Exp Candy L + Shiny Stone --> Togekiss|
 | Natu| 25 Exp Candy M --> Xatu|
 | Xatu|
@@ -234,7 +234,7 @@ Use CTRL+F to easily find your Pokemon!
 | Flaaffy| 30 Exp Candy L --> Ampharos|
 | Ampharos|
 | Bellossom|
-| Marill| 18 Exp Candy M --> Azumarill|
+| Marill| 18 Exp Candy S --> Azumarill|
 | Azumarill|
 | Sudowoodo|
 | Politoed|
@@ -295,7 +295,7 @@ Use CTRL+F to easily find your Pokemon!
 | Shuckle|
 | Heracross|
 | Sneasel| Exp Candy L + Razor Claw + Moon Stone --> Weavile|
-| Teddiursa| 30 Exp Candy L --> Ursaring|
+| Teddiursa| 30 Exp Candy M --> Ursaring|
 | Ursaring|
 | Slugma| 38 Exp Candy M --> Magcargo|
 | Magcargo|
@@ -308,10 +308,10 @@ Use CTRL+F to easily find your Pokemon!
 | Delibird|
 | Mantine|
 | Skarmory|
-| Houndour| 24 Exp Candy L --> Houndoom|
+| Houndour| 24 Exp Candy M --> Houndoom|
 | Houndoom|
 | Kingdra|
-| Phanpy| 25 Exp Candy L --> Donphan|
+| Phanpy| 25 Exp Candy M --> Donphan|
 | Donphan|
 | Porygon2| Exp Candy L + Link Cable + Dubious Disc --> Porygon - Z|
 | Stantler|
@@ -326,25 +326,25 @@ Use CTRL+F to easily find your Pokemon!
 | Raikou|
 | Entei|
 | Suicune|
-| Larvitar| 30 Exp Candy M --> Pupitar|
+| Larvitar| 30 Exp Candy S --> Pupitar|
 | Pupitar| 55 Exp Candy XL --> Tyranitar|
 | Tyranitar|
 | Lugia|
 | Ho-oh|
 | Celebi|
-| Treecko| 16 Exp Candy M --> Grovyle|
+| Treecko| 16 Exp Candy S --> Grovyle|
 | Grovyle| 36 Exp Candy L --> Sceptile|
 | Sceptile|
-| Torchic| 16 Exp Candy M --> Combusken|
+| Torchic| 16 Exp Candy S --> Combusken|
 | Combusken| 36 Exp Candy L --> Blaziken|
 | Blaziken|
-| Mudkip| 16 Exp Candy M --> Marshtomp|
+| Mudkip| 16 Exp Candy S --> Marshtomp|
 | Marshtomp| 36 Exp Candy L --> Swampert|
 | Swampert|
-| Poochyena| 18 Exp Candy M --> Mightyena|
+| Poochyena| 18 Exp Candy S --> Mightyena|
 | Mightyena|
-| Zigzagoon| 20 Exp Candy M --> Linoone|
-| Zigzagoon - Galar| 20 Exp Candy M --> Linoone - Galar|
+| Zigzagoon| 20 Exp Candy S --> Linoone|
+| Zigzagoon - Galar| 20 Exp Candy S --> Linoone - Galar|
 | Linoone|
 | Linoone - Galar| 35 Exp Candy L + Moon Stone --> Obstagoon|
 | Wurmple| 7 Exp Candy XS --> Silcoon<br>7 Exp Candy XS --> Cascoon|
@@ -382,14 +382,14 @@ Use CTRL+F to easily find your Pokemon!
 | Hariyama|
 | Azurill| 15 Exp Candy XS --> Marill|
 | Nosepass| Exp Candy L + Thunder Stone --> Probopass|
-| Skitty| Exp Candy M + Moon Stone --> Delcatty|
+| Skitty| Exp Candy S + Moon Stone --> Delcatty|
 | Delcatty|
 | Sableye|
 | Mawile|
 | Aron| 32 Exp Candy M --> Lairon|
 | Lairon| 42 Exp Candy L --> Aggron|
 | Aggron|
-| Meditite| 37 Exp Candy M --> Medicham|
+| Meditite| 37 Exp Candy S --> Medicham|
 | Medicham|
 | Electrike| 26 Exp Candy M --> Manectric|
 | Manectric|
@@ -402,7 +402,7 @@ Use CTRL+F to easily find your Pokemon!
 | Swalot|
 | Carvanha| 30 Exp Candy M --> Sharpedo|
 | Sharpedo|
-| Wailmer| 40 Exp Candy L --> Wailord|
+| Wailmer| 40 Exp Candy M --> Wailord|
 | Wailord|
 | Numel| 33 Exp Candy M --> Camerupt|
 | Camerupt|
@@ -425,7 +425,7 @@ Use CTRL+F to easily find your Pokemon!
 | Whiscash|
 | Corphish| 30 Exp Candy M --> Crawdaunt|
 | Crawdaunt|
-| Baltoy| 36 Exp Candy L --> Claydol|
+| Baltoy| 36 Exp Candy M --> Claydol|
 | Claydol|
 | Lileep| 40 Exp Candy M --> Cradily|
 | Cradily|
@@ -445,10 +445,10 @@ Use CTRL+F to easily find your Pokemon!
 | Tropius|
 | Chimecho|
 | Absol|
-| Wynaut| 15 Exp Candy M --> Wobbuffet|
+| Wynaut| 15 Exp Candy S --> Wobbuffet|
 | Snorunt| 42 Exp Candy M --> Glalie<br>Exp Candy M + Dawn Stone + FPheromone --> Froslass|
 | Glalie|
-| Spheal| 32 Exp Candy M --> Sealeo|
+| Spheal| 32 Exp Candy S --> Sealeo|
 | Sealeo| 44 Exp Candy L --> Walrein|
 | Walrein|
 | Clamperl| Exp Candy M + Link Cable + Deep Sea Tooth --> Huntail<br>Exp Candy M + Link Cable + Deep Sea Scale --> Gorebyss|
@@ -456,10 +456,10 @@ Use CTRL+F to easily find your Pokemon!
 | Gorebyss|
 | Relicanth|
 | Luvdisc|
-| Bagon| 30 Exp Candy M --> Shelgon|
+| Bagon| 30 Exp Candy S --> Shelgon|
 | Shelgon| 50 Exp Candy XL --> Salamence|
 | Salamence|
-| Beldum| 20 Exp Candy M --> Metang|
+| Beldum| 20 Exp Candy S --> Metang|
 | Metang| 45 Exp Candy XL --> Metagross|
 | Metagross|
 | Regirock|
@@ -477,26 +477,26 @@ Use CTRL+F to easily find your Pokemon!
 | Deoxys - Attack|
 | Deoxys - Defense|
 | Deoxys - Speed|
-| Turtwig| 18 Exp Candy M --> Grotle|
+| Turtwig| 18 Exp Candy S --> Grotle|
 | Grotle| 32 Exp Candy L --> Torterra|
 | Torterra|
-| Chimchar| 14 Exp Candy M --> Monferno|
+| Chimchar| 14 Exp Candy S --> Monferno|
 | Monferno| 36 Exp Candy L --> Infernape|
 | Infernape|
-| Piplup| 16 Exp Candy M --> Prinplup|
+| Piplup| 16 Exp Candy S --> Prinplup|
 | Prinplup| 36 Exp Candy L --> Empoleon|
 | Empoleon|
 | Starly| 14 Exp Candy S --> Staravia|
 | Staravia| 34 Exp Candy M --> Staraptor|
 | Staraptor|
-| Bidoof| 15 Exp Candy M --> Bibarel|
+| Bidoof| 15 Exp Candy S --> Bibarel|
 | Bibarel|
 | Kricketot| 10 Exp Candy S --> Kricketune|
 | Kricketune|
 | Shinx| 15 Exp Candy S --> Luxio|
 | Luxio| 30 Exp Candy L --> Luxray|
 | Luxray|
-| Budew| Exp Candy M + Soothe Bell + Sun Stone --> Roselia|
+| Budew| Exp Candy S + Soothe Bell + Sun Stone --> Roselia|
 | Roserade|
 | Cranidos| 30 Exp Candy M --> Rampardos|
 | Rampardos|
@@ -533,14 +533,14 @@ Use CTRL+F to easily find your Pokemon!
 | Chingling| Exp Candy M + Soothe Bell --> Chimecho|
 | Stunky| 34 Exp Candy M --> Skuntank|
 | Skuntank|
-| Bronzor| 33 Exp Candy L --> Bronzong|
+| Bronzor| 33 Exp Candy M --> Bronzong|
 | Bronzong|
-| Bonsly| Exp Candy M + TM --> Sudowoodo|
+| Bonsly| Exp Candy S + TM --> Sudowoodo|
 | Mime Jr.| Exp Candy M + TM --> Mr - Mime<br>Exp Candy M + TM + Wishing Star --> Mr - Mime - Galar|
 | Happiny| Exp Candy M + Oval Stone --> Chansey|
 | Chatot|
 | Spiritomb|
-| Gible| 24 Exp Candy M --> Gabite|
+| Gible| 24 Exp Candy S --> Gabite|
 | Gabite| 48 Exp Candy XL --> Garchomp|
 | Garchomp|
 | Munchlax| Exp Candy L + Soothe Bell --> Snorlax|
@@ -548,7 +548,7 @@ Use CTRL+F to easily find your Pokemon!
 | Lucario|
 | Hippopotas| 34 Exp Candy L --> Hippowdon|
 | Hippowdon|
-| Skorupi| 40 Exp Candy L --> Drapion|
+| Skorupi| 40 Exp Candy M --> Drapion|
 | Drapion|
 | Croagunk| 37 Exp Candy M --> Toxicroak|
 | Toxicroak|
@@ -616,19 +616,19 @@ Use CTRL+F to easily find your Pokemon!
 | Arceus - Steel|
 | Arceus - Fairy|
 | Victini|
-| Snivy| 17 Exp Candy M --> Servine|
+| Snivy| 17 Exp Candy S --> Servine|
 | Servine| 36 Exp Candy L --> Serperior|
 | Serperior|
-| Tepig| 17 Exp Candy M --> Pignite|
+| Tepig| 17 Exp Candy S --> Pignite|
 | Pignite| 36 Exp Candy L --> Emboar|
 | Emboar|
-| Oshawott| 17 Exp Candy M --> Dewott|
+| Oshawott| 17 Exp Candy S --> Dewott|
 | Dewott| 36 Exp Candy L --> Samurott|
 | Samurott|
-| Patrat| 20 Exp Candy M --> Watchog|
+| Patrat| 20 Exp Candy S --> Watchog|
 | Watchog|
 | Lillipup| 16 Exp Candy S --> Herdier|
-| Herdier| 32 Exp Candy L --> Stoutland|
+| Herdier| 32 Exp Candy M --> Stoutland|
 | Stoutland|
 | Purrloin| 20 Exp Candy M --> Liepard|
 | Liepard|
@@ -654,7 +654,7 @@ Use CTRL+F to easily find your Pokemon!
 | Drilbur| 31 Exp Candy L --> Excadrill|
 | Excadrill|
 | Audino|
-| Timburr| 25 Exp Candy M --> Gurdurr|
+| Timburr| 25 Exp Candy S --> Gurdurr|
 | Gurdurr| 40 Exp Candy L --> Conkeldurr|
 | Conkeldurr|
 | Tympole| 25 Exp Candy S --> Palpitoad|
@@ -663,7 +663,7 @@ Use CTRL+F to easily find your Pokemon!
 | Throh|
 | Sawk|
 | Sewaddle| 20 Exp Candy S --> Swadloon|
-| Swadloon| Exp Candy L + Soothe Bell --> Leavanny|
+| Swadloon| Exp Candy M + Soothe Bell --> Leavanny|
 | Leavanny|
 | Venipede| 22 Exp Candy S --> Whirlipede|
 | Whirlipede| 30 Exp Candy M --> Scolipede|
@@ -738,7 +738,7 @@ Use CTRL+F to easily find your Pokemon!
 | Klink| 38 Exp Candy M --> Klang|
 | Klang| 49 Exp Candy L --> Klinklang|
 | Klinklang|
-| Tynamo| 39 Exp Candy M --> Eelektrik|
+| Tynamo| 39 Exp Candy S --> Eelektrik|
 | Eelektrik| Exp Candy L + Thunder Stone --> Eelektross|
 | Eelektross|
 | Elgyem| 42 Exp Candy M --> Beheeyem|
@@ -746,7 +746,7 @@ Use CTRL+F to easily find your Pokemon!
 | Litwick| 41 Exp Candy S --> Lampent|
 | Lampent| Exp Candy L + Dusk Stone --> Chandelure|
 | Chandelure|
-| Axew| 38 Exp Candy M --> Fraxure|
+| Axew| 38 Exp Candy S --> Fraxure|
 | Fraxure| 48 Exp Candy L --> Haxorus|
 | Haxorus|
 | Cubchoo| 37 Exp Candy L --> Beartic|
@@ -770,7 +770,7 @@ Use CTRL+F to easily find your Pokemon!
 | Mandibuzz|
 | Heatmor|
 | Durant|
-| Deino| 50 Exp Candy M --> Zweilous|
+| Deino| 50 Exp Candy S --> Zweilous|
 | Zweilous| 64 Exp Candy XL --> Hydreigon|
 | Hydreigon|
 | Larvesta| 59 Exp Candy L --> Volcarona|
@@ -798,13 +798,13 @@ Use CTRL+F to easily find your Pokemon!
 | Genesect - Burn Drive|
 | Genesect - Chill Drive|
 | Genesect - Douse Drive|
-| Chespin| 16 Exp Candy M --> Quilladin|
+| Chespin| 16 Exp Candy S --> Quilladin|
 | Quilladin| 36 Exp Candy L --> Chesnaught|
 | Chesnaught|
-| Fennekin| 16 Exp Candy M --> Braixen|
+| Fennekin| 16 Exp Candy S --> Braixen|
 | Braixen| 36 Exp Candy L --> Delphox|
 | Delphox|
-| Froakie| 16 Exp Candy M --> Frogadier|
+| Froakie| 16 Exp Candy S --> Frogadier|
 | Frogadier| 36 Exp Candy L --> Greninja|
 | Greninja|
 | Greninja - Ash|
@@ -814,7 +814,7 @@ Use CTRL+F to easily find your Pokemon!
 | Fletchinder| 35 Exp Candy M --> Talonflame|
 | Talonflame|
 | Scatterbug| 9 Exp Candy XS --> Spewpa|
-| Spewpa| 12 Exp Candy M --> Vivillon - Meadow<br>12 Exp Candy M --> Vivillon - Archipelago<br>12 Exp Candy M --> Vivillon - Continental<br>12 Exp Candy M --> Vivillon - Elegant<br>12 Exp Candy M --> Vivillon - Garden<br>12 Exp Candy M --> Vivillon - High - Plains<br>12 Exp Candy M --> Vivillon - Icy - Snow<br>12 Exp Candy M --> Vivillon - Jungle<br>12 Exp Candy M --> Vivillon - Marine<br>12 Exp Candy M --> Vivillon - Modern<br>12 Exp Candy M --> Vivillon - Monsoon<br>12 Exp Candy M --> Vivillon - Ocean<br>12 Exp Candy M --> Vivillon - Polar<br>12 Exp Candy M --> Vivillon - River<br>12 Exp Candy M --> Vivillon - Sandstorm<br>12 Exp Candy M --> Vivillon - Savanna<br>12 Exp Candy M --> Vivillon - Sun<br>12 Exp Candy M --> Vivillon - Tundra|
+| Spewpa| 12 Exp Candy S --> Vivillon - Meadow<br>12 Exp Candy S --> Vivillon - Archipelago<br>12 Exp Candy S --> Vivillon - Continental<br>12 Exp Candy S --> Vivillon - Elegant<br>12 Exp Candy S --> Vivillon - Garden<br>12 Exp Candy S --> Vivillon - High - Plains<br>12 Exp Candy S --> Vivillon - Icy - Snow<br>12 Exp Candy S --> Vivillon - Jungle<br>12 Exp Candy S --> Vivillon - Marine<br>12 Exp Candy S --> Vivillon - Modern<br>12 Exp Candy S --> Vivillon - Monsoon<br>12 Exp Candy S --> Vivillon - Ocean<br>12 Exp Candy S --> Vivillon - Polar<br>12 Exp Candy S --> Vivillon - River<br>12 Exp Candy S --> Vivillon - Sandstorm<br>12 Exp Candy S --> Vivillon - Savanna<br>12 Exp Candy S --> Vivillon - Sun<br>12 Exp Candy S --> Vivillon - Tundra|
 | Vivillon - Meadow|
 | Vivillon - Archipelago|
 | Vivillon - Continental|
@@ -872,7 +872,7 @@ Use CTRL+F to easily find your Pokemon!
 | Meowstic - M|
 | Meowstic - F|
 | Honedge| 35 Exp Candy M --> Doublade|
-| Doublade| Exp Candy L + Dusk Stone --> Aegislash - Shield|
+| Doublade| Exp Candy M + Dusk Stone --> Aegislash - Shield|
 | Aegislash - Shield|
 | Aegislash - Blade|
 | Spritzee| Exp Candy M + Sachet + Link Cable --> Aromatisse|
@@ -881,11 +881,11 @@ Use CTRL+F to easily find your Pokemon!
 | Slurpuff|
 | Inkay| 30 Exp Candy M + Metronome --> Malamar|
 | Malamar|
-| Binacle| 39 Exp Candy L --> Barbaracle|
+| Binacle| 39 Exp Candy M --> Barbaracle|
 | Barbaracle|
 | Skrelp| 48 Exp Candy M --> Dragalge|
 | Dragalge|
-| Clauncher| 37 Exp Candy L --> Clawitzer|
+| Clauncher| 37 Exp Candy M --> Clawitzer|
 | Clawitzer|
 | Helioptile| Exp Candy M + Sun Stone --> Heliolisk|
 | Heliolisk|
@@ -925,22 +925,22 @@ Use CTRL+F to easily find your Pokemon!
 | Hoopa|
 | Hoopa - Unbound|
 | Volcanion|
-| Rowlet| 17 Exp Candy M --> Dartrix|
+| Rowlet| 17 Exp Candy S --> Dartrix|
 | Dartrix| 34 Exp Candy L --> Decidueye|
 | Decidueye|
-| Litten| 17 Exp Candy M --> Torracat|
+| Litten| 17 Exp Candy S --> Torracat|
 | Torracat| 34 Exp Candy L --> Incineroar|
 | Incineroar|
-| Popplio| 17 Exp Candy M --> Brionne|
+| Popplio| 17 Exp Candy S --> Brionne|
 | Brionne| 34 Exp Candy L --> Primarina|
 | Primarina|
 | Pikipek| 14 Exp Candy S --> Trumbeak|
 | Trumbeak| 28 Exp Candy M --> Toucannon|
 | Toucannon|
-| Yungoos| 20 Exp Candy M + Sun Stone --> Gumshoos|
+| Yungoos| 20 Exp Candy S + Sun Stone --> Gumshoos|
 | Gumshoos|
-| Grubbin| 20 Exp Candy M --> Charjabug|
-| Charjabug| Exp Candy L + Thunder Stone --> Vikavolt|
+| Grubbin| 20 Exp Candy S --> Charjabug|
+| Charjabug| Exp Candy M + Thunder Stone --> Vikavolt|
 | Vikavolt|
 | Crabrawler| Exp Candy M + Ice Stone --> Crabominable|
 | Crabominable|
@@ -958,17 +958,17 @@ Use CTRL+F to easily find your Pokemon!
 | Wishiwashi - School|
 | Mareanie| 38 Exp Candy M --> Toxapex|
 | Toxapex|
-| Mudbray| 30 Exp Candy L --> Mudsdale|
+| Mudbray| 30 Exp Candy M --> Mudsdale|
 | Mudsdale|
 | Dewpider| 22 Exp Candy M --> Araquanid|
 | Araquanid|
 | Fomantis| 34 Exp Candy M + Sun Stone --> Lurantis|
 | Lurantis|
-| Morelull| 24 Exp Candy M --> Shiinotic|
+| Morelull| 24 Exp Candy S --> Shiinotic|
 | Shiinotic|
 | Salandit| 33 Exp Candy M + FPheromone --> Salazzle|
 | Salazzle|
-| Stufful| 27 Exp Candy L --> Bewear|
+| Stufful| 27 Exp Candy M --> Bewear|
 | Bewear|
 | Bounsweet| 18 Exp Candy XS --> Steenee|
 | Steenee| Exp Candy L + TM --> Tsareena|
@@ -1016,14 +1016,14 @@ Use CTRL+F to easily find your Pokemon!
 | Bruxish|
 | Drampa|
 | Dhelmise|
-| Jangmo-o| 35 Exp Candy M --> Hakamoo|
+| Jangmo-o| 35 Exp Candy S --> Hakamoo|
 | Hakamo-o| 45 Exp Candy XL --> Kommoo|
 | Kommo-o|
 | Tapu Koko|
 | Tapu Lele|
 | Tapu Bulu|
 | Tapu Fini|
-| Cosmog| 43 Exp Candy M --> Cosmoem|
+| Cosmog| 43 Exp Candy S --> Cosmoem|
 | Cosmoem| 53 Exp Candy XL + Sun Stone --> Solgaleo<br>53 Exp Candy XL + Moon Stone --> Lunala|
 | Solgaleo|
 | Lunala|
@@ -1048,13 +1048,13 @@ Use CTRL+F to easily find your Pokemon!
 | Zeraora|
 | Meltan| Exp Candy XL + Meltan Candy --> Melmetal|
 | Melmetal|
-| Grookey| 16 Exp Candy M --> Thwackey|
+| Grookey| 16 Exp Candy S --> Thwackey|
 | Thwackey| 35 Exp Candy L --> Rillaboom|
 | Rillaboom|
-| Scorbunny| 16 Exp Candy M --> Raboot|
+| Scorbunny| 16 Exp Candy S --> Raboot|
 | Raboot| 35 Exp Candy L --> Cinderace|
 | Cinderace|
-| Sobble| 16 Exp Candy M --> Drizzile|
+| Sobble| 16 Exp Candy S --> Drizzile|
 | Drizzile| 35 Exp Candy L --> Inteleon|
 | Inteleon|
 | Skowvet| 24 Exp Candy M --> Greedent|
@@ -1075,7 +1075,7 @@ Use CTRL+F to easily find your Pokemon!
 | Drednaw|
 | Yamper| 25 Exp Candy M --> Boltund|
 | Boltund|
-| Rolycoly| 18 Exp Candy M --> Carkol|
+| Rolycoly| 18 Exp Candy S --> Carkol|
 | Carkol| 34 Exp Candy L --> Coalossal|
 | Coalossal|
 | Applin| Exp Candy M + Tart Apple --> Flapple<br>Exp Candy M + Sweet Apple --> Appletun|
@@ -1134,14 +1134,14 @@ Use CTRL+F to easily find your Pokemon!
 | Indeedee - F|
 | Morpeko|
 | Morpeko - Hangry|
-| Cufant| 34 Exp Candy L --> Copperajah|
+| Cufant| 34 Exp Candy M --> Copperajah|
 | Copperajah|
 | Dracozolt|
 | Arctozolt|
 | Dracovish|
 | Arctovish|
 | Duraludon|
-| Dreepy| 50 Exp Candy M --> Drakloak|
+| Dreepy| 50 Exp Candy S --> Drakloak|
 | Drakloak| 60 Exp Candy XL --> Dragapult|
 | Dragapult|
 | Zacian|
@@ -1166,7 +1166,7 @@ Use CTRL+F to easily find your Pokemon!
 | Syclar| 30 Exp Candy L --> Syclant|
 | Syclant|
 | Revenankh|
-| Embirch| 24 Exp Candy M --> Flarelm|
+| Embirch| 24 Exp Candy S --> Flarelm|
 | Flarelm| 38 Exp Candy L --> Pyroak|
 | Pyroak|
 | Breezi| 33 Exp Candy L --> Fidgit|
@@ -1181,7 +1181,7 @@ Use CTRL+F to easily find your Pokemon!
 | Monohm| Exp Candy M --> Duohm|
 | Duohm| Exp Candy L --> Cyclohm|
 | Cyclohm|
-| C-1| Exp Candy L --> Colossoil|
+| Dorsoil| Exp Candy L --> Colossoil|
 | Colossoil|
 | Protowatt| Exp Candy L --> Krilowatt|
 | Krilowatt|
@@ -1192,10 +1192,10 @@ Use CTRL+F to easily find your Pokemon!
 | Necturine| 31 Exp Candy L --> Necturna|
 | Necturna|
 | Mollux|
-| Cupra| 30 Exp Candy M --> Argalis|
+| Cupra| 30 Exp Candy S --> Argalis|
 | Argalis| 50 Exp Candy XL --> Aurumoth|
 | Aurumoth|
-| Brattler| 33 Exp Candy L --> Malaconda|
+| Brattler| 33 Exp Candy M --> Malaconda|
 | Malaconda|
 | Cawdet| 33 Exp Candy L --> Cawmodore|
 | Cawmodore|
@@ -1212,13 +1212,13 @@ Use CTRL+F to easily find your Pokemon!
 | Pajantom|
 | Mumbao| Exp Candy L + Soothe Bell --> Jumbao|
 | Jumbao|
-| Fawnifer| 17 Exp Candy M --> Electrelk|
+| Fawnifer| 17 Exp Candy S --> Electrelk|
 | Electrelk| 34 Exp Candy L --> Caribolt|
 | Caribolt|
-| Smogecko| 17 Exp Candy M --> Smoguana|
+| Smogecko| 17 Exp Candy S --> Smoguana|
 | Smoguana| 34 Exp Candy L --> Smokomodo|
 | Smokomodo|
-| Swirlpool| 17 Exp Candy M --> Coribalis|
+| Swirlpool| 17 Exp Candy S --> Coribalis|
 | Coribalis| 34 Exp Candy L --> Snaelstrom|
 | Snaelstrom|
 | Justyke| 32 Exp Candy L --> Equilibra|
