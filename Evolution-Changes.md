@@ -35,4 +35,4 @@ These are unique to a single species
 |Milcery| Exp Candy M -> Alcremie<br>(Temporary Recipe)|
 
 ### Other Changes
-Unlike the main series games, Pokemon can also revert to a previous form, using an Everstone.
+Unlike the main series games, Pokemon can also revert to a previous form, using an Everstone. This can be bought from the Professor.
