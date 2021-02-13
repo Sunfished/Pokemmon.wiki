@@ -4,1305 +4,1304 @@ This is the list of Pokemon in the mod, and the buffs they give the player.
 * For a list of formes and how to obtain them, visit the [List of Formes page](https://github.com/Sunfished/Pokemmon/wiki/List-of-Formes)
 
 Note: To read this correctly, read up on the [Pokemon Buffs page](https://github.com/Sunfished/Pokemmon/wiki/Pokemon-Buffs)
-* Phys DMG (PA) > Physical Damage Boost. This boosts the damage of Melee and Ranged players.
-* Phys Def (PD) > Physical Defense Boost. This boosts the defense of Melee and Ranged players.
-* Magi DMG (MA) > Magic Damage Boost. This boosts the damage of Magic and Summoner players.
-* Magi Def (MD) > Magic Defense Boost. This boosts the defense of Magic and Summoner players.
+* HP and Speed apply to All Classes
+* Physical DMG / Def: These apply to Melee and Ranged Classes
+* Magical DMG / Def: These apply to Magic and Summoner Classes
 
 Use CTRL+F to easily find your Pokemon!
 
 | Name | HP Boost | Damage Boost | Defense Boost | Speed Boost |
 | ---- |:--------:|:------------:|:-------------:|:-----------:|
-| Bulbasaur| +45<br>HP| +09%Physical DMG<br>+13%MAgical DMG| +4Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Ivysaur| +60<br>HP| +12%Physical DMG<br>+16%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Venusaur| +80<br>HP| +16%Physical DMG<br>+2%MAgical DMG| +8Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Venusaur<br>Mega| +80<br>HP| +2%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.4<br>Spd|
-| Charmander| +39<br>HP| +1%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Charmeleon| +58<br>HP| +12%Physical DMG<br>+16%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Charizard| +78<br>HP| +16%Physical DMG<br>+21%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Charizard<br>Mega X| +78<br>HP| +26%Physical DMG<br>+26%MAgical DMG| +11Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Charizard<br>Mega Y| +78<br>HP| +2%Physical DMG<br>+3%MAgical DMG| +7Physical Def<br>+11Magical Def| +0.5<br>Spd|
-| Charizard<br>Gigantamax| +78<br>HP| +2%Physical DMG<br>+3%MAgical DMG| +7Physical Def<br>+11Magical Def| +0.5<br>Spd|
-| Squirtle| +44<br>HP| +09%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Wartortle| +59<br>HP| +12%Physical DMG<br>+13%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Blastoise| +79<br>HP| +16%Physical DMG<br>+17%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Blastoise<br>Mega| +79<br>HP| +2%Physical DMG<br>+27%MAgical DMG| +12Physical Def<br>+11Magical Def| +0.4<br>Spd|
-| Caterpie| +45<br>HP| +06%Physical DMG<br>+04%MAgical DMG| +3Physical Def<br>+2Magical Def| +0.2<br>Spd|
-| Metapod| +50<br>HP| +04%Physical DMG<br>+05%MAgical DMG| +5Physical Def<br>+2Magical Def| +0.1<br>Spd|
-| Butterfree| +60<br>HP| +09%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Butterfree<br>Gigantamax| +60<br>HP| +09%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Weedle| +40<br>HP| +07%Physical DMG<br>+04%MAgical DMG| +3Physical Def<br>+2Magical Def| +0.2<br>Spd|
-| Kakuna| +45<br>HP| +05%Physical DMG<br>+05%MAgical DMG| +5Physical Def<br>+2Magical Def| +0.2<br>Spd|
-| Beedrill| +65<br>HP| +18%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Beedrill<br>Mega| +65<br>HP| +3%Physical DMG<br>+03%MAgical DMG| +4Physical Def<br>+8Magical Def| +0.7<br>Spd|
-| Pidgey| +40<br>HP| +09%Physical DMG<br>+07%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Pidgeotto| +63<br>HP| +12%Physical DMG<br>+1%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Pidgeot| +83<br>HP| +16%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Pidgeot<br>Mega| +83<br>HP| +16%Physical DMG<br>+27%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Rattata| +30<br>HP| +11%Physical DMG<br>+05%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.4<br>Spd|
-| Rattata<br>Alola| +30<br>HP| +11%Physical DMG<br>+05%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.4<br>Spd|
-| Raticate| +55<br>HP| +16%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Raticate<br>Alola| +75<br>HP| +14%Physical DMG<br>+08%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Spearow| +40<br>HP| +12%Physical DMG<br>+06%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Fearow| +65<br>HP| +18%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Ekans| +30<br>HP| +12%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Arbok| +60<br>HP| +19%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Pikachu| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Cosplay| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Rock Star| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Belle| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Pop Star| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Ph. D| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Libre| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Original Cap| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Hoenn Cap| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Sinnoh Cap| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Unova Cap| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Kalos Cap| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Alola Cap| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Partner Cap| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>World Cap| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pikachu<br>Partner| +45<br>HP| +16%Physical DMG<br>+15%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Pikachu<br>Gigantamax| +35<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Raichu| +60<br>HP| +18%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Raichu<br>Alola| +60<br>HP| +17%Physical DMG<br>+19%MAgical DMG| +5Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Sandshrew| +50<br>HP| +15%Physical DMG<br>+04%MAgical DMG| +8Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Sandshrew<br>Alola| +50<br>HP| +15%Physical DMG<br>+02%MAgical DMG| +9Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Sandslash| +75<br>HP| +2%Physical DMG<br>+09%MAgical DMG| +11Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Sandslash<br>Alola| +75<br>HP| +2%Physical DMG<br>+05%MAgical DMG| +12Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Nidoran-F| +55<br>HP| +09%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Nidorina| +70<br>HP| +12%Physical DMG<br>+11%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Nidoqueen| +90<br>HP| +18%Physical DMG<br>+15%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Nidoran-M| +46<br>HP| +11%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Nidorino| +61<br>HP| +14%Physical DMG<br>+11%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Nidoking| +81<br>HP| +2%Physical DMG<br>+17%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Clefairy| +70<br>HP| +09%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Clefable| +95<br>HP| +14%Physical DMG<br>+19%MAgical DMG| +7Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Vulpix| +38<br>HP| +08%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Vulpix<br>Alola| +38<br>HP| +08%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Ninetales| +73<br>HP| +15%Physical DMG<br>+16%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Ninetales<br>Alola| +73<br>HP| +13%Physical DMG<br>+16%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Jigglypuff| +115<br>HP| +09%Physical DMG<br>+09%MAgical DMG| +2Physical Def<br>+2Magical Def| +0.1<br>Spd|
-| Wigglytuff| +140<br>HP| +14%Physical DMG<br>+17%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Zubat| +40<br>HP| +09%Physical DMG<br>+06%MAgical DMG| +3Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Golbat| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Oddish| +45<br>HP| +1%Physical DMG<br>+15%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Gloom| +60<br>HP| +13%Physical DMG<br>+17%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Vileplume| +75<br>HP| +16%Physical DMG<br>+22%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Paras| +35<br>HP| +14%Physical DMG<br>+09%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Parasect| +60<br>HP| +19%Physical DMG<br>+12%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Venonat| +60<br>HP| +11%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Venomoth| +70<br>HP| +13%Physical DMG<br>+18%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Diglett| +10<br>HP| +11%Physical DMG<br>+07%MAgical DMG| +2Physical Def<br>+4Magical Def| +0.5<br>Spd|
-| Diglett<br>Alola| +10<br>HP| +11%Physical DMG<br>+07%MAgical DMG| +3Physical Def<br>+4Magical Def| +0.5<br>Spd|
-| Dugtrio| +35<br>HP| +2%Physical DMG<br>+1%MAgical DMG| +5Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Dugtrio<br>Alola| +35<br>HP| +2%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Meowth| +40<br>HP| +09%Physical DMG<br>+08%MAgical DMG| +3Physical Def<br>+4Magical Def| +0.5<br>Spd|
-| Meowth<br>Alola| +40<br>HP| +07%Physical DMG<br>+1%MAgical DMG| +3Physical Def<br>+4Magical Def| +0.5<br>Spd|
-| Meowth<br>Galar| +50<br>HP| +13%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Meowth<br>Gigantamax| +40<br>HP| +09%Physical DMG<br>+08%MAgical DMG| +3Physical Def<br>+4Magical Def| +0.5<br>Spd|
-| Persian| +65<br>HP| +14%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Persian<br>Alola| +65<br>HP| +12%Physical DMG<br>+15%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Psyduck| +50<br>HP| +1%Physical DMG<br>+13%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Golduck| +80<br>HP| +16%Physical DMG<br>+19%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Mankey| +40<br>HP| +16%Physical DMG<br>+07%MAgical DMG| +3Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Primeape| +65<br>HP| +21%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Growlithe| +55<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Arcanine| +90<br>HP| +22%Physical DMG<br>+2%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Poliwag| +40<br>HP| +1%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.5<br>Spd|
-| Poliwhirl| +65<br>HP| +13%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Poliwrath| +90<br>HP| +19%Physical DMG<br>+14%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Abra| +25<br>HP| +04%Physical DMG<br>+21%MAgical DMG| +1Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Kadabra| +40<br>HP| +07%Physical DMG<br>+24%MAgical DMG| +3Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Alakazam| +55<br>HP| +1%Physical DMG<br>+27%MAgical DMG| +4Physical Def<br>+9Magical Def| +0.6<br>Spd|
-| Alakazam<br>Mega| +55<br>HP| +1%Physical DMG<br>+3%MAgical DMG| +6Physical Def<br>+10Magical Def| +0.8<br>Spd|
-| Machop| +70<br>HP| +16%Physical DMG<br>+07%MAgical DMG| +5Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Machoke| +80<br>HP| +2%Physical DMG<br>+1%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Machamp| +90<br>HP| +26%Physical DMG<br>+13%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Machamp<br>Gigantamax| +90<br>HP| +26%Physical DMG<br>+13%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Bellsprout| +50<br>HP| +15%Physical DMG<br>+14%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Weepinbell| +65<br>HP| +18%Physical DMG<br>+17%MAgical DMG| +5Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Victreebel| +80<br>HP| +21%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Tentacool| +40<br>HP| +08%Physical DMG<br>+1%MAgical DMG| +3Physical Def<br>+10Magical Def| +0.3<br>Spd|
-| Tentacruel| +80<br>HP| +14%Physical DMG<br>+16%MAgical DMG| +6Physical Def<br>+12Magical Def| +0.5<br>Spd|
-| Geodude| +40<br>HP| +16%Physical DMG<br>+06%MAgical DMG| +10Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Geodude<br>Alola| +40<br>HP| +16%Physical DMG<br>+06%MAgical DMG| +10Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Graveler| +55<br>HP| +19%Physical DMG<br>+09%MAgical DMG| +11Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Graveler<br>Alola| +55<br>HP| +19%Physical DMG<br>+09%MAgical DMG| +11Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Golem| +80<br>HP| +24%Physical DMG<br>+11%MAgical DMG| +13Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Golem<br>Alola| +80<br>HP| +24%Physical DMG<br>+11%MAgical DMG| +13Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Ponyta| +50<br>HP| +17%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Ponyta<br>Galar| +50<br>HP| +17%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Rapidash| +65<br>HP| +2%Physical DMG<br>+16%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Rapidash<br>Galar| +65<br>HP| +2%Physical DMG<br>+16%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Slowpoke| +90<br>HP| +13%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Slowpoke<br>Galar| +90<br>HP| +13%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Slowbro| +95<br>HP| +15%Physical DMG<br>+2%MAgical DMG| +11Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Slowbro<br>Mega| +95<br>HP| +15%Physical DMG<br>+26%MAgical DMG| +18Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Slowbro<br>Galar| +95<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.1<br>Spd|
-| Magnemite| +25<br>HP| +07%Physical DMG<br>+19%MAgical DMG| +7Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Magneton| +50<br>HP| +12%Physical DMG<br>+24%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Farfetch'd| +52<br>HP| +18%Physical DMG<br>+11%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Farfetch'd<br>Galar| +52<br>HP| +19%Physical DMG<br>+11%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Doduo| +35<br>HP| +17%Physical DMG<br>+07%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.4<br>Spd|
-| Dodrio| +60<br>HP| +22%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Seel| +65<br>HP| +09%Physical DMG<br>+09%MAgical DMG| +5Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Dewgong| +90<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Grimer| +80<br>HP| +16%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Grimer<br>Alola| +80<br>HP| +16%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Muk| +105<br>HP| +21%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.2<br>Spd|
-| Muk<br>Alola| +105<br>HP| +21%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.2<br>Spd|
-| Shellder| +30<br>HP| +13%Physical DMG<br>+09%MAgical DMG| +10Physical Def<br>+2Magical Def| +0.2<br>Spd|
-| Cloyster| +50<br>HP| +18%Physical DMG<br>+17%MAgical DMG| +18Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Gastly| +30<br>HP| +07%Physical DMG<br>+2%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.4<br>Spd|
-| Haunter| +45<br>HP| +1%Physical DMG<br>+23%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Gengar| +60<br>HP| +13%Physical DMG<br>+26%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Gengar<br>Mega| +60<br>HP| +13%Physical DMG<br>+3%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.7<br>Spd|
-| Onix| +35<br>HP| +09%Physical DMG<br>+06%MAgical DMG| +16Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Drowzee| +60<br>HP| +09%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Hypno| +85<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Krabby| +30<br>HP| +21%Physical DMG<br>+05%MAgical DMG| +9Physical Def<br>+2Magical Def| +0.2<br>Spd|
-| Kingler| +55<br>HP| +26%Physical DMG<br>+1%MAgical DMG| +11Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Kingler<br>Gigantamax| +55<br>HP| +26%Physical DMG<br>+1%MAgical DMG| +11Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Voltorb| +40<br>HP| +06%Physical DMG<br>+11%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Electrode| +60<br>HP| +1%Physical DMG<br>+16%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.8<br>Spd|
-| Exeggcute| +60<br>HP| +08%Physical DMG<br>+12%MAgical DMG| +8Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Exeggutor| +95<br>HP| +19%Physical DMG<br>+25%MAgical DMG| +8Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Exeggutor<br>Alola| +95<br>HP| +21%Physical DMG<br>+25%MAgical DMG| +8Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Cubone| +50<br>HP| +1%Physical DMG<br>+08%MAgical DMG| +9Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Marowak| +60<br>HP| +16%Physical DMG<br>+1%MAgical DMG| +11Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Marowak<br>Alola| +60<br>HP| +16%Physical DMG<br>+1%MAgical DMG| +11Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Hitmonlee| +50<br>HP| +24%Physical DMG<br>+07%MAgical DMG| +5Physical Def<br>+11Magical Def| +0.4<br>Spd|
-| Hitmonchan| +50<br>HP| +21%Physical DMG<br>+07%MAgical DMG| +7Physical Def<br>+11Magical Def| +0.4<br>Spd|
-| Lickitung| +90<br>HP| +11%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.1<br>Spd|
-| Koffing| +40<br>HP| +13%Physical DMG<br>+12%MAgical DMG| +9Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Weezing| +65<br>HP| +18%Physical DMG<br>+17%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Weezing<br>Galar| +65<br>HP| +18%Physical DMG<br>+17%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Rhyhorn| +80<br>HP| +17%Physical DMG<br>+06%MAgical DMG| +9Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Rhydon| +105<br>HP| +26%Physical DMG<br>+09%MAgical DMG| +12Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Chansey| +250<br>HP| +01%Physical DMG<br>+07%MAgical DMG| +0Physical Def<br>+10Magical Def| +0.2<br>Spd|
-| Tangela| +65<br>HP| +11%Physical DMG<br>+2%MAgical DMG| +11Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Kangaskhan| +105<br>HP| +19%Physical DMG<br>+08%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Kangaskhan<br>Mega| +105<br>HP| +25%Physical DMG<br>+12%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Horsea| +30<br>HP| +08%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+2Magical Def| +0.3<br>Spd|
-| Seadra| +55<br>HP| +13%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Goldeen| +45<br>HP| +13%Physical DMG<br>+07%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Seaking| +80<br>HP| +18%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Staryu| +30<br>HP| +09%Physical DMG<br>+14%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Starmie| +60<br>HP| +15%Physical DMG<br>+2%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Mr. Mime| +40<br>HP| +09%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+12Magical Def| +0.5<br>Spd|
-| Mr. Mime<br>Galar| +50<br>HP| +13%Physical DMG<br>+18%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Scyther| +70<br>HP| +22%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Jynx| +65<br>HP| +1%Physical DMG<br>+23%MAgical DMG| +3Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Electabuzz| +65<br>HP| +16%Physical DMG<br>+19%MAgical DMG| +5Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Magmar| +65<br>HP| +19%Physical DMG<br>+2%MAgical DMG| +5Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Pinsir| +65<br>HP| +25%Physical DMG<br>+11%MAgical DMG| +10Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Pinsir<br>Mega| +65<br>HP| +3%Physical DMG<br>+13%MAgical DMG| +12Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Tauros| +75<br>HP| +2%Physical DMG<br>+08%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Magikarp| +20<br>HP| +02%Physical DMG<br>+03%MAgical DMG| +5Physical Def<br>+2Magical Def| +0.4<br>Spd|
-| Gyarados| +95<br>HP| +25%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Gyarados<br>Mega| +95<br>HP| +3%Physical DMG<br>+14%MAgical DMG| +10Physical Def<br>+13Magical Def| +0.4<br>Spd|
-| Lapras| +130<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Lapras<br>Gigantamax| +130<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Ditto| +48<br>HP| +09%Physical DMG<br>+09%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Eevee| +55<br>HP| +11%Physical DMG<br>+09%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Eevee<br>Partner| +65<br>HP| +15%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Eevee<br>Gigantamax| +55<br>HP| +11%Physical DMG<br>+09%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Vaporeon| +130<br>HP| +13%Physical DMG<br>+22%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Jolteon| +65<br>HP| +13%Physical DMG<br>+22%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.7<br>Spd|
-| Flareon| +65<br>HP| +26%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Porygon| +65<br>HP| +12%Physical DMG<br>+17%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Omanyte| +35<br>HP| +08%Physical DMG<br>+18%MAgical DMG| +10Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Omastar| +70<br>HP| +12%Physical DMG<br>+23%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Kabuto| +30<br>HP| +16%Physical DMG<br>+11%MAgical DMG| +9Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Kabutops| +60<br>HP| +23%Physical DMG<br>+13%MAgical DMG| +10Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Aerodactyl| +80<br>HP| +21%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.7<br>Spd|
-| Aerodactyl<br>Mega| +80<br>HP| +27%Physical DMG<br>+14%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.8<br>Spd|
-| Snorlax| +160<br>HP| +22%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+11Magical Def| +0.1<br>Spd|
-| Snorlax<br>Gigantamax| +160<br>HP| +22%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+11Magical Def| +0.1<br>Spd|
-| Articuno| +90<br>HP| +17%Physical DMG<br>+19%MAgical DMG| +10Physical Def<br>+12Magical Def| +0.4<br>Spd|
-| Articuno<br>Galar| +90<br>HP| +17%Physical DMG<br>+25%MAgical DMG| +8Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Zapdos| +90<br>HP| +18%Physical DMG<br>+25%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Zapdos<br>Galar| +90<br>HP| +25%Physical DMG<br>+17%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Moltres| +90<br>HP| +2%Physical DMG<br>+25%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Moltres<br>Galar| +90<br>HP| +17%Physical DMG<br>+2%MAgical DMG| +9Physical Def<br>+12Magical Def| +0.5<br>Spd|
-| Dratini| +41<br>HP| +12%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Dragonair| +61<br>HP| +16%Physical DMG<br>+14%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Dragonite| +91<br>HP| +26%Physical DMG<br>+2%MAgical DMG| +9Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Mewtwo| +106<br>HP| +22%Physical DMG<br>+3%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.7<br>Spd|
-| Mewtwo<br>Mega X| +106<br>HP| +3%Physical DMG<br>+3%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.7<br>Spd|
-| Mewtwo<br>Mega Y| +106<br>HP| +3%Physical DMG<br>+3%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.7<br>Spd|
-| Mew| +100<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Chikorita| +45<br>HP| +09%Physical DMG<br>+09%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Bayleef| +60<br>HP| +12%Physical DMG<br>+12%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Meganium| +80<br>HP| +16%Physical DMG<br>+16%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Cyndaquil| +39<br>HP| +1%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Quilava| +58<br>HP| +12%Physical DMG<br>+16%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Typhlosion| +78<br>HP| +16%Physical DMG<br>+21%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Totodile| +50<br>HP| +13%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Croconaw| +65<br>HP| +16%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Feraligatr| +85<br>HP| +21%Physical DMG<br>+15%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Sentret| +35<br>HP| +09%Physical DMG<br>+07%MAgical DMG| +3Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Furret| +85<br>HP| +15%Physical DMG<br>+09%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Hoothoot| +60<br>HP| +06%Physical DMG<br>+07%MAgical DMG| +3Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Noctowl| +100<br>HP| +1%Physical DMG<br>+17%MAgical DMG| +5Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Ledyba| +40<br>HP| +04%Physical DMG<br>+08%MAgical DMG| +3Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Ledian| +55<br>HP| +07%Physical DMG<br>+11%MAgical DMG| +5Physical Def<br>+11Magical Def| +0.4<br>Spd|
-| Spinarak| +40<br>HP| +12%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Ariados| +70<br>HP| +18%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Crobat| +85<br>HP| +18%Physical DMG<br>+14%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.7<br>Spd|
-| Chinchou| +75<br>HP| +07%Physical DMG<br>+11%MAgical DMG| +3Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Lanturn| +125<br>HP| +11%Physical DMG<br>+15%MAgical DMG| +5Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Pichu| +20<br>HP| +08%Physical DMG<br>+07%MAgical DMG| +1Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Pichu<br>Spiky-Eared| +20<br>HP| +08%Physical DMG<br>+07%MAgical DMG| +1Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Cleffa| +50<br>HP| +05%Physical DMG<br>+09%MAgical DMG| +2Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Igglybuff| +90<br>HP| +06%Physical DMG<br>+08%MAgical DMG| +1Physical Def<br>+2Magical Def| +0.1<br>Spd|
-| Togepi| +35<br>HP| +04%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Togetic| +55<br>HP| +08%Physical DMG<br>+16%MAgical DMG| +8Physical Def<br>+10Magical Def| +0.2<br>Spd|
-| Natu| +40<br>HP| +1%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Xatu| +65<br>HP| +15%Physical DMG<br>+19%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Mareep| +55<br>HP| +08%Physical DMG<br>+13%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Flaaffy| +70<br>HP| +11%Physical DMG<br>+16%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Ampharos| +90<br>HP| +15%Physical DMG<br>+23%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Ampharos<br>Mega| +90<br>HP| +19%Physical DMG<br>+3%MAgical DMG| +10Physical Def<br>+11Magical Def| +0.2<br>Spd|
-| Bellossom| +75<br>HP| +16%Physical DMG<br>+18%MAgical DMG| +9Physical Def<br>+10Magical Def| +0.2<br>Spd|
-| Marill| +70<br>HP| +04%Physical DMG<br>+04%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Azumarill| +100<br>HP| +12%Physical DMG<br>+1%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Sudowoodo| +70<br>HP| +2%Physical DMG<br>+06%MAgical DMG| +11Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Politoed| +90<br>HP| +15%Physical DMG<br>+18%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.3<br>Spd|
-| Hoppip| +35<br>HP| +07%Physical DMG<br>+07%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Skiploom| +55<br>HP| +09%Physical DMG<br>+09%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Jumpluff| +75<br>HP| +11%Physical DMG<br>+11%MAgical DMG| +7Physical Def<br>+9Magical Def| +0.6<br>Spd|
-| Aipom| +55<br>HP| +14%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Sunkern| +30<br>HP| +06%Physical DMG<br>+06%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Sunflora| +75<br>HP| +15%Physical DMG<br>+21%MAgical DMG| +5Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Yanma| +65<br>HP| +13%Physical DMG<br>+15%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.5<br>Spd|
-| Wooper| +55<br>HP| +09%Physical DMG<br>+05%MAgical DMG| +4Physical Def<br>+2Magical Def| +0.1<br>Spd|
-| Quagsire| +95<br>HP| +17%Physical DMG<br>+13%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Espeon| +65<br>HP| +13%Physical DMG<br>+26%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.6<br>Spd|
-| Umbreon| +95<br>HP| +13%Physical DMG<br>+12%MAgical DMG| +11Physical Def<br>+13Magical Def| +0.3<br>Spd|
-| Murkrow| +60<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.5<br>Spd|
-| Slowking| +95<br>HP| +15%Physical DMG<br>+2%MAgical DMG| +8Physical Def<br>+11Magical Def| +0.1<br>Spd|
-| Slowking<br>Galar| +95<br>HP| +13%Physical DMG<br>+22%MAgical DMG| +8Physical Def<br>+11Magical Def| +0.1<br>Spd|
-| Misdreavus| +60<br>HP| +12%Physical DMG<br>+17%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Unown<br>A| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>B| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>C| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>D| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>E| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>F| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>G| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>H| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>I| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>J| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>K| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>L| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>M| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>N| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>O| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>P| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>Q| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>R| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>S| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>T| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>U| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>V| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>W| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>X| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>Y| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>Z| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>!| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Unown<br>?| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Wobbuffet| +190<br>HP| +06%Physical DMG<br>+06%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Girafarig| +70<br>HP| +16%Physical DMG<br>+18%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Pineco| +50<br>HP| +13%Physical DMG<br>+07%MAgical DMG| +9Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Forretress| +75<br>HP| +18%Physical DMG<br>+12%MAgical DMG| +14Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Dunsparce| +100<br>HP| +14%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Gligar| +65<br>HP| +15%Physical DMG<br>+07%MAgical DMG| +10Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Steelix| +75<br>HP| +17%Physical DMG<br>+11%MAgical DMG| +20Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Steelix<br>Mega| +75<br>HP| +25%Physical DMG<br>+11%MAgical DMG| +23Physical Def<br>+9Magical Def| +0.1<br>Spd|
-| Snubbull| +60<br>HP| +16%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Granbull| +90<br>HP| +24%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Qwilfish| +65<br>HP| +19%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Scizor| +70<br>HP| +26%Physical DMG<br>+11%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Scizor<br>Mega| +70<br>HP| +3%Physical DMG<br>+13%MAgical DMG| +14Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Shuckle| +20<br>HP| +02%Physical DMG<br>+02%MAgical DMG| +23Physical Def<br>+23Magical Def| +0.0<br>Spd|
-| Heracross| +80<br>HP| +25%Physical DMG<br>+08%MAgical DMG| +7Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Heracross<br>Mega| +80<br>HP| +3%Physical DMG<br>+08%MAgical DMG| +11Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Sneasel| +55<br>HP| +19%Physical DMG<br>+07%MAgical DMG| +5Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Teddiursa| +60<br>HP| +16%Physical DMG<br>+1%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Ursaring| +90<br>HP| +26%Physical DMG<br>+15%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Slugma| +40<br>HP| +08%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Magcargo| +60<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +12Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Swinub| +50<br>HP| +1%Physical DMG<br>+06%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Piloswine| +100<br>HP| +2%Physical DMG<br>+12%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Corsola| +65<br>HP| +11%Physical DMG<br>+13%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Corsola<br>Galar| +60<br>HP| +11%Physical DMG<br>+13%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.1<br>Spd|
-| Remoraid| +35<br>HP| +13%Physical DMG<br>+13%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Octillery| +75<br>HP| +21%Physical DMG<br>+21%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Delibird| +45<br>HP| +11%Physical DMG<br>+13%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Mantine| +85<br>HP| +08%Physical DMG<br>+16%MAgical DMG| +7Physical Def<br>+14Magical Def| +0.3<br>Spd|
-| Skarmory| +65<br>HP| +16%Physical DMG<br>+08%MAgical DMG| +14Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Houndour| +45<br>HP| +12%Physical DMG<br>+16%MAgical DMG| +3Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Houndoom| +75<br>HP| +18%Physical DMG<br>+22%MAgical DMG| +5Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Houndoom<br>Mega| +75<br>HP| +18%Physical DMG<br>+28%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.6<br>Spd|
-| Kingdra| +75<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Phanpy| +90<br>HP| +12%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Donphan| +90<br>HP| +24%Physical DMG<br>+12%MAgical DMG| +12Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Porygon2| +85<br>HP| +16%Physical DMG<br>+21%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Stantler| +73<br>HP| +19%Physical DMG<br>+17%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Smeargle| +55<br>HP| +04%Physical DMG<br>+04%MAgical DMG| +3Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Tyrogue| +35<br>HP| +07%Physical DMG<br>+07%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Hitmontop| +50<br>HP| +19%Physical DMG<br>+07%MAgical DMG| +9Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Smoochum| +45<br>HP| +06%Physical DMG<br>+17%MAgical DMG| +1Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Elekid| +45<br>HP| +12%Physical DMG<br>+13%MAgical DMG| +3Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Magby| +45<br>HP| +15%Physical DMG<br>+14%MAgical DMG| +3Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Miltank| +95<br>HP| +16%Physical DMG<br>+08%MAgical DMG| +10Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Blissey| +255<br>HP| +02%Physical DMG<br>+15%MAgical DMG| +1Physical Def<br>+13Magical Def| +0.3<br>Spd|
-| Raikou| +90<br>HP| +17%Physical DMG<br>+23%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.6<br>Spd|
-| Entei| +115<br>HP| +23%Physical DMG<br>+18%MAgical DMG| +8Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Suicune| +100<br>HP| +15%Physical DMG<br>+18%MAgical DMG| +11Physical Def<br>+11Magical Def| +0.4<br>Spd|
-| Larvitar| +50<br>HP| +12%Physical DMG<br>+09%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Pupitar| +70<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Tyranitar| +100<br>HP| +26%Physical DMG<br>+19%MAgical DMG| +11Physical Def<br>+10Magical Def| +0.3<br>Spd|
-| Tyranitar<br>Mega| +100<br>HP| +3%Physical DMG<br>+19%MAgical DMG| +15Physical Def<br>+12Magical Def| +0.4<br>Spd|
-| Lugia| +106<br>HP| +18%Physical DMG<br>+18%MAgical DMG| +13Physical Def<br>+15Magical Def| +0.6<br>Spd|
-| Ho-oh| +106<br>HP| +26%Physical DMG<br>+22%MAgical DMG| +9Physical Def<br>+15Magical Def| +0.5<br>Spd|
-| Celebi| +100<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Treecko| +40<br>HP| +09%Physical DMG<br>+13%MAgical DMG| +3Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Grovyle| +50<br>HP| +13%Physical DMG<br>+17%MAgical DMG| +4Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Sceptile| +70<br>HP| +17%Physical DMG<br>+21%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Sceptile<br>Mega| +70<br>HP| +22%Physical DMG<br>+29%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.7<br>Spd|
-| Torchic| +45<br>HP| +12%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Combusken| +60<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Blaziken| +80<br>HP| +24%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Blaziken<br>Mega| +80<br>HP| +3%Physical DMG<br>+26%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Mudkip| +50<br>HP| +14%Physical DMG<br>+1%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Marshtomp| +70<br>HP| +17%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Swampert| +100<br>HP| +22%Physical DMG<br>+17%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Swampert<br>Mega| +100<br>HP| +3%Physical DMG<br>+19%MAgical DMG| +11Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Poochyena| +35<br>HP| +11%Physical DMG<br>+06%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Mightyena| +70<br>HP| +18%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Zigzagoon| +38<br>HP| +06%Physical DMG<br>+06%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Zigzagoon<br>Galar| +38<br>HP| +06%Physical DMG<br>+06%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Linoone| +78<br>HP| +14%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Linoone<br>Galar| +78<br>HP| +14%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Wurmple| +45<br>HP| +09%Physical DMG<br>+04%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Silcoon| +50<br>HP| +07%Physical DMG<br>+05%MAgical DMG| +5Physical Def<br>+2Magical Def| +0.1<br>Spd|
-| Beautifly| +60<br>HP| +14%Physical DMG<br>+2%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Cascoon| +50<br>HP| +07%Physical DMG<br>+05%MAgical DMG| +5Physical Def<br>+2Magical Def| +0.1<br>Spd|
-| Dustox| +60<br>HP| +1%Physical DMG<br>+1%MAgical DMG| +7Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Lotad| +40<br>HP| +06%Physical DMG<br>+08%MAgical DMG| +3Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Lombre| +60<br>HP| +1%Physical DMG<br>+12%MAgical DMG| +5Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Ludicolo| +80<br>HP| +14%Physical DMG<br>+18%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.3<br>Spd|
-| Seedot| +40<br>HP| +08%Physical DMG<br>+06%MAgical DMG| +5Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Nuzleaf| +70<br>HP| +14%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Shiftry| +90<br>HP| +2%Physical DMG<br>+18%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Taillow| +40<br>HP| +11%Physical DMG<br>+06%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.4<br>Spd|
-| Swellow| +60<br>HP| +17%Physical DMG<br>+15%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.6<br>Spd|
-| Wingull| +40<br>HP| +06%Physical DMG<br>+11%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.4<br>Spd|
-| Pelipper| +60<br>HP| +1%Physical DMG<br>+19%MAgical DMG| +10Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Ralts| +28<br>HP| +05%Physical DMG<br>+09%MAgical DMG| +2Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Kirlia| +38<br>HP| +07%Physical DMG<br>+13%MAgical DMG| +3Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Gardevoir| +68<br>HP| +13%Physical DMG<br>+25%MAgical DMG| +6Physical Def<br>+11Magical Def| +0.4<br>Spd|
-| Gardevoir<br>Mega| +68<br>HP| +17%Physical DMG<br>+3%MAgical DMG| +6Physical Def<br>+13Magical Def| +0.5<br>Spd|
-| Surskit| +40<br>HP| +06%Physical DMG<br>+1%MAgical DMG| +3Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Masquerain| +70<br>HP| +12%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Shroomish| +60<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Breloom| +60<br>HP| +26%Physical DMG<br>+12%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Slakoth| +60<br>HP| +12%Physical DMG<br>+07%MAgical DMG| +6Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Vigoroth| +80<br>HP| +16%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Slaking| +150<br>HP| +3%Physical DMG<br>+19%MAgical DMG| +10Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Nincada| +31<br>HP| +09%Physical DMG<br>+06%MAgical DMG| +9Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Ninjask| +61<br>HP| +18%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.8<br>Spd|
-| Shedinja| +1<br>HP| +18%Physical DMG<br>+06%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Whismur| +64<br>HP| +1%Physical DMG<br>+1%MAgical DMG| +2Physical Def<br>+2Magical Def| +0.1<br>Spd|
-| Loudred| +84<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Exploud| +104<br>HP| +18%Physical DMG<br>+18%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Makuhita| +72<br>HP| +12%Physical DMG<br>+04%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Hariyama| +144<br>HP| +24%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Azurill| +50<br>HP| +04%Physical DMG<br>+04%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Nosepass| +30<br>HP| +09%Physical DMG<br>+09%MAgical DMG| +13Physical Def<br>+9Magical Def| +0.1<br>Spd|
-| Skitty| +50<br>HP| +09%Physical DMG<br>+07%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Delcatty| +70<br>HP| +13%Physical DMG<br>+11%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Sableye| +50<br>HP| +15%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Sableye<br>Mega| +50<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +12Physical Def<br>+11Magical Def| +0.1<br>Spd|
-| Mawile| +50<br>HP| +17%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Mawile<br>Mega| +50<br>HP| +21%Physical DMG<br>+11%MAgical DMG| +12Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Aron| +50<br>HP| +14%Physical DMG<br>+08%MAgical DMG| +10Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Lairon| +60<br>HP| +18%Physical DMG<br>+1%MAgical DMG| +14Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Aggron| +70<br>HP| +22%Physical DMG<br>+12%MAgical DMG| +18Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Aggron<br>Mega| +70<br>HP| +28%Physical DMG<br>+12%MAgical DMG| +23Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Meditite| +30<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Medicham| +60<br>HP| +12%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Medicham<br>Mega| +60<br>HP| +2%Physical DMG<br>+16%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Electrike| +40<br>HP| +09%Physical DMG<br>+13%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Manectric| +70<br>HP| +15%Physical DMG<br>+21%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Manectric<br>Mega| +70<br>HP| +15%Physical DMG<br>+27%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.7<br>Spd|
-| Plusle| +60<br>HP| +1%Physical DMG<br>+17%MAgical DMG| +4Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Minun| +60<br>HP| +08%Physical DMG<br>+15%MAgical DMG| +5Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Volbeat| +65<br>HP| +14%Physical DMG<br>+09%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Illumise| +65<br>HP| +09%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Roselia| +50<br>HP| +12%Physical DMG<br>+2%MAgical DMG| +4Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Gulpin| +70<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Swalot| +100<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Carvanha| +45<br>HP| +18%Physical DMG<br>+13%MAgical DMG| +2Physical Def<br>+2Magical Def| +0.3<br>Spd|
-| Sharpedo| +70<br>HP| +24%Physical DMG<br>+19%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.5<br>Spd|
-| Sharpedo<br>Mega| +70<br>HP| +28%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Wailmer| +130<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Wailord| +170<br>HP| +18%Physical DMG<br>+18%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Numel| +60<br>HP| +12%Physical DMG<br>+13%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Camerupt| +70<br>HP| +2%Physical DMG<br>+21%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Camerupt<br>Mega| +70<br>HP| +24%Physical DMG<br>+29%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.1<br>Spd|
-| Torkoal| +70<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +14Physical Def<br>+7Magical Def| +0.1<br>Spd|
-| Spoink| +60<br>HP| +05%Physical DMG<br>+14%MAgical DMG| +3Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Grumpig| +80<br>HP| +09%Physical DMG<br>+18%MAgical DMG| +6Physical Def<br>+11Magical Def| +0.4<br>Spd|
-| Spinda| +60<br>HP| +12%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Trapinch| +45<br>HP| +2%Physical DMG<br>+09%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Vibrava| +50<br>HP| +14%Physical DMG<br>+1%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Flygon| +80<br>HP| +2%Physical DMG<br>+16%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Cacnea| +50<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Cacturne| +70<br>HP| +23%Physical DMG<br>+23%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Swablu| +45<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Altaria| +75<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +9Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Altaria<br>Mega| +75<br>HP| +22%Physical DMG<br>+22%MAgical DMG| +11Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Zangoose| +73<br>HP| +23%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Seviper| +73<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Lunatone| +90<br>HP| +11%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Solrock| +90<br>HP| +19%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Barboach| +50<br>HP| +09%Physical DMG<br>+09%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Whiscash| +110<br>HP| +15%Physical DMG<br>+15%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Corphish| +43<br>HP| +16%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Crawdaunt| +63<br>HP| +24%Physical DMG<br>+18%MAgical DMG| +8Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Baltoy| +40<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Claydol| +60<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +10Physical Def<br>+12Magical Def| +0.4<br>Spd|
-| Lileep| +66<br>HP| +08%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Cradily| +86<br>HP| +16%Physical DMG<br>+16%MAgical DMG| +9Physical Def<br>+10Magical Def| +0.2<br>Spd|
-| Anorith| +45<br>HP| +19%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Armaldo| +75<br>HP| +25%Physical DMG<br>+14%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Feebas| +20<br>HP| +03%Physical DMG<br>+02%MAgical DMG| +2Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Milotic| +95<br>HP| +12%Physical DMG<br>+2%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.4<br>Spd|
-| Castform| +70<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Castform<br>Sunny| +70<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Castform<br>Rainy| +70<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Castform<br>Snowy| +70<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Kecleon| +60<br>HP| +18%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.2<br>Spd|
-| Shuppet| +44<br>HP| +15%Physical DMG<br>+12%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Banette| +64<br>HP| +23%Physical DMG<br>+16%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Banette<br>Mega| +64<br>HP| +3%Physical DMG<br>+18%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Duskull| +20<br>HP| +08%Physical DMG<br>+06%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.1<br>Spd|
-| Dusclops| +40<br>HP| +14%Physical DMG<br>+12%MAgical DMG| +13Physical Def<br>+13Magical Def| +0.1<br>Spd|
-| Tropius| +99<br>HP| +13%Physical DMG<br>+14%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Chimecho| +75<br>HP| +1%Physical DMG<br>+19%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Absol| +65<br>HP| +26%Physical DMG<br>+15%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Absol<br>Mega| +65<br>HP| +3%Physical DMG<br>+23%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Wynaut| +95<br>HP| +04%Physical DMG<br>+04%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Snorunt| +50<br>HP| +1%Physical DMG<br>+1%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Glalie| +80<br>HP| +16%Physical DMG<br>+16%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Glalie<br>Mega| +80<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Spheal| +70<br>HP| +08%Physical DMG<br>+11%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Sealeo| +90<br>HP| +12%Physical DMG<br>+15%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Walrein| +110<br>HP| +16%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Clamperl| +35<br>HP| +12%Physical DMG<br>+14%MAgical DMG| +8Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Huntail| +55<br>HP| +2%Physical DMG<br>+18%MAgical DMG| +10Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Gorebyss| +55<br>HP| +16%Physical DMG<br>+22%MAgical DMG| +10Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Relicanth| +100<br>HP| +18%Physical DMG<br>+09%MAgical DMG| +13Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Luvdisc| +43<br>HP| +06%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Bagon| +45<br>HP| +15%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Shelgon| +65<br>HP| +19%Physical DMG<br>+12%MAgical DMG| +10Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Salamence| +95<br>HP| +27%Physical DMG<br>+22%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Salamence<br>Mega| +95<br>HP| +29%Physical DMG<br>+24%MAgical DMG| +13Physical Def<br>+9Magical Def| +0.6<br>Spd|
-| Beldum| +40<br>HP| +11%Physical DMG<br>+07%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Metang| +60<br>HP| +15%Physical DMG<br>+11%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Metagross| +80<br>HP| +27%Physical DMG<br>+19%MAgical DMG| +13Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Metagross<br>Mega| +80<br>HP| +29%Physical DMG<br>+21%MAgical DMG| +15Physical Def<br>+11Magical Def| +0.6<br>Spd|
-| Regirock| +80<br>HP| +2%Physical DMG<br>+1%MAgical DMG| +20Physical Def<br>+10Magical Def| +0.2<br>Spd|
-| Regice| +80<br>HP| +1%Physical DMG<br>+2%MAgical DMG| +10Physical Def<br>+20Magical Def| +0.2<br>Spd|
-| Registeel| +80<br>HP| +15%Physical DMG<br>+15%MAgical DMG| +15Physical Def<br>+15Magical Def| +0.2<br>Spd|
-| Latias| +80<br>HP| +16%Physical DMG<br>+22%MAgical DMG| +9Physical Def<br>+13Magical Def| +0.6<br>Spd|
-| Latias<br>Mega| +80<br>HP| +2%Physical DMG<br>+28%MAgical DMG| +12Physical Def<br>+15Magical Def| +0.6<br>Spd|
-| Latios| +80<br>HP| +18%Physical DMG<br>+26%MAgical DMG| +8Physical Def<br>+11Magical Def| +0.6<br>Spd|
-| Latios<br>Mega| +80<br>HP| +26%Physical DMG<br>+3%MAgical DMG| +10Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Kyogre| +100<br>HP| +2%Physical DMG<br>+3%MAgical DMG| +9Physical Def<br>+14Magical Def| +0.5<br>Spd|
-| Kyogre<br>Primal| +100<br>HP| +3%Physical DMG<br>+3%MAgical DMG| +9Physical Def<br>+16Magical Def| +0.5<br>Spd|
-| Groudon| +100<br>HP| +3%Physical DMG<br>+2%MAgical DMG| +14Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Groudon<br>Primal| +100<br>HP| +3%Physical DMG<br>+3%MAgical DMG| +16Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Rayquaza| +105<br>HP| +3%Physical DMG<br>+3%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Rayquaza<br>Mega| +105<br>HP| +3%Physical DMG<br>+3%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.6<br>Spd|
-| Jirachi| +100<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Deoxys| +50<br>HP| +3%Physical DMG<br>+3%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.8<br>Spd|
-| Deoxys<br>Attack| +50<br>HP| +3%Physical DMG<br>+3%MAgical DMG| +2Physical Def<br>+2Magical Def| +0.8<br>Spd|
-| Deoxys<br>Defense| +50<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +16Physical Def<br>+16Magical Def| +0.5<br>Spd|
-| Deoxys<br>Speed| +50<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.9<br>Spd|
-| Turtwig| +55<br>HP| +13%Physical DMG<br>+09%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Grotle| +75<br>HP| +17%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Torterra| +95<br>HP| +21%Physical DMG<br>+15%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Chimchar| +44<br>HP| +11%Physical DMG<br>+11%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Monferno| +64<br>HP| +15%Physical DMG<br>+15%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Infernape| +76<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Piplup| +53<br>HP| +1%Physical DMG<br>+12%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Prinplup| +64<br>HP| +13%Physical DMG<br>+16%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Empoleon| +84<br>HP| +17%Physical DMG<br>+22%MAgical DMG| +8Physical Def<br>+10Magical Def| +0.3<br>Spd|
-| Starly| +40<br>HP| +11%Physical DMG<br>+06%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Staravia| +55<br>HP| +15%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Staraptor| +85<br>HP| +24%Physical DMG<br>+1%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Bidoof| +59<br>HP| +09%Physical DMG<br>+07%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Bibarel| +79<br>HP| +17%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Kricketot| +37<br>HP| +05%Physical DMG<br>+05%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Kricketune| +77<br>HP| +17%Physical DMG<br>+11%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Shinx| +45<br>HP| +13%Physical DMG<br>+08%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Luxio| +60<br>HP| +17%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Luxray| +80<br>HP| +24%Physical DMG<br>+19%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Budew| +40<br>HP| +06%Physical DMG<br>+1%MAgical DMG| +3Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Roserade| +60<br>HP| +14%Physical DMG<br>+25%MAgical DMG| +6Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Cranidos| +67<br>HP| +25%Physical DMG<br>+06%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Rampardos| +97<br>HP| +3%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Shieldon| +30<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +11Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Bastiodon| +60<br>HP| +1%Physical DMG<br>+09%MAgical DMG| +16Physical Def<br>+13Magical Def| +0.1<br>Spd|
-| Burmy<br>Plant Cloak| +40<br>HP| +05%Physical DMG<br>+05%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Burmy<br>Sandy Cloak| +40<br>HP| +05%Physical DMG<br>+05%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Burmy<br>Trash Cloak| +40<br>HP| +05%Physical DMG<br>+05%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Wormadam<br>Plant Cloak| +60<br>HP| +11%Physical DMG<br>+15%MAgical DMG| +8Physical Def<br>+10Magical Def| +0.2<br>Spd|
-| Wormadam<br>Sandy Cloak| +60<br>HP| +15%Physical DMG<br>+11%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Wormadam<br>Trash Cloak| +60<br>HP| +13%Physical DMG<br>+13%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Mothim| +70<br>HP| +18%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Combee| +30<br>HP| +06%Physical DMG<br>+06%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Vespiquen| +70<br>HP| +16%Physical DMG<br>+16%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.2<br>Spd|
-| Pachirisu| +60<br>HP| +09%Physical DMG<br>+09%MAgical DMG| +7Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Buizel| +55<br>HP| +13%Physical DMG<br>+12%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.4<br>Spd|
-| Floatzel| +85<br>HP| +21%Physical DMG<br>+17%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.6<br>Spd|
-| Cherubi| +45<br>HP| +07%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Cherrim<br>Overcast| +70<br>HP| +12%Physical DMG<br>+17%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Cherrim<br>Sunshine| +70<br>HP| +12%Physical DMG<br>+17%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Shellos<br>West Sea| +76<br>HP| +09%Physical DMG<br>+11%MAgical DMG| +4Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Shellos<br>East Sea| +76<br>HP| +09%Physical DMG<br>+11%MAgical DMG| +4Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Gastrodon<br>West Sea| +111<br>HP| +16%Physical DMG<br>+18%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Gastrodon<br>East Sea| +111<br>HP| +16%Physical DMG<br>+18%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Ambipom| +75<br>HP| +2%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Drifloon| +90<br>HP| +1%Physical DMG<br>+12%MAgical DMG| +3Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Drifblim| +150<br>HP| +16%Physical DMG<br>+18%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Buneary| +55<br>HP| +13%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Lopunny| +65<br>HP| +15%Physical DMG<br>+1%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Lopunny<br>Mega| +65<br>HP| +27%Physical DMG<br>+1%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.7<br>Spd|
-| Mismagius| +60<br>HP| +12%Physical DMG<br>+21%MAgical DMG| +6Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Honchkrow| +100<br>HP| +25%Physical DMG<br>+21%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Glameow| +49<br>HP| +11%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.4<br>Spd|
-| Purugly| +71<br>HP| +16%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.6<br>Spd|
-| Chingling| +45<br>HP| +06%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Stunky| +63<br>HP| +12%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Skuntank| +103<br>HP| +18%Physical DMG<br>+14%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Bronzor| +57<br>HP| +04%Physical DMG<br>+04%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Bronzong| +67<br>HP| +17%Physical DMG<br>+15%MAgical DMG| +11Physical Def<br>+11Magical Def| +0.2<br>Spd|
-| Bonsly| +50<br>HP| +16%Physical DMG<br>+02%MAgical DMG| +9Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Mime Jr.| +20<br>HP| +05%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Happiny| +100<br>HP| +01%Physical DMG<br>+03%MAgical DMG| +0Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Chatot| +76<br>HP| +13%Physical DMG<br>+18%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.5<br>Spd|
-| Spiritomb| +50<br>HP| +18%Physical DMG<br>+18%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.2<br>Spd|
-| Gible| +58<br>HP| +14%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Gabite| +68<br>HP| +18%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Garchomp| +108<br>HP| +26%Physical DMG<br>+16%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Garchomp<br>Mega| +108<br>HP| +3%Physical DMG<br>+24%MAgical DMG| +11Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Munchlax| +135<br>HP| +17%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+8Magical Def| +0.0<br>Spd|
-| Riolu| +40<br>HP| +14%Physical DMG<br>+07%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Lucario| +70<br>HP| +22%Physical DMG<br>+23%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Lucario<br>Mega| +70<br>HP| +29%Physical DMG<br>+28%MAgical DMG| +8Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Hippopotas| +68<br>HP| +14%Physical DMG<br>+07%MAgical DMG| +7Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Hippowdon| +108<br>HP| +22%Physical DMG<br>+13%MAgical DMG| +11Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Skorupi| +40<br>HP| +1%Physical DMG<br>+06%MAgical DMG| +9Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Drapion| +70<br>HP| +18%Physical DMG<br>+12%MAgical DMG| +11Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Croagunk| +48<br>HP| +12%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Toxicroak| +83<br>HP| +21%Physical DMG<br>+17%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Carnivine| +74<br>HP| +2%Physical DMG<br>+18%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Finneon| +49<br>HP| +09%Physical DMG<br>+09%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Lumineon| +69<br>HP| +13%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Mantyke| +45<br>HP| +04%Physical DMG<br>+12%MAgical DMG| +5Physical Def<br>+12Magical Def| +0.2<br>Spd|
-| Snover| +60<br>HP| +12%Physical DMG<br>+12%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Abomasnow| +90<br>HP| +18%Physical DMG<br>+18%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Abomasnow<br>Mega| +90<br>HP| +26%Physical DMG<br>+26%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.1<br>Spd|
-| Weavile| +70<br>HP| +24%Physical DMG<br>+09%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Magnezone| +70<br>HP| +14%Physical DMG<br>+26%MAgical DMG| +11Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Lickilicky| +110<br>HP| +17%Physical DMG<br>+16%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Rhyperior| +115<br>HP| +28%Physical DMG<br>+11%MAgical DMG| +13Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Tangrowth| +100<br>HP| +2%Physical DMG<br>+22%MAgical DMG| +12Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Electivire| +75<br>HP| +24%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Magmortar| +75<br>HP| +19%Physical DMG<br>+25%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Togekiss| +85<br>HP| +1%Physical DMG<br>+24%MAgical DMG| +9Physical Def<br>+11Magical Def| +0.4<br>Spd|
-| Yanmega| +86<br>HP| +15%Physical DMG<br>+23%MAgical DMG| +8Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Leafeon| +65<br>HP| +22%Physical DMG<br>+12%MAgical DMG| +13Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Glaceon| +65<br>HP| +12%Physical DMG<br>+26%MAgical DMG| +11Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Gliscor| +75<br>HP| +19%Physical DMG<br>+09%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Mamoswine| +110<br>HP| +26%Physical DMG<br>+14%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Porygon-Z| +85<br>HP| +16%Physical DMG<br>+27%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Gallade| +68<br>HP| +25%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+11Magical Def| +0.4<br>Spd|
-| Gallade<br>Mega| +68<br>HP| +3%Physical DMG<br>+13%MAgical DMG| +9Physical Def<br>+11Magical Def| +0.6<br>Spd|
-| Probopass| +60<br>HP| +11%Physical DMG<br>+15%MAgical DMG| +14Physical Def<br>+15Magical Def| +0.2<br>Spd|
-| Dusknoir| +45<br>HP| +2%Physical DMG<br>+13%MAgical DMG| +13Physical Def<br>+13Magical Def| +0.2<br>Spd|
-| Froslass| +70<br>HP| +16%Physical DMG<br>+16%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Rotom| +50<br>HP| +1%Physical DMG<br>+19%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Rotom<br>Heat| +50<br>HP| +13%Physical DMG<br>+21%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Rotom<br>Wash| +50<br>HP| +13%Physical DMG<br>+21%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Rotom<br>Frost| +50<br>HP| +13%Physical DMG<br>+21%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Rotom<br>Fan| +50<br>HP| +13%Physical DMG<br>+21%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Rotom<br>Mow| +50<br>HP| +13%Physical DMG<br>+21%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Uxie| +75<br>HP| +15%Physical DMG<br>+15%MAgical DMG| +13Physical Def<br>+13Magical Def| +0.5<br>Spd|
-| Mesprit| +80<br>HP| +21%Physical DMG<br>+21%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Azelf| +75<br>HP| +25%Physical DMG<br>+25%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Dialga| +100<br>HP| +24%Physical DMG<br>+3%MAgical DMG| +12Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Palkia| +90<br>HP| +24%Physical DMG<br>+3%MAgical DMG| +10Physical Def<br>+12Magical Def| +0.5<br>Spd|
-| Heatran| +91<br>HP| +18%Physical DMG<br>+26%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Regigigas| +110<br>HP| +3%Physical DMG<br>+16%MAgical DMG| +11Physical Def<br>+11Magical Def| +0.5<br>Spd|
-| Giratina| +150<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.5<br>Spd|
-| Giratina<br>Origin| +150<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Cresselia| +120<br>HP| +14%Physical DMG<br>+15%MAgical DMG| +12Physical Def<br>+13Magical Def| +0.4<br>Spd|
-| Phione| +80<br>HP| +16%Physical DMG<br>+16%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Manaphy| +100<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Darkrai| +70<br>HP| +18%Physical DMG<br>+27%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.6<br>Spd|
-| Shaymin| +100<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Shaymin<br>Sky| +100<br>HP| +2%Physical DMG<br>+24%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Arceus| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Fire| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Water| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Electric| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Grass| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Ice| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Fighting| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Poison| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Ground| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Flying| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Psychic| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Bug| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Rock| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Ghost| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Dragon| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Dark| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Steel| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Arceus<br>Fairy| +120<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Victini| +100<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Snivy| +45<br>HP| +09%Physical DMG<br>+09%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Servine| +60<br>HP| +12%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Serperior| +75<br>HP| +15%Physical DMG<br>+15%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.6<br>Spd|
-| Tepig| +65<br>HP| +12%Physical DMG<br>+09%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Pignite| +90<br>HP| +18%Physical DMG<br>+14%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Emboar| +110<br>HP| +24%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Oshawott| +55<br>HP| +11%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Dewott| +75<br>HP| +15%Physical DMG<br>+16%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Samurott| +95<br>HP| +2%Physical DMG<br>+21%MAgical DMG| +8Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Patrat| +45<br>HP| +11%Physical DMG<br>+07%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Watchog| +60<br>HP| +17%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Lillipup| +45<br>HP| +12%Physical DMG<br>+05%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Herdier| +65<br>HP| +16%Physical DMG<br>+07%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Stoutland| +85<br>HP| +22%Physical DMG<br>+09%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Purrloin| +41<br>HP| +1%Physical DMG<br>+1%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Liepard| +64<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Pansage| +50<br>HP| +1%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Simisage| +75<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Pansear| +50<br>HP| +1%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Simisear| +75<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Panpour| +50<br>HP| +1%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Simipour| +75<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Munna| +76<br>HP| +05%Physical DMG<br>+13%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Musharna| +116<br>HP| +11%Physical DMG<br>+21%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.1<br>Spd|
-| Pidove| +50<br>HP| +11%Physical DMG<br>+07%MAgical DMG| +5Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Tranquill| +62<br>HP| +15%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Unfezant<br>M| +80<br>HP| +23%Physical DMG<br>+13%MAgical DMG| +8Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Unfezant<br>F| +80<br>HP| +23%Physical DMG<br>+13%MAgical DMG| +8Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Blitzle| +45<br>HP| +12%Physical DMG<br>+1%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.4<br>Spd|
-| Zebstrika| +75<br>HP| +2%Physical DMG<br>+16%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Roggenrola| +55<br>HP| +15%Physical DMG<br>+05%MAgical DMG| +8Physical Def<br>+2Magical Def| +0.1<br>Spd|
-| Boldore| +70<br>HP| +21%Physical DMG<br>+1%MAgical DMG| +10Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Gigalith| +85<br>HP| +27%Physical DMG<br>+12%MAgical DMG| +13Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Woobat| +65<br>HP| +09%Physical DMG<br>+11%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Swoobat| +67<br>HP| +11%Physical DMG<br>+15%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.6<br>Spd|
-| Drilbur| +60<br>HP| +17%Physical DMG<br>+06%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Excadrill| +110<br>HP| +27%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Audino| +103<br>HP| +12%Physical DMG<br>+12%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Audino<br>Mega| +103<br>HP| +12%Physical DMG<br>+16%MAgical DMG| +12Physical Def<br>+12Magical Def| +0.2<br>Spd|
-| Timburr| +75<br>HP| +16%Physical DMG<br>+05%MAgical DMG| +5Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Gurdurr| +85<br>HP| +21%Physical DMG<br>+08%MAgical DMG| +8Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Conkeldurr| +105<br>HP| +28%Physical DMG<br>+11%MAgical DMG| +9Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Tympole| +50<br>HP| +1%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Palpitoad| +75<br>HP| +13%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Seismitoad| +105<br>HP| +19%Physical DMG<br>+17%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Throh| +120<br>HP| +2%Physical DMG<br>+06%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Sawk| +75<br>HP| +25%Physical DMG<br>+06%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Sewaddle| +45<br>HP| +1%Physical DMG<br>+08%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Swadloon| +55<br>HP| +12%Physical DMG<br>+1%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Leavanny| +75<br>HP| +2%Physical DMG<br>+14%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Venipede| +30<br>HP| +09%Physical DMG<br>+06%MAgical DMG| +5Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Whirlipede| +40<br>HP| +11%Physical DMG<br>+08%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Scolipede| +60<br>HP| +2%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Cottonee| +40<br>HP| +05%Physical DMG<br>+07%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Whimsicott| +60<br>HP| +13%Physical DMG<br>+15%MAgical DMG| +8Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Petilil| +45<br>HP| +07%Physical DMG<br>+14%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Lilligant| +70<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Basculin<br>Red Stripe| +70<br>HP| +18%Physical DMG<br>+16%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Basculin<br>Blue Stripe| +70<br>HP| +18%Physical DMG<br>+16%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Sandile| +50<br>HP| +14%Physical DMG<br>+07%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Krokorok| +60<br>HP| +16%Physical DMG<br>+09%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Krookodile| +95<br>HP| +23%Physical DMG<br>+13%MAgical DMG| +8Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Darumaka| +70<br>HP| +18%Physical DMG<br>+03%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Darumaka<br>Galar| +70<br>HP| +18%Physical DMG<br>+03%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Darmanitan| +105<br>HP| +28%Physical DMG<br>+06%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Darmanitan<br>Zen Mode| +105<br>HP| +06%Physical DMG<br>+28%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.3<br>Spd|
-| Darmanitan<br>Galar| +105<br>HP| +28%Physical DMG<br>+06%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Darmanitan<br>Galar Zen Mode| +105<br>HP| +3%Physical DMG<br>+06%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.7<br>Spd|
-| Maractus| +75<br>HP| +17%Physical DMG<br>+21%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Dwebble| +50<br>HP| +13%Physical DMG<br>+07%MAgical DMG| +8Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Crustle| +70<br>HP| +21%Physical DMG<br>+13%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Scraggy| +50<br>HP| +15%Physical DMG<br>+07%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Scrafty| +65<br>HP| +18%Physical DMG<br>+09%MAgical DMG| +11Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Sigilyph| +72<br>HP| +11%Physical DMG<br>+2%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Yamask| +38<br>HP| +06%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Yamask<br>Galar| +38<br>HP| +06%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Cofagrigus| +58<br>HP| +1%Physical DMG<br>+19%MAgical DMG| +14Physical Def<br>+10Magical Def| +0.1<br>Spd|
-| Tirtouga| +54<br>HP| +15%Physical DMG<br>+1%MAgical DMG| +10Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Carracosta| +74<br>HP| +21%Physical DMG<br>+16%MAgical DMG| +13Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Archen| +55<br>HP| +22%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Archeops| +75<br>HP| +28%Physical DMG<br>+22%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Trubbish| +50<br>HP| +1%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Garbodor| +80<br>HP| +19%Physical DMG<br>+12%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Garbodor<br>Gigantamax| +80<br>HP| +19%Physical DMG<br>+12%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Zorua| +40<br>HP| +13%Physical DMG<br>+16%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Zoroark| +60<br>HP| +21%Physical DMG<br>+24%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Minccino| +55<br>HP| +1%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Cinccino| +75<br>HP| +19%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Gothita| +45<br>HP| +06%Physical DMG<br>+11%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Gothorita| +60<br>HP| +09%Physical DMG<br>+15%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Gothitelle| +70<br>HP| +11%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Solosis| +45<br>HP| +06%Physical DMG<br>+21%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Duosion| +65<br>HP| +08%Physical DMG<br>+25%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Reuniclus| +110<br>HP| +13%Physical DMG<br>+25%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Ducklett| +62<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Swanna| +75<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Vanillite| +36<br>HP| +1%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Vanillish| +51<br>HP| +13%Physical DMG<br>+16%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Vanilluxe| +71<br>HP| +19%Physical DMG<br>+22%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Deerling<br>Spring| +60<br>HP| +12%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Deerling<br>Summer| +60<br>HP| +12%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Deerling<br>Autumn| +60<br>HP| +12%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Deerling<br>Winter| +60<br>HP| +12%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Sawsbuck<br>Spring| +80<br>HP| +2%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Sawsbuck<br>Summer| +80<br>HP| +2%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Sawsbuck<br>Autumn| +80<br>HP| +2%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Sawsbuck<br>Winter| +80<br>HP| +2%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Emolga| +55<br>HP| +15%Physical DMG<br>+15%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Karrablast| +50<br>HP| +15%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Escavalier| +70<br>HP| +27%Physical DMG<br>+12%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.1<br>Spd|
-| Foongus| +69<br>HP| +11%Physical DMG<br>+11%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Amoonguss| +114<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Frillish<br>M| +55<br>HP| +08%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Frillish<br>F| +55<br>HP| +08%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Jellicent<br>M| +100<br>HP| +12%Physical DMG<br>+17%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.3<br>Spd|
-| Jellicent<br>F| +100<br>HP| +12%Physical DMG<br>+17%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.3<br>Spd|
-| Alomomola| +165<br>HP| +15%Physical DMG<br>+08%MAgical DMG| +8Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Joltik| +50<br>HP| +09%Physical DMG<br>+11%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Galvantula| +70<br>HP| +15%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Ferroseed| +44<br>HP| +1%Physical DMG<br>+04%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Ferrothorn| +74<br>HP| +18%Physical DMG<br>+1%MAgical DMG| +13Physical Def<br>+11Magical Def| +0.1<br>Spd|
-| Klink| +40<br>HP| +11%Physical DMG<br>+09%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Klang| +60<br>HP| +16%Physical DMG<br>+14%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Klinklang| +60<br>HP| +2%Physical DMG<br>+14%MAgical DMG| +11Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Tynamo| +35<br>HP| +11%Physical DMG<br>+09%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Eelektrik| +65<br>HP| +17%Physical DMG<br>+15%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Eelektross| +85<br>HP| +23%Physical DMG<br>+21%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Elgyem| +55<br>HP| +11%Physical DMG<br>+17%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Beheeyem| +75<br>HP| +15%Physical DMG<br>+25%MAgical DMG| +7Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Litwick| +50<br>HP| +06%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Lampent| +60<br>HP| +08%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Chandelure| +60<br>HP| +11%Physical DMG<br>+29%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Axew| +46<br>HP| +17%Physical DMG<br>+06%MAgical DMG| +6Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Fraxure| +66<br>HP| +23%Physical DMG<br>+08%MAgical DMG| +7Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Haxorus| +76<br>HP| +29%Physical DMG<br>+12%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Cubchoo| +55<br>HP| +14%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Beartic| +95<br>HP| +26%Physical DMG<br>+14%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Cryogonal| +80<br>HP| +1%Physical DMG<br>+19%MAgical DMG| +5Physical Def<br>+13Magical Def| +0.5<br>Spd|
-| Shelmet| +50<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Accelgor| +80<br>HP| +14%Physical DMG<br>+2%MAgical DMG| +4Physical Def<br>+6Magical Def| +0.7<br>Spd|
-| Stunfisk| +109<br>HP| +13%Physical DMG<br>+16%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Stunfisk<br>Galar| +109<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Mienfoo| +45<br>HP| +17%Physical DMG<br>+11%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Mienshao| +65<br>HP| +25%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Druddigon| +77<br>HP| +24%Physical DMG<br>+12%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Golett| +59<br>HP| +14%Physical DMG<br>+07%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Golurk| +89<br>HP| +24%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Pawniard| +45<br>HP| +17%Physical DMG<br>+08%MAgical DMG| +7Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Bisharp| +65<br>HP| +25%Physical DMG<br>+12%MAgical DMG| +10Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Bouffalant| +95<br>HP| +22%Physical DMG<br>+08%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Rufflet| +70<br>HP| +16%Physical DMG<br>+07%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Braviary| +100<br>HP| +24%Physical DMG<br>+11%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Vullaby| +70<br>HP| +11%Physical DMG<br>+09%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Mandibuzz| +110<br>HP| +13%Physical DMG<br>+11%MAgical DMG| +10Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Heatmor| +85<br>HP| +19%Physical DMG<br>+21%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Durant| +58<br>HP| +21%Physical DMG<br>+09%MAgical DMG| +11Physical Def<br>+4Magical Def| +0.5<br>Spd|
-| Deino| +52<br>HP| +13%Physical DMG<br>+09%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Zweilous| +72<br>HP| +17%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Hydreigon| +92<br>HP| +21%Physical DMG<br>+25%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Larvesta| +55<br>HP| +17%Physical DMG<br>+1%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Volcarona| +85<br>HP| +12%Physical DMG<br>+27%MAgical DMG| +6Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Cobalion| +91<br>HP| +18%Physical DMG<br>+18%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Terrakion| +91<br>HP| +25%Physical DMG<br>+14%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Virizion| +91<br>HP| +18%Physical DMG<br>+18%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.5<br>Spd|
-| Tornadus| +79<br>HP| +23%Physical DMG<br>+25%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Tornadus<br>Therian| +79<br>HP| +2%Physical DMG<br>+22%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.6<br>Spd|
-| Thundurus| +79<br>HP| +23%Physical DMG<br>+25%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Thundurus<br>Therian| +79<br>HP| +21%Physical DMG<br>+29%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Reshiram| +100<br>HP| +24%Physical DMG<br>+3%MAgical DMG| +10Physical Def<br>+12Magical Def| +0.5<br>Spd|
-| Zekrom| +100<br>HP| +3%Physical DMG<br>+24%MAgical DMG| +12Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Landorus| +89<br>HP| +25%Physical DMG<br>+23%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Landorus<br>Therian| +89<br>HP| +29%Physical DMG<br>+21%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Kyurem| +125<br>HP| +26%Physical DMG<br>+26%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Kyurem<br>White| +125<br>HP| +24%Physical DMG<br>+3%MAgical DMG| +9Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Kyurem<br>Black| +125<br>HP| +3%Physical DMG<br>+24%MAgical DMG| +10Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Keldeo| +91<br>HP| +14%Physical DMG<br>+25%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Keldeo<br>Resolute| +91<br>HP| +14%Physical DMG<br>+25%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Meloetta<br>Aria| +100<br>HP| +15%Physical DMG<br>+25%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.5<br>Spd|
-| Meloetta<br>Pirouette| +100<br>HP| +25%Physical DMG<br>+15%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Genesect| +71<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Genesect<br>Shock Drive| +71<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Genesect<br>Burn Drive| +71<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Genesect<br>Chill Drive| +71<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Genesect<br>Douse Drive| +71<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Chespin| +56<br>HP| +12%Physical DMG<br>+09%MAgical DMG| +6Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Quilladin| +61<br>HP| +15%Physical DMG<br>+11%MAgical DMG| +9Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Chesnaught| +88<br>HP| +21%Physical DMG<br>+14%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Fennekin| +40<br>HP| +09%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Braixen| +59<br>HP| +11%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Delphox| +75<br>HP| +13%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Froakie| +41<br>HP| +11%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Frogadier| +54<br>HP| +12%Physical DMG<br>+16%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Greninja| +72<br>HP| +19%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Greninja<br>Ash| +72<br>HP| +29%Physical DMG<br>+3%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.7<br>Spd|
-| Bunnelby| +38<br>HP| +07%Physical DMG<br>+06%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Diggersby| +85<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Fletchling| +45<br>HP| +1%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Fletchinder| +62<br>HP| +14%Physical DMG<br>+11%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Talonflame| +78<br>HP| +16%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Scatterbug| +38<br>HP| +07%Physical DMG<br>+05%MAgical DMG| +4Physical Def<br>+2Magical Def| +0.2<br>Spd|
-| Spewpa| +45<br>HP| +04%Physical DMG<br>+05%MAgical DMG| +6Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Vivillon<br>Meadow| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Archipelago| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Continental| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Elegant| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Garden| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>High Plains| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Icy Snow| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Jungle| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Marine| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Modern| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Monsoon| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Ocean| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Polar| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>River| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Sandstorm| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Savanna| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Sun| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Tundra| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Pokeball| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Vivillon<br>Fancy| +80<br>HP| +1%Physical DMG<br>+18%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Litleo| +62<br>HP| +1%Physical DMG<br>+14%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Pyroar<br>M| +86<br>HP| +13%Physical DMG<br>+21%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Pyroar<br>F| +86<br>HP| +13%Physical DMG<br>+21%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Flabebe<br>Red Flower| +44<br>HP| +07%Physical DMG<br>+12%MAgical DMG| +3Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Flabebe<br>Yellow Flower| +44<br>HP| +07%Physical DMG<br>+12%MAgical DMG| +3Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Flabebe<br>Orange Flower| +44<br>HP| +07%Physical DMG<br>+12%MAgical DMG| +3Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Flabebe<br>Blue Flower| +44<br>HP| +07%Physical DMG<br>+12%MAgical DMG| +3Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Flabebe<br>White Flower| +44<br>HP| +07%Physical DMG<br>+12%MAgical DMG| +3Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Floette<br>Red Flower| +54<br>HP| +09%Physical DMG<br>+15%MAgical DMG| +4Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Floette<br>Yellow Flower| +54<br>HP| +09%Physical DMG<br>+15%MAgical DMG| +4Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Floette<br>Orange Flower| +54<br>HP| +09%Physical DMG<br>+15%MAgical DMG| +4Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Floette<br>Blue Flower| +54<br>HP| +09%Physical DMG<br>+15%MAgical DMG| +4Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Floette<br>White Flower| +54<br>HP| +09%Physical DMG<br>+15%MAgical DMG| +4Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Floette<br>Eternal Flower| +54<br>HP| +09%Physical DMG<br>+15%MAgical DMG| +4Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Florges<br>Red Flower| +78<br>HP| +13%Physical DMG<br>+22%MAgical DMG| +6Physical Def<br>+15Magical Def| +0.4<br>Spd|
-| Florges<br>Yellow Flower| +78<br>HP| +13%Physical DMG<br>+22%MAgical DMG| +6Physical Def<br>+15Magical Def| +0.4<br>Spd|
-| Florges<br>Orange Flower| +78<br>HP| +13%Physical DMG<br>+22%MAgical DMG| +6Physical Def<br>+15Magical Def| +0.4<br>Spd|
-| Florges<br>Blue Flower| +78<br>HP| +13%Physical DMG<br>+22%MAgical DMG| +6Physical Def<br>+15Magical Def| +0.4<br>Spd|
-| Florges<br>White Flower| +78<br>HP| +13%Physical DMG<br>+22%MAgical DMG| +6Physical Def<br>+15Magical Def| +0.4<br>Spd|
-| Skiddo| +66<br>HP| +13%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Gogoat| +123<br>HP| +2%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Pancham| +67<br>HP| +16%Physical DMG<br>+09%MAgical DMG| +6Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Pangoro| +95<br>HP| +24%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Furfrou| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Furfrou<br>Heart Trim| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Furfrou<br>Star Trim| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Furfrou<br>Diamond Trim| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Furfrou<br>Debutante Trim| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Furfrou<br>Matron Trim| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Furfrou<br>Dandy Trim| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Furfrou<br>La Reine Trim| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Furfrou<br>Kabuki Trim| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Furfrou<br>Pharaoh Trim| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Espurr| +62<br>HP| +09%Physical DMG<br>+12%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Meowstic<br>M| +74<br>HP| +09%Physical DMG<br>+16%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Meowstic<br>F| +74<br>HP| +09%Physical DMG<br>+16%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Honedge| +45<br>HP| +16%Physical DMG<br>+07%MAgical DMG| +10Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Doublade| +59<br>HP| +22%Physical DMG<br>+09%MAgical DMG| +15Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Aegislash<br>Shield| +60<br>HP| +1%Physical DMG<br>+1%MAgical DMG| +14Physical Def<br>+14Magical Def| +0.3<br>Spd|
-| Aegislash<br>Blade| +60<br>HP| +28%Physical DMG<br>+28%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Spritzee| +78<br>HP| +1%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Aromatisse| +101<br>HP| +14%Physical DMG<br>+19%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Swirlix| +62<br>HP| +09%Physical DMG<br>+11%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Slurpuff| +82<br>HP| +16%Physical DMG<br>+17%MAgical DMG| +8Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Inkay| +53<br>HP| +1%Physical DMG<br>+07%MAgical DMG| +5Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Malamar| +86<br>HP| +18%Physical DMG<br>+13%MAgical DMG| +8Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Binacle| +42<br>HP| +1%Physical DMG<br>+07%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Barbaracle| +72<br>HP| +21%Physical DMG<br>+1%MAgical DMG| +11Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Skrelp| +50<br>HP| +12%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Dragalge| +65<br>HP| +15%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+12Magical Def| +0.2<br>Spd|
-| Clauncher| +50<br>HP| +1%Physical DMG<br>+11%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Clawitzer| +71<br>HP| +14%Physical DMG<br>+24%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Helioptile| +44<br>HP| +07%Physical DMG<br>+12%MAgical DMG| +3Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Heliolisk| +62<br>HP| +11%Physical DMG<br>+21%MAgical DMG| +5Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Tyrunt| +58<br>HP| +17%Physical DMG<br>+09%MAgical DMG| +7Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Tyrantrum| +82<br>HP| +24%Physical DMG<br>+13%MAgical DMG| +11Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Amaura| +77<br>HP| +11%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Aurorus| +123<br>HP| +15%Physical DMG<br>+19%MAgical DMG| +7Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Sylveon| +95<br>HP| +13%Physical DMG<br>+22%MAgical DMG| +6Physical Def<br>+13Magical Def| +0.3<br>Spd|
-| Hawlucha| +78<br>HP| +18%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Dedenne| +67<br>HP| +11%Physical DMG<br>+16%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Carbink| +50<br>HP| +1%Physical DMG<br>+1%MAgical DMG| +15Physical Def<br>+15Magical Def| +0.2<br>Spd|
-| Goomy| +45<br>HP| +1%Physical DMG<br>+11%MAgical DMG| +3Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Sliggoo| +68<br>HP| +15%Physical DMG<br>+16%MAgical DMG| +5Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Goodra| +90<br>HP| +2%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+15Magical Def| +0.4<br>Spd|
-| Klefki| +57<br>HP| +16%Physical DMG<br>+16%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Phantump| +43<br>HP| +14%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Trevenant| +85<br>HP| +22%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Pumpkaboo<br>Small Size| +44<br>HP| +13%Physical DMG<br>+08%MAgical DMG| +7Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Pumpkaboo<br>Average Size| +49<br>HP| +13%Physical DMG<br>+08%MAgical DMG| +7Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Pumpkaboo<br>Large Size| +54<br>HP| +13%Physical DMG<br>+08%MAgical DMG| +7Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Pumpkaboo<br>Super Size| +59<br>HP| +13%Physical DMG<br>+08%MAgical DMG| +7Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Gourgeist<br>Small Size| +55<br>HP| +17%Physical DMG<br>+11%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Gourgeist<br>Average Size| +65<br>HP| +18%Physical DMG<br>+11%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Gourgeist<br>Large Size| +75<br>HP| +19%Physical DMG<br>+11%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Gourgeist<br>Super Size| +85<br>HP| +2%Physical DMG<br>+11%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Bergmite| +55<br>HP| +13%Physical DMG<br>+06%MAgical DMG| +8Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Avalugg| +95<br>HP| +23%Physical DMG<br>+08%MAgical DMG| +18Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Noibat| +40<br>HP| +06%Physical DMG<br>+09%MAgical DMG| +3Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Noivern| +85<br>HP| +14%Physical DMG<br>+19%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Xerneas| +126<br>HP| +26%Physical DMG<br>+26%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Xerneas<br>Neutral| +126<br>HP| +26%Physical DMG<br>+26%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Yveltal| +126<br>HP| +26%Physical DMG<br>+26%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Zygarde<br>50%| +108<br>HP| +2%Physical DMG<br>+16%MAgical DMG| +12Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Zygarde<br>10%| +54<br>HP| +2%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Zygarde<br>100%| +216<br>HP| +2%Physical DMG<br>+18%MAgical DMG| +12Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Diancie| +50<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +15Physical Def<br>+15Magical Def| +0.2<br>Spd|
-| Diancie<br>Mega| +50<br>HP| +3%Physical DMG<br>+3%MAgical DMG| +11Physical Def<br>+11Magical Def| +0.6<br>Spd|
-| Hoopa| +80<br>HP| +22%Physical DMG<br>+3%MAgical DMG| +6Physical Def<br>+13Magical Def| +0.3<br>Spd|
-| Hoopa<br>Unbound| +80<br>HP| +3%Physical DMG<br>+3%MAgical DMG| +6Physical Def<br>+13Magical Def| +0.4<br>Spd|
-| Volcanion| +80<br>HP| +22%Physical DMG<br>+26%MAgical DMG| +12Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Rowlet| +68<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Dartrix| +78<br>HP| +15%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Decidueye| +78<br>HP| +21%Physical DMG<br>+2%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.3<br>Spd|
-| Litten| +45<br>HP| +13%Physical DMG<br>+12%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Torracat| +65<br>HP| +17%Physical DMG<br>+16%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Incineroar| +95<br>HP| +23%Physical DMG<br>+16%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Popplio| +50<br>HP| +1%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Brionne| +60<br>HP| +13%Physical DMG<br>+18%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Primarina| +80<br>HP| +14%Physical DMG<br>+25%MAgical DMG| +7Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Pikipek| +35<br>HP| +15%Physical DMG<br>+06%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Trumbeak| +55<br>HP| +17%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Toucannon| +80<br>HP| +24%Physical DMG<br>+15%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Yungoos| +48<br>HP| +14%Physical DMG<br>+06%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Gumshoos| +88<br>HP| +22%Physical DMG<br>+11%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Grubbin| +47<br>HP| +12%Physical DMG<br>+11%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Charjabug| +57<br>HP| +16%Physical DMG<br>+11%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Vikavolt| +77<br>HP| +14%Physical DMG<br>+29%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Crabrawler| +47<br>HP| +16%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Crabominable| +97<br>HP| +26%Physical DMG<br>+12%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Oricorio<br>Baile Style| +75<br>HP| +14%Physical DMG<br>+19%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Oricorio<br>Pom-Pom Style| +75<br>HP| +14%Physical DMG<br>+19%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Oricorio<br>Pa'u Style| +75<br>HP| +14%Physical DMG<br>+19%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Oricorio<br>Sensu Style| +75<br>HP| +14%Physical DMG<br>+19%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Cutiefly| +40<br>HP| +09%Physical DMG<br>+11%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Ribombee| +60<br>HP| +11%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Rockruff| +45<br>HP| +13%Physical DMG<br>+06%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Lycanroc<br>Midday| +75<br>HP| +23%Physical DMG<br>+11%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Lycanroc<br>Midnight| +85<br>HP| +23%Physical DMG<br>+11%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Lycanroc<br>Dusk| +75<br>HP| +23%Physical DMG<br>+11%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Wishiwashi<br>Solo| +45<br>HP| +04%Physical DMG<br>+05%MAgical DMG| +2Physical Def<br>+2Magical Def| +0.2<br>Spd|
-| Wishiwashi<br>School| +45<br>HP| +28%Physical DMG<br>+28%MAgical DMG| +13Physical Def<br>+13Magical Def| +0.1<br>Spd|
-| Mareanie| +50<br>HP| +1%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Toxapex| +50<br>HP| +12%Physical DMG<br>+1%MAgical DMG| +15Physical Def<br>+14Magical Def| +0.2<br>Spd|
-| Mudbray| +70<br>HP| +2%Physical DMG<br>+09%MAgical DMG| +7Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Mudsdale| +100<br>HP| +25%Physical DMG<br>+11%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Dewpider| +38<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+7Magical Def| +0.1<br>Spd|
-| Araquanid| +68<br>HP| +14%Physical DMG<br>+1%MAgical DMG| +9Physical Def<br>+13Magical Def| +0.2<br>Spd|
-| Fomantis| +40<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Lurantis| +70<br>HP| +21%Physical DMG<br>+16%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Morelull| +40<br>HP| +07%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+7Magical Def| +0.1<br>Spd|
-| Shiinotic| +60<br>HP| +09%Physical DMG<br>+18%MAgical DMG| +8Physical Def<br>+10Magical Def| +0.1<br>Spd|
-| Salandit| +48<br>HP| +08%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Salazzle| +68<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Stufful| +70<br>HP| +15%Physical DMG<br>+09%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Bewear| +120<br>HP| +25%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Bounsweet| +42<br>HP| +06%Physical DMG<br>+06%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Steenee| +52<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Tsareena| +72<br>HP| +24%Physical DMG<br>+1%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Comfey| +51<br>HP| +1%Physical DMG<br>+16%MAgical DMG| +9Physical Def<br>+11Magical Def| +0.5<br>Spd|
-| Oranguru| +90<br>HP| +12%Physical DMG<br>+18%MAgical DMG| +8Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Passimian| +100<br>HP| +24%Physical DMG<br>+08%MAgical DMG| +9Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Wimpod| +25<br>HP| +07%Physical DMG<br>+04%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.4<br>Spd|
-| Golisopod| +75<br>HP| +25%Physical DMG<br>+12%MAgical DMG| +14Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Sandygast| +55<br>HP| +11%Physical DMG<br>+14%MAgical DMG| +8Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Palossand| +85<br>HP| +15%Physical DMG<br>+2%MAgical DMG| +11Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Pyukumuku| +55<br>HP| +12%Physical DMG<br>+06%MAgical DMG| +13Physical Def<br>+13Magical Def| +0.0<br>Spd|
-| Type: Null| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Silvally| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Fighting| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Flying| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Poison| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Ground| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Rock| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Bug| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Ghost| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Steel| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Fire| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Water| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Grass| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Electric| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Psychic| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Ice| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Dragon| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Dark| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Silvally<br>Fairy| +95<br>HP| +19%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Minior<br>Red Core| +60<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Minior<br>Orange Core| +60<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Minior<br>Yellow Core| +60<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Minior<br>Green Core| +60<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Minior<br>Blue Core| +60<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Minior<br>Indigo Core| +60<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Minior<br>Violet Core| +60<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Minior<br>Meteor| +60<br>HP| +12%Physical DMG<br>+12%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.3<br>Spd|
-| Komala| +65<br>HP| +23%Physical DMG<br>+15%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Turtonator| +60<br>HP| +15%Physical DMG<br>+18%MAgical DMG| +13Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Togedemaru| +65<br>HP| +19%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Mimikyu| +55<br>HP| +18%Physical DMG<br>+1%MAgical DMG| +8Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Mimikyu<br>Busted| +55<br>HP| +18%Physical DMG<br>+1%MAgical DMG| +8Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Bruxish| +68<br>HP| +21%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Drampa| +78<br>HP| +12%Physical DMG<br>+27%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Dhelmise| +70<br>HP| +26%Physical DMG<br>+17%MAgical DMG| +10Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Jangmo-o| +45<br>HP| +11%Physical DMG<br>+09%MAgical DMG| +6Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Hakamo-o| +55<br>HP| +15%Physical DMG<br>+13%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Kommo-o| +75<br>HP| +22%Physical DMG<br>+2%MAgical DMG| +12Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Tapu Koko| +70<br>HP| +23%Physical DMG<br>+19%MAgical DMG| +8Physical Def<br>+7Magical Def| +0.7<br>Spd|
-| Tapu Lele| +70<br>HP| +17%Physical DMG<br>+26%MAgical DMG| +7Physical Def<br>+11Magical Def| +0.5<br>Spd|
-| Tapu Bulu| +70<br>HP| +26%Physical DMG<br>+17%MAgical DMG| +11Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Tapu Fini| +70<br>HP| +15%Physical DMG<br>+19%MAgical DMG| +11Physical Def<br>+13Magical Def| +0.4<br>Spd|
-| Cosmog| +43<br>HP| +05%Physical DMG<br>+05%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Cosmoem| +43<br>HP| +05%Physical DMG<br>+05%MAgical DMG| +13Physical Def<br>+13Magical Def| +0.2<br>Spd|
-| Solgaleo| +137<br>HP| +27%Physical DMG<br>+22%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Lunala| +137<br>HP| +22%Physical DMG<br>+27%MAgical DMG| +8Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Nihilego| +109<br>HP| +1%Physical DMG<br>+25%MAgical DMG| +4Physical Def<br>+13Magical Def| +0.5<br>Spd|
-| Buzzwole| +107<br>HP| +27%Physical DMG<br>+1%MAgical DMG| +13Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Pheromosa| +71<br>HP| +27%Physical DMG<br>+27%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.8<br>Spd|
-| Xurkitree| +83<br>HP| +17%Physical DMG<br>+3%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Celesteela| +97<br>HP| +2%Physical DMG<br>+21%MAgical DMG| +10Physical Def<br>+10Magical Def| +0.3<br>Spd|
-| Kartana| +59<br>HP| +3%Physical DMG<br>+11%MAgical DMG| +13Physical Def<br>+3Magical Def| +0.5<br>Spd|
-| Guzzlord| +223<br>HP| +2%Physical DMG<br>+19%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Necrozma| +97<br>HP| +21%Physical DMG<br>+25%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Necrozma<br>Dusk Mane| +97<br>HP| +3%Physical DMG<br>+22%MAgical DMG| +12Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Necrozma<br>Dawn Wings| +97<br>HP| +22%Physical DMG<br>+3%MAgical DMG| +10Physical Def<br>+12Magical Def| +0.4<br>Spd|
-| Necrozma<br>Ultra| +97<br>HP| +3%Physical DMG<br>+3%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.6<br>Spd|
-| Magearna| +80<br>HP| +19%Physical DMG<br>+26%MAgical DMG| +11Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Magearna<br>Original| +80<br>HP| +19%Physical DMG<br>+26%MAgical DMG| +11Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Marshadow| +90<br>HP| +25%Physical DMG<br>+18%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.6<br>Spd|
-| Poipole| +67<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Naganadel| +73<br>HP| +14%Physical DMG<br>+25%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Stakataka| +61<br>HP| +26%Physical DMG<br>+1%MAgical DMG| +21Physical Def<br>+10Magical Def| +0.1<br>Spd|
-| Blacephalon| +53<br>HP| +25%Physical DMG<br>+3%MAgical DMG| +5Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Zeraora| +88<br>HP| +22%Physical DMG<br>+2%MAgical DMG| +7Physical Def<br>+8Magical Def| +0.7<br>Spd|
-| Meltan| +46<br>HP| +13%Physical DMG<br>+11%MAgical DMG| +6Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Melmetal| +135<br>HP| +28%Physical DMG<br>+16%MAgical DMG| +14Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Grookey| +50<br>HP| +13%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Thwackey| +70<br>HP| +17%Physical DMG<br>+11%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Rillaboom| +100<br>HP| +25%Physical DMG<br>+12%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Scorbunny| +50<br>HP| +14%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Raboot| +65<br>HP| +17%Physical DMG<br>+11%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Cinderace| +80<br>HP| +23%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Sobble| +50<br>HP| +08%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Drizzile| +65<br>HP| +12%Physical DMG<br>+19%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Inteleon| +70<br>HP| +17%Physical DMG<br>+25%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Skowvet| +70<br>HP| +11%Physical DMG<br>+07%MAgical DMG| +5Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Greedent| +120<br>HP| +19%Physical DMG<br>+11%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.1<br>Spd|
-| Rookidee| +38<br>HP| +09%Physical DMG<br>+06%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Corvisquire| +68<br>HP| +13%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Corviknight| +98<br>HP| +17%Physical DMG<br>+1%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Corviknight<br>Gigantamax| +98<br>HP| +17%Physical DMG<br>+1%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Blipbug| +25<br>HP| +04%Physical DMG<br>+05%MAgical DMG| +2Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Dottler| +50<br>HP| +07%Physical DMG<br>+1%MAgical DMG| +8Physical Def<br>+9Magical Def| +0.1<br>Spd|
-| Orbeetle| +60<br>HP| +09%Physical DMG<br>+16%MAgical DMG| +11Physical Def<br>+12Magical Def| +0.5<br>Spd|
-| Orbeetle<br>Gigantamax| +60<br>HP| +09%Physical DMG<br>+16%MAgical DMG| +11Physical Def<br>+12Magical Def| +0.5<br>Spd|
-| Nickit| +40<br>HP| +05%Physical DMG<br>+09%MAgical DMG| +2Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Thievul| +70<br>HP| +11%Physical DMG<br>+17%MAgical DMG| +5Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Gossifleur| +40<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Eldegoss| +60<br>HP| +1%Physical DMG<br>+16%MAgical DMG| +9Physical Def<br>+12Magical Def| +0.3<br>Spd|
-| Wooloo| +42<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Dubwool| +72<br>HP| +16%Physical DMG<br>+12%MAgical DMG| +10Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Chewtle| +50<br>HP| +12%Physical DMG<br>+07%MAgical DMG| +5Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Drednaw| +90<br>HP| +23%Physical DMG<br>+09%MAgical DMG| +9Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Drednaw<br>Gigantamax| +90<br>HP| +23%Physical DMG<br>+09%MAgical DMG| +9Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Yamper| +59<br>HP| +09%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Boltund| +69<br>HP| +18%Physical DMG<br>+18%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Rolycoly| +30<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.1<br>Spd|
-| Carkol| +80<br>HP| +12%Physical DMG<br>+12%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Coalossal| +110<br>HP| +16%Physical DMG<br>+16%MAgical DMG| +12Physical Def<br>+9Magical Def| +0.1<br>Spd|
-| Coalossal<br>Gigantamax| +110<br>HP| +16%Physical DMG<br>+16%MAgical DMG| +12Physical Def<br>+9Magical Def| +0.1<br>Spd|
-| Applin| +40<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +8Physical Def<br>+4Magical Def| +0.1<br>Spd|
-| Flapple| +70<br>HP| +22%Physical DMG<br>+19%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Flapple<br>Gigantamax| +70<br>HP| +22%Physical DMG<br>+19%MAgical DMG| +8Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Appletun| +110<br>HP| +17%Physical DMG<br>+2%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Appletun<br>Gigantamax| +110<br>HP| +17%Physical DMG<br>+2%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Silicobra| +52<br>HP| +11%Physical DMG<br>+07%MAgical DMG| +7Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Sandaconda| +72<br>HP| +21%Physical DMG<br>+13%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Sandaconda<br>Gigantamax| +72<br>HP| +21%Physical DMG<br>+13%MAgical DMG| +12Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Cramorant| +70<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +5Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Cramorant<br>Gulping| +70<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +5Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Cramorant<br>Gorging| +70<br>HP| +17%Physical DMG<br>+17%MAgical DMG| +5Physical Def<br>+9Magical Def| +0.4<br>Spd|
-| Arrokuda| +41<br>HP| +12%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Barraskewda| +61<br>HP| +24%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.7<br>Spd|
-| Toxel| +40<br>HP| +07%Physical DMG<br>+1%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Toxtricity<br>Amped| +75<br>HP| +19%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Toxtricity<br>Low Key| +75<br>HP| +19%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Toxtricity<br>Amped Gigantamax| +75<br>HP| +19%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Toxtricity<br>Low Key Gigantamax| +75<br>HP| +19%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Sizzlipede| +50<br>HP| +13%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Centiskorch| +100<br>HP| +23%Physical DMG<br>+18%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Centiskorch<br>Gigantamax| +100<br>HP| +23%Physical DMG<br>+18%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Clobbopus| +50<br>HP| +13%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Grapploct| +80<br>HP| +23%Physical DMG<br>+14%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.2<br>Spd|
-| Sinistea<br>Phony| +40<br>HP| +09%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Sinistea<br>Antique| +40<br>HP| +09%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Polteageist<br>Phony| +60<br>HP| +13%Physical DMG<br>+26%MAgical DMG| +6Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Polteageist<br>Antique| +60<br>HP| +13%Physical DMG<br>+26%MAgical DMG| +6Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Hatenna| +42<br>HP| +06%Physical DMG<br>+11%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Hattrem| +57<br>HP| +08%Physical DMG<br>+17%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Hatterene| +57<br>HP| +18%Physical DMG<br>+27%MAgical DMG| +9Physical Def<br>+10Magical Def| +0.1<br>Spd|
-| Hatterene<br>Gigantamax| +57<br>HP| +18%Physical DMG<br>+27%MAgical DMG| +9Physical Def<br>+10Magical Def| +0.1<br>Spd|
-| Impidimp| +45<br>HP| +09%Physical DMG<br>+11%MAgical DMG| +3Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Morgrem| +65<br>HP| +12%Physical DMG<br>+15%MAgical DMG| +4Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Grimmsnarl| +95<br>HP| +24%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Grimmsnarl<br>Gigantamax| +95<br>HP| +24%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Obstagoon| +93<br>HP| +18%Physical DMG<br>+12%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Perrserker| +70<br>HP| +22%Physical DMG<br>+1%MAgical DMG| +10Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Cursola| +60<br>HP| +19%Physical DMG<br>+29%MAgical DMG| +5Physical Def<br>+13Magical Def| +0.1<br>Spd|
-| Sirfetch'd| +62<br>HP| +27%Physical DMG<br>+13%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Mr. Rime| +80<br>HP| +17%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+10Magical Def| +0.3<br>Spd|
-| Runerigus| +58<br>HP| +19%Physical DMG<br>+1%MAgical DMG| +14Physical Def<br>+10Magical Def| +0.1<br>Spd|
-| Milcery| +45<br>HP| +08%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Alcremie<br>Vanilla Cream| +65<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.3<br>Spd|
-| Alcremie<br>Ruby Cream| +65<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.3<br>Spd|
-| Alcremie<br>Matcha Cream| +65<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.3<br>Spd|
-| Alcremie<br>Mint Cream| +65<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.3<br>Spd|
-| Alcremie<br>Lemon Cream| +65<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.3<br>Spd|
-| Alcremie<br>Salted Cream| +65<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.3<br>Spd|
-| Alcremie<br>Ruby Swirl| +65<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.3<br>Spd|
-| Alcremie<br>Caramel Swirl| +65<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.3<br>Spd|
-| Alcremie<br>Rainbow Cream| +65<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.3<br>Spd|
-| Alcremie<br>Gigantamax| +65<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.3<br>Spd|
-| Falinks| +65<br>HP| +2%Physical DMG<br>+14%MAgical DMG| +10Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Pincurchin| +48<br>HP| +2%Physical DMG<br>+18%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.1<br>Spd|
-| Snom| +30<br>HP| +05%Physical DMG<br>+09%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.1<br>Spd|
-| Frosmoth| +70<br>HP| +13%Physical DMG<br>+25%MAgical DMG| +6Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Stonjourner| +100<br>HP| +25%Physical DMG<br>+04%MAgical DMG| +13Physical Def<br>+2Magical Def| +0.3<br>Spd|
-| Eiscue| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +11Physical Def<br>+9Magical Def| +0.2<br>Spd|
-| Eiscue<br>Noice| +75<br>HP| +16%Physical DMG<br>+13%MAgical DMG| +7Physical Def<br>+5Magical Def| +0.7<br>Spd|
-| Indeedee<br>M| +60<br>HP| +13%Physical DMG<br>+21%MAgical DMG| +5Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Indeedee<br>F| +70<br>HP| +11%Physical DMG<br>+19%MAgical DMG| +6Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Morpeko| +58<br>HP| +19%Physical DMG<br>+14%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Morpeko<br>Hangry| +58<br>HP| +19%Physical DMG<br>+14%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Cufant| +72<br>HP| +16%Physical DMG<br>+08%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.2<br>Spd|
-| Copperajah| +122<br>HP| +26%Physical DMG<br>+16%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Copperajah<br>Gigantamax| +122<br>HP| +26%Physical DMG<br>+16%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Dracozolt| +90<br>HP| +2%Physical DMG<br>+16%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Arctozolt| +90<br>HP| +2%Physical DMG<br>+18%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.3<br>Spd|
-| Dracovish| +90<br>HP| +18%Physical DMG<br>+14%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Arctovish| +90<br>HP| +18%Physical DMG<br>+16%MAgical DMG| +10Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Duraludon| +70<br>HP| +19%Physical DMG<br>+24%MAgical DMG| +11Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Duraludon<br>Gigantamax| +70<br>HP| +19%Physical DMG<br>+24%MAgical DMG| +11Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Dreepy| +28<br>HP| +12%Physical DMG<br>+08%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.4<br>Spd|
-| Drakloak| +68<br>HP| +16%Physical DMG<br>+12%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Dragapult| +88<br>HP| +24%Physical DMG<br>+2%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.7<br>Spd|
-| Zacian| +92<br>HP| +26%Physical DMG<br>+16%MAgical DMG| +11Physical Def<br>+11Magical Def| +0.7<br>Spd|
-| Zacian<br>Crowned| +92<br>HP| +3%Physical DMG<br>+16%MAgical DMG| +11Physical Def<br>+11Magical Def| +0.7<br>Spd|
-| Zamazenta| +92<br>HP| +26%Physical DMG<br>+16%MAgical DMG| +11Physical Def<br>+11Magical Def| +0.7<br>Spd|
-| Zamazenta<br>Crowned| +92<br>HP| +26%Physical DMG<br>+16%MAgical DMG| +14Physical Def<br>+14Magical Def| +0.6<br>Spd|
-| Eternatus| +140<br>HP| +17%Physical DMG<br>+29%MAgical DMG| +9Physical Def<br>+9Magical Def| +0.7<br>Spd|
-| Eternatus<br>Eternamax| +255<br>HP| +23%Physical DMG<br>+25%MAgical DMG| +25Physical Def<br>+25Magical Def| +0.7<br>Spd|
-| Kubfu| +60<br>HP| +18%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Urshifu<br>Single Strike Style| +100<br>HP| +26%Physical DMG<br>+12%MAgical DMG| +10Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Urshifu<br>Rapid Strike Style| +100<br>HP| +26%Physical DMG<br>+12%MAgical DMG| +10Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Zarude| +105<br>HP| +24%Physical DMG<br>+14%MAgical DMG| +10Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Zarude<br>Dada| +105<br>HP| +24%Physical DMG<br>+14%MAgical DMG| +10Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Regieleki| +80<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +5Physical Def<br>+5Magical Def| +1.0<br>Spd|
-| Regidrago| +200<br>HP| +2%Physical DMG<br>+2%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Glastrier| +100<br>HP| +29%Physical DMG<br>+13%MAgical DMG| +13Physical Def<br>+11Magical Def| +0.1<br>Spd|
-| Spectrier| +100<br>HP| +13%Physical DMG<br>+29%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.7<br>Spd|
-| Calyrex| +100<br>HP| +16%Physical DMG<br>+16%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Calyrex<br>Ice Rider| +100<br>HP| +3%Physical DMG<br>+17%MAgical DMG| +15Physical Def<br>+13Magical Def| +0.2<br>Spd|
-| Calyrex<br>Shadow Rider| +100<br>HP| +17%Physical DMG<br>+3%MAgical DMG| +8Physical Def<br>+10Magical Def| +0.8<br>Spd|
-| Incineraffe| +90<br>HP| +24%Physical DMG<br>+24%MAgical DMG| +9Physical Def<br>+13Magical Def| +0.5<br>Spd|
-| Syclar| +40<br>HP| +15%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.5<br>Spd|
-| Syclant| +70<br>HP| +23%Physical DMG<br>+22%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Revenankh| +90<br>HP| +21%Physical DMG<br>+13%MAgical DMG| +9Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Embirch| +60<br>HP| +08%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Flarelm| +90<br>HP| +1%Physical DMG<br>+15%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Pyroak| +120<br>HP| +14%Physical DMG<br>+19%MAgical DMG| +10Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Breezi| +50<br>HP| +09%Physical DMG<br>+12%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Fidgit| +95<br>HP| +15%Physical DMG<br>+18%MAgical DMG| +10Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Rebble| +45<br>HP| +05%Physical DMG<br>+15%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Tactite| +70<br>HP| +08%Physical DMG<br>+2%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Stratagem| +90<br>HP| +12%Physical DMG<br>+24%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.7<br>Spd|
-| Privatyke| +65<br>HP| +15%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+6Magical Def| +0.2<br>Spd|
-| Arghonaut| +105<br>HP| +22%Physical DMG<br>+14%MAgical DMG| +9Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Nohface| +50<br>HP| +14%Physical DMG<br>+06%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Kitsunoh| +80<br>HP| +2%Physical DMG<br>+11%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Monohm| +53<br>HP| +08%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Duohm| +88<br>HP| +08%Physical DMG<br>+15%MAgical DMG| +10Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Cyclohm| +108<br>HP| +12%Physical DMG<br>+22%MAgical DMG| +11Physical Def<br>+7Magical Def| +0.4<br>Spd|
-| Dorsoil| +103<br>HP| +14%Physical DMG<br>+12%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Colossoil| +133<br>HP| +24%Physical DMG<br>+14%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Protowatt| +51<br>HP| +08%Physical DMG<br>+08%MAgical DMG| +3Physical Def<br>+3Magical Def| +0.3<br>Spd|
-| Krilowatt| +151<br>HP| +16%Physical DMG<br>+16%MAgical DMG| +7Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Voodoll| +55<br>HP| +08%Physical DMG<br>+15%MAgical DMG| +5Physical Def<br>+5Magical Def| +0.3<br>Spd|
-| Voodoom| +90<br>HP| +17%Physical DMG<br>+21%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Scratchet| +55<br>HP| +17%Physical DMG<br>+04%MAgical DMG| +8Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Tomohawk| +105<br>HP| +12%Physical DMG<br>+23%MAgical DMG| +9Physical Def<br>+8Magical Def| +0.4<br>Spd|
-| Necturine| +49<br>HP| +11%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Necturna| +64<br>HP| +24%Physical DMG<br>+17%MAgical DMG| +10Physical Def<br>+12Magical Def| +0.4<br>Spd|
-| Mollux| +95<br>HP| +09%Physical DMG<br>+26%MAgical DMG| +8Physical Def<br>+10Magical Def| +0.4<br>Spd|
-| Cupra| +50<br>HP| +12%Physical DMG<br>+13%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.2<br>Spd|
-| Argalis| +60<br>HP| +18%Physical DMG<br>+17%MAgical DMG| +8Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Aurumoth| +110<br>HP| +24%Physical DMG<br>+23%MAgical DMG| +9Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Brattler| +80<br>HP| +14%Physical DMG<br>+04%MAgical DMG| +4Physical Def<br>+9Magical Def| +0.1<br>Spd|
-| Malaconda| +115<br>HP| +2%Physical DMG<br>+08%MAgical DMG| +6Physical Def<br>+13Magical Def| +0.3<br>Spd|
-| Cawdet| +35<br>HP| +14%Physical DMG<br>+08%MAgical DMG| +8Physical Def<br>+5Magical Def| +0.4<br>Spd|
-| Cawmodore| +50<br>HP| +18%Physical DMG<br>+13%MAgical DMG| +13Physical Def<br>+7Magical Def| +0.6<br>Spd|
-| Volkritter| +60<br>HP| +06%Physical DMG<br>+16%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Volkraken| +100<br>HP| +09%Physical DMG<br>+27%MAgical DMG| +8Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Snugglow| +40<br>HP| +07%Physical DMG<br>+18%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.3<br>Spd|
-| Plasmanta| +60<br>HP| +11%Physical DMG<br>+26%MAgical DMG| +11Physical Def<br>+9Magical Def| +0.5<br>Spd|
-| Floatoy| +48<br>HP| +14%Physical DMG<br>+14%MAgical DMG| +4Physical Def<br>+3Magical Def| +0.4<br>Spd|
-| Caimanoe| +73<br>HP| +17%Physical DMG<br>+16%MAgical DMG| +6Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Naviathan| +103<br>HP| +22%Physical DMG<br>+19%MAgical DMG| +9Physical Def<br>+6Magical Def| +0.5<br>Spd|
-| Crucibelle| +106<br>HP| +21%Physical DMG<br>+15%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Crucibelle<br>Mega| +106<br>HP| +27%Physical DMG<br>+17%MAgical DMG| +7Physical Def<br>+12Magical Def| +0.6<br>Spd|
-| Pluffle| +74<br>HP| +07%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Kerfluffle| +84<br>HP| +15%Physical DMG<br>+23%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.6<br>Spd|
-| Pajantom| +84<br>HP| +26%Physical DMG<br>+1%MAgical DMG| +7Physical Def<br>+11Magical Def| +0.5<br>Spd|
-| Mumbao| +55<br>HP| +06%Physical DMG<br>+17%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.3<br>Spd|
-| Jumbao| +92<br>HP| +12%Physical DMG<br>+24%MAgical DMG| +9Physical Def<br>+10Magical Def| +0.5<br>Spd|
-| Fawnifer| +49<br>HP| +12%Physical DMG<br>+1%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.4<br>Spd|
-| Electrelk| +59<br>HP| +16%Physical DMG<br>+11%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.5<br>Spd|
-| Caribolt| +84<br>HP| +21%Physical DMG<br>+15%MAgical DMG| +8Physical Def<br>+8Magical Def| +0.5<br>Spd|
-| Smogecko| +48<br>HP| +13%Physical DMG<br>+11%MAgical DMG| +4Physical Def<br>+4Magical Def| +0.3<br>Spd|
-| Smoguana| +68<br>HP| +17%Physical DMG<br>+13%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.4<br>Spd|
-| Smokomodo| +88<br>HP| +23%Physical DMG<br>+17%MAgical DMG| +6Physical Def<br>+7Magical Def| +0.5<br>Spd|
-| Swirlpool| +61<br>HP| +09%Physical DMG<br>+1%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Coribalis| +76<br>HP| +13%Physical DMG<br>+13%MAgical DMG| +9Physical Def<br>+7Magical Def| +0.2<br>Spd|
-| Snaelstrom| +91<br>HP| +18%Physical DMG<br>+16%MAgical DMG| +11Physical Def<br>+9Magical Def| +0.3<br>Spd|
-| Justyke| +72<br>HP| +14%Physical DMG<br>+16%MAgical DMG| +5Physical Def<br>+6Magical Def| +0.1<br>Spd|
-| Equilibra| +102<br>HP| +1%Physical DMG<br>+26%MAgical DMG| +9Physical Def<br>+11Magical Def| +0.3<br>Spd|
-| Solotl| +68<br>HP| +09%Physical DMG<br>+14%MAgical DMG| +3Physical Def<br>+2Magical Def| +0.4<br>Spd|
-| Astrolotl| +108<br>HP| +21%Physical DMG<br>+18%MAgical DMG| +7Physical Def<br>+6Magical Def| +0.6<br>Spd|
-| Miasmite| +40<br>HP| +17%Physical DMG<br>+1%MAgical DMG| +6Physical Def<br>+5Magical Def| +0.2<br>Spd|
-| Miasmaw| +85<br>HP| +27%Physical DMG<br>+23%MAgical DMG| +6Physical Def<br>+8Magical Def| +0.5<br>Spd|
+| Bulbasaur| +45 HP| +09% Physical DMG<br>+13% Magical DMG| +4 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Ivysaur| +60 HP| +12% Physical DMG<br>+16% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Venusaur| +80 HP| +16% Physical DMG<br>+2% Magical DMG| +8 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Venusaur<br>Mega| +80 HP| +2% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.4 Speed|
+| Charmander| +39 HP| +1% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Charmeleon| +58 HP| +12% Physical DMG<br>+16% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Charizard| +78 HP| +16% Physical DMG<br>+21% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Charizard<br>Mega X| +78 HP| +26% Physical DMG<br>+26% Magical DMG| +11 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Charizard<br>Mega Y| +78 HP| +2% Physical DMG<br>+3% Magical DMG| +7 Physical Def<br>+11 Magical Def| +0.5 Speed|
+| Charizard<br>Gigantamax| +78 HP| +2% Physical DMG<br>+3% Magical DMG| +7 Physical Def<br>+11 Magical Def| +0.5 Speed|
+| Squirtle| +44 HP| +09% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Wartortle| +59 HP| +12% Physical DMG<br>+13% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Blastoise| +79 HP| +16% Physical DMG<br>+17% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Blastoise<br>Mega| +79 HP| +2% Physical DMG<br>+27% Magical DMG| +12 Physical Def<br>+11 Magical Def| +0.4 Speed|
+| Caterpie| +45 HP| +06% Physical DMG<br>+04% Magical DMG| +3 Physical Def<br>+2 Magical Def| +0.2 Speed|
+| Metapod| +50 HP| +04% Physical DMG<br>+05% Magical DMG| +5 Physical Def<br>+2 Magical Def| +0.1 Speed|
+| Butterfree| +60 HP| +09% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Butterfree<br>Gigantamax| +60 HP| +09% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Weedle| +40 HP| +07% Physical DMG<br>+04% Magical DMG| +3 Physical Def<br>+2 Magical Def| +0.2 Speed|
+| Kakuna| +45 HP| +05% Physical DMG<br>+05% Magical DMG| +5 Physical Def<br>+2 Magical Def| +0.2 Speed|
+| Beedrill| +65 HP| +18% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Beedrill<br>Mega| +65 HP| +3% Physical DMG<br>+03% Magical DMG| +4 Physical Def<br>+8 Magical Def| +0.7 Speed|
+| Pidgey| +40 HP| +09% Physical DMG<br>+07% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Pidgeotto| +63 HP| +12% Physical DMG<br>+1% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Pidgeot| +83 HP| +16% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Pidgeot<br>Mega| +83 HP| +16% Physical DMG<br>+27% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Rattata| +30 HP| +11% Physical DMG<br>+05% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.4 Speed|
+| Rattata<br>Alola| +30 HP| +11% Physical DMG<br>+05% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.4 Speed|
+| Raticate| +55 HP| +16% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Raticate<br>Alola| +75 HP| +14% Physical DMG<br>+08% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Spearow| +40 HP| +12% Physical DMG<br>+06% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Fearow| +65 HP| +18% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Ekans| +30 HP| +12% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Arbok| +60 HP| +19% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Pikachu| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Cosplay| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Rock Star| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Belle| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Pop Star| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Ph. D| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Libre| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Original Cap| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Hoenn Cap| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Sinnoh Cap| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Unova Cap| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Kalos Cap| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Alola Cap| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Partner Cap| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>World Cap| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pikachu<br>Partner| +45 HP| +16% Physical DMG<br>+15% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Pikachu<br>Gigantamax| +35 HP| +11% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Raichu| +60 HP| +18% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Raichu<br>Alola| +60 HP| +17% Physical DMG<br>+19% Magical DMG| +5 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Sandshrew| +50 HP| +15% Physical DMG<br>+04% Magical DMG| +8 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Sandshrew<br>Alola| +50 HP| +15% Physical DMG<br>+02% Magical DMG| +9 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Sandslash| +75 HP| +2% Physical DMG<br>+09% Magical DMG| +11 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Sandslash<br>Alola| +75 HP| +2% Physical DMG<br>+05% Magical DMG| +12 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Nidoran-F| +55 HP| +09% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Nidorina| +70 HP| +12% Physical DMG<br>+11% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Nidoqueen| +90 HP| +18% Physical DMG<br>+15% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Nidoran-M| +46 HP| +11% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Nidorino| +61 HP| +14% Physical DMG<br>+11% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Nidoking| +81 HP| +2% Physical DMG<br>+17% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Clefairy| +70 HP| +09% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Clefable| +95 HP| +14% Physical DMG<br>+19% Magical DMG| +7 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Vulpix| +38 HP| +08% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Vulpix<br>Alola| +38 HP| +08% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Ninetales| +73 HP| +15% Physical DMG<br>+16% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Ninetales<br>Alola| +73 HP| +13% Physical DMG<br>+16% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Jigglypuff| +115 HP| +09% Physical DMG<br>+09% Magical DMG| +2 Physical Def<br>+2 Magical Def| +0.1 Speed|
+| Wigglytuff| +140 HP| +14% Physical DMG<br>+17% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Zubat| +40 HP| +09% Physical DMG<br>+06% Magical DMG| +3 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Golbat| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Oddish| +45 HP| +1% Physical DMG<br>+15% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Gloom| +60 HP| +13% Physical DMG<br>+17% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Vileplume| +75 HP| +16% Physical DMG<br>+22% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Paras| +35 HP| +14% Physical DMG<br>+09% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Parasect| +60 HP| +19% Physical DMG<br>+12% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Venonat| +60 HP| +11% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Venomoth| +70 HP| +13% Physical DMG<br>+18% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Diglett| +10 HP| +11% Physical DMG<br>+07% Magical DMG| +2 Physical Def<br>+4 Magical Def| +0.5 Speed|
+| Diglett<br>Alola| +10 HP| +11% Physical DMG<br>+07% Magical DMG| +3 Physical Def<br>+4 Magical Def| +0.5 Speed|
+| Dugtrio| +35 HP| +2% Physical DMG<br>+1% Magical DMG| +5 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Dugtrio<br>Alola| +35 HP| +2% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Meowth| +40 HP| +09% Physical DMG<br>+08% Magical DMG| +3 Physical Def<br>+4 Magical Def| +0.5 Speed|
+| Meowth<br>Alola| +40 HP| +07% Physical DMG<br>+1% Magical DMG| +3 Physical Def<br>+4 Magical Def| +0.5 Speed|
+| Meowth<br>Galar| +50 HP| +13% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Meowth<br>Gigantamax| +40 HP| +09% Physical DMG<br>+08% Magical DMG| +3 Physical Def<br>+4 Magical Def| +0.5 Speed|
+| Persian| +65 HP| +14% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Persian<br>Alola| +65 HP| +12% Physical DMG<br>+15% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Psyduck| +50 HP| +1% Physical DMG<br>+13% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Golduck| +80 HP| +16% Physical DMG<br>+19% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Mankey| +40 HP| +16% Physical DMG<br>+07% Magical DMG| +3 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Primeape| +65 HP| +21% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Growlithe| +55 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Arcanine| +90 HP| +22% Physical DMG<br>+2% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Poliwag| +40 HP| +1% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.5 Speed|
+| Poliwhirl| +65 HP| +13% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Poliwrath| +90 HP| +19% Physical DMG<br>+14% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Abra| +25 HP| +04% Physical DMG<br>+21% Magical DMG| +1 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Kadabra| +40 HP| +07% Physical DMG<br>+24% Magical DMG| +3 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Alakazam| +55 HP| +1% Physical DMG<br>+27% Magical DMG| +4 Physical Def<br>+9 Magical Def| +0.6 Speed|
+| Alakazam<br>Mega| +55 HP| +1% Physical DMG<br>+3% Magical DMG| +6 Physical Def<br>+10 Magical Def| +0.8 Speed|
+| Machop| +70 HP| +16% Physical DMG<br>+07% Magical DMG| +5 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Machoke| +80 HP| +2% Physical DMG<br>+1% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Machamp| +90 HP| +26% Physical DMG<br>+13% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Machamp<br>Gigantamax| +90 HP| +26% Physical DMG<br>+13% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Bellsprout| +50 HP| +15% Physical DMG<br>+14% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Weepinbell| +65 HP| +18% Physical DMG<br>+17% Magical DMG| +5 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Victreebel| +80 HP| +21% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Tentacool| +40 HP| +08% Physical DMG<br>+1% Magical DMG| +3 Physical Def<br>+10 Magical Def| +0.3 Speed|
+| Tentacruel| +80 HP| +14% Physical DMG<br>+16% Magical DMG| +6 Physical Def<br>+12 Magical Def| +0.5 Speed|
+| Geodude| +40 HP| +16% Physical DMG<br>+06% Magical DMG| +10 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Geodude<br>Alola| +40 HP| +16% Physical DMG<br>+06% Magical DMG| +10 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Graveler| +55 HP| +19% Physical DMG<br>+09% Magical DMG| +11 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Graveler<br>Alola| +55 HP| +19% Physical DMG<br>+09% Magical DMG| +11 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Golem| +80 HP| +24% Physical DMG<br>+11% Magical DMG| +13 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Golem<br>Alola| +80 HP| +24% Physical DMG<br>+11% Magical DMG| +13 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Ponyta| +50 HP| +17% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Ponyta<br>Galar| +50 HP| +17% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Rapidash| +65 HP| +2% Physical DMG<br>+16% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Rapidash<br>Galar| +65 HP| +2% Physical DMG<br>+16% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Slowpoke| +90 HP| +13% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Slowpoke<br>Galar| +90 HP| +13% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Slowbro| +95 HP| +15% Physical DMG<br>+2% Magical DMG| +11 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Slowbro<br>Mega| +95 HP| +15% Physical DMG<br>+26% Magical DMG| +18 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Slowbro<br>Galar| +95 HP| +2% Physical DMG<br>+2% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.1 Speed|
+| Magnemite| +25 HP| +07% Physical DMG<br>+19% Magical DMG| +7 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Magneton| +50 HP| +12% Physical DMG<br>+24% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Farfetch'd| +52 HP| +18% Physical DMG<br>+11% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Farfetch'd<br>Galar| +52 HP| +19% Physical DMG<br>+11% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Doduo| +35 HP| +17% Physical DMG<br>+07% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.4 Speed|
+| Dodrio| +60 HP| +22% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Seel| +65 HP| +09% Physical DMG<br>+09% Magical DMG| +5 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Dewgong| +90 HP| +14% Physical DMG<br>+14% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Grimer| +80 HP| +16% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Grimer<br>Alola| +80 HP| +16% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Muk| +105 HP| +21% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.2 Speed|
+| Muk<br>Alola| +105 HP| +21% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.2 Speed|
+| Shellder| +30 HP| +13% Physical DMG<br>+09% Magical DMG| +10 Physical Def<br>+2 Magical Def| +0.2 Speed|
+| Cloyster| +50 HP| +18% Physical DMG<br>+17% Magical DMG| +18 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Gastly| +30 HP| +07% Physical DMG<br>+2% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.4 Speed|
+| Haunter| +45 HP| +1% Physical DMG<br>+23% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Gengar| +60 HP| +13% Physical DMG<br>+26% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Gengar<br>Mega| +60 HP| +13% Physical DMG<br>+3% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.7 Speed|
+| Onix| +35 HP| +09% Physical DMG<br>+06% Magical DMG| +16 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Drowzee| +60 HP| +09% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Hypno| +85 HP| +14% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Krabby| +30 HP| +21% Physical DMG<br>+05% Magical DMG| +9 Physical Def<br>+2 Magical Def| +0.2 Speed|
+| Kingler| +55 HP| +26% Physical DMG<br>+1% Magical DMG| +11 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Kingler<br>Gigantamax| +55 HP| +26% Physical DMG<br>+1% Magical DMG| +11 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Voltorb| +40 HP| +06% Physical DMG<br>+11% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Electrode| +60 HP| +1% Physical DMG<br>+16% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.8 Speed|
+| Exeggcute| +60 HP| +08% Physical DMG<br>+12% Magical DMG| +8 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Exeggutor| +95 HP| +19% Physical DMG<br>+25% Magical DMG| +8 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Exeggutor<br>Alola| +95 HP| +21% Physical DMG<br>+25% Magical DMG| +8 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Cubone| +50 HP| +1% Physical DMG<br>+08% Magical DMG| +9 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Marowak| +60 HP| +16% Physical DMG<br>+1% Magical DMG| +11 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Marowak<br>Alola| +60 HP| +16% Physical DMG<br>+1% Magical DMG| +11 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Hitmonlee| +50 HP| +24% Physical DMG<br>+07% Magical DMG| +5 Physical Def<br>+11 Magical Def| +0.4 Speed|
+| Hitmonchan| +50 HP| +21% Physical DMG<br>+07% Magical DMG| +7 Physical Def<br>+11 Magical Def| +0.4 Speed|
+| Lickitung| +90 HP| +11% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.1 Speed|
+| Koffing| +40 HP| +13% Physical DMG<br>+12% Magical DMG| +9 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Weezing| +65 HP| +18% Physical DMG<br>+17% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Weezing<br>Galar| +65 HP| +18% Physical DMG<br>+17% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Rhyhorn| +80 HP| +17% Physical DMG<br>+06% Magical DMG| +9 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Rhydon| +105 HP| +26% Physical DMG<br>+09% Magical DMG| +12 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Chansey| +250 HP| +01% Physical DMG<br>+07% Magical DMG| +0 Physical Def<br>+10 Magical Def| +0.2 Speed|
+| Tangela| +65 HP| +11% Physical DMG<br>+2% Magical DMG| +11 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Kangaskhan| +105 HP| +19% Physical DMG<br>+08% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Kangaskhan<br>Mega| +105 HP| +25% Physical DMG<br>+12% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Horsea| +30 HP| +08% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+2 Magical Def| +0.3 Speed|
+| Seadra| +55 HP| +13% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Goldeen| +45 HP| +13% Physical DMG<br>+07% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Seaking| +80 HP| +18% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Staryu| +30 HP| +09% Physical DMG<br>+14% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Starmie| +60 HP| +15% Physical DMG<br>+2% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Mr. Mime| +40 HP| +09% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+12 Magical Def| +0.5 Speed|
+| Mr. Mime<br>Galar| +50 HP| +13% Physical DMG<br>+18% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Scyther| +70 HP| +22% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Jynx| +65 HP| +1% Physical DMG<br>+23% Magical DMG| +3 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Electabuzz| +65 HP| +16% Physical DMG<br>+19% Magical DMG| +5 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Magmar| +65 HP| +19% Physical DMG<br>+2% Magical DMG| +5 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Pinsir| +65 HP| +25% Physical DMG<br>+11% Magical DMG| +10 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Pinsir<br>Mega| +65 HP| +3% Physical DMG<br>+13% Magical DMG| +12 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Tauros| +75 HP| +2% Physical DMG<br>+08% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Magikarp| +20 HP| +02% Physical DMG<br>+03% Magical DMG| +5 Physical Def<br>+2 Magical Def| +0.4 Speed|
+| Gyarados| +95 HP| +25% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Gyarados<br>Mega| +95 HP| +3% Physical DMG<br>+14% Magical DMG| +10 Physical Def<br>+13 Magical Def| +0.4 Speed|
+| Lapras| +130 HP| +17% Physical DMG<br>+17% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Lapras<br>Gigantamax| +130 HP| +17% Physical DMG<br>+17% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Ditto| +48 HP| +09% Physical DMG<br>+09% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Eevee| +55 HP| +11% Physical DMG<br>+09% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Eevee<br>Partner| +65 HP| +15% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Eevee<br>Gigantamax| +55 HP| +11% Physical DMG<br>+09% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Vaporeon| +130 HP| +13% Physical DMG<br>+22% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Jolteon| +65 HP| +13% Physical DMG<br>+22% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.7 Speed|
+| Flareon| +65 HP| +26% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Porygon| +65 HP| +12% Physical DMG<br>+17% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Omanyte| +35 HP| +08% Physical DMG<br>+18% Magical DMG| +10 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Omastar| +70 HP| +12% Physical DMG<br>+23% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Kabuto| +30 HP| +16% Physical DMG<br>+11% Magical DMG| +9 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Kabutops| +60 HP| +23% Physical DMG<br>+13% Magical DMG| +10 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Aerodactyl| +80 HP| +21% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.7 Speed|
+| Aerodactyl<br>Mega| +80 HP| +27% Physical DMG<br>+14% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.8 Speed|
+| Snorlax| +160 HP| +22% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+11 Magical Def| +0.1 Speed|
+| Snorlax<br>Gigantamax| +160 HP| +22% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+11 Magical Def| +0.1 Speed|
+| Articuno| +90 HP| +17% Physical DMG<br>+19% Magical DMG| +10 Physical Def<br>+12 Magical Def| +0.4 Speed|
+| Articuno<br>Galar| +90 HP| +17% Physical DMG<br>+25% Magical DMG| +8 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Zapdos| +90 HP| +18% Physical DMG<br>+25% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Zapdos<br>Galar| +90 HP| +25% Physical DMG<br>+17% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Moltres| +90 HP| +2% Physical DMG<br>+25% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Moltres<br>Galar| +90 HP| +17% Physical DMG<br>+2% Magical DMG| +9 Physical Def<br>+12 Magical Def| +0.5 Speed|
+| Dratini| +41 HP| +12% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Dragonair| +61 HP| +16% Physical DMG<br>+14% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Dragonite| +91 HP| +26% Physical DMG<br>+2% Magical DMG| +9 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Mewtwo| +106 HP| +22% Physical DMG<br>+3% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.7 Speed|
+| Mewtwo<br>Mega X| +106 HP| +3% Physical DMG<br>+3% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.7 Speed|
+| Mewtwo<br>Mega Y| +106 HP| +3% Physical DMG<br>+3% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.7 Speed|
+| Mew| +100 HP| +2% Physical DMG<br>+2% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Chikorita| +45 HP| +09% Physical DMG<br>+09% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Bayleef| +60 HP| +12% Physical DMG<br>+12% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Meganium| +80 HP| +16% Physical DMG<br>+16% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Cyndaquil| +39 HP| +1% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Quilava| +58 HP| +12% Physical DMG<br>+16% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Typhlosion| +78 HP| +16% Physical DMG<br>+21% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Totodile| +50 HP| +13% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Croconaw| +65 HP| +16% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Feraligatr| +85 HP| +21% Physical DMG<br>+15% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Sentret| +35 HP| +09% Physical DMG<br>+07% Magical DMG| +3 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Furret| +85 HP| +15% Physical DMG<br>+09% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Hoothoot| +60 HP| +06% Physical DMG<br>+07% Magical DMG| +3 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Noctowl| +100 HP| +1% Physical DMG<br>+17% Magical DMG| +5 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Ledyba| +40 HP| +04% Physical DMG<br>+08% Magical DMG| +3 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Ledian| +55 HP| +07% Physical DMG<br>+11% Magical DMG| +5 Physical Def<br>+11 Magical Def| +0.4 Speed|
+| Spinarak| +40 HP| +12% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Ariados| +70 HP| +18% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Crobat| +85 HP| +18% Physical DMG<br>+14% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.7 Speed|
+| Chinchou| +75 HP| +07% Physical DMG<br>+11% Magical DMG| +3 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Lanturn| +125 HP| +11% Physical DMG<br>+15% Magical DMG| +5 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Pichu| +20 HP| +08% Physical DMG<br>+07% Magical DMG| +1 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Pichu<br>Spiky-Eared| +20 HP| +08% Physical DMG<br>+07% Magical DMG| +1 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Cleffa| +50 HP| +05% Physical DMG<br>+09% Magical DMG| +2 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Igglybuff| +90 HP| +06% Physical DMG<br>+08% Magical DMG| +1 Physical Def<br>+2 Magical Def| +0.1 Speed|
+| Togepi| +35 HP| +04% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Togetic| +55 HP| +08% Physical DMG<br>+16% Magical DMG| +8 Physical Def<br>+10 Magical Def| +0.2 Speed|
+| Natu| +40 HP| +1% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Xatu| +65 HP| +15% Physical DMG<br>+19% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Mareep| +55 HP| +08% Physical DMG<br>+13% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Flaaffy| +70 HP| +11% Physical DMG<br>+16% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Ampharos| +90 HP| +15% Physical DMG<br>+23% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Ampharos<br>Mega| +90 HP| +19% Physical DMG<br>+3% Magical DMG| +10 Physical Def<br>+11 Magical Def| +0.2 Speed|
+| Bellossom| +75 HP| +16% Physical DMG<br>+18% Magical DMG| +9 Physical Def<br>+10 Magical Def| +0.2 Speed|
+| Marill| +70 HP| +04% Physical DMG<br>+04% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Azumarill| +100 HP| +12% Physical DMG<br>+1% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Sudowoodo| +70 HP| +2% Physical DMG<br>+06% Magical DMG| +11 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Politoed| +90 HP| +15% Physical DMG<br>+18% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.3 Speed|
+| Hoppip| +35 HP| +07% Physical DMG<br>+07% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Skiploom| +55 HP| +09% Physical DMG<br>+09% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Jumpluff| +75 HP| +11% Physical DMG<br>+11% Magical DMG| +7 Physical Def<br>+9 Magical Def| +0.6 Speed|
+| Aipom| +55 HP| +14% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Sunkern| +30 HP| +06% Physical DMG<br>+06% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Sunflora| +75 HP| +15% Physical DMG<br>+21% Magical DMG| +5 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Yanma| +65 HP| +13% Physical DMG<br>+15% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.5 Speed|
+| Wooper| +55 HP| +09% Physical DMG<br>+05% Magical DMG| +4 Physical Def<br>+2 Magical Def| +0.1 Speed|
+| Quagsire| +95 HP| +17% Physical DMG<br>+13% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Espeon| +65 HP| +13% Physical DMG<br>+26% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.6 Speed|
+| Umbreon| +95 HP| +13% Physical DMG<br>+12% Magical DMG| +11 Physical Def<br>+13 Magical Def| +0.3 Speed|
+| Murkrow| +60 HP| +17% Physical DMG<br>+17% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.5 Speed|
+| Slowking| +95 HP| +15% Physical DMG<br>+2% Magical DMG| +8 Physical Def<br>+11 Magical Def| +0.1 Speed|
+| Slowking<br>Galar| +95 HP| +13% Physical DMG<br>+22% Magical DMG| +8 Physical Def<br>+11 Magical Def| +0.1 Speed|
+| Misdreavus| +60 HP| +12% Physical DMG<br>+17% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Unown<br>A| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>B| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>C| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>D| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>E| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>F| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>G| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>H| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>I| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>J| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>K| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>L| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>M| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>N| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>O| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>P| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>Q| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>R| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>S| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>T| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>U| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>V| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>W| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>X| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>Y| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>Z| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>!| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Unown<br>?| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Wobbuffet| +190 HP| +06% Physical DMG<br>+06% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Girafarig| +70 HP| +16% Physical DMG<br>+18% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Pineco| +50 HP| +13% Physical DMG<br>+07% Magical DMG| +9 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Forretress| +75 HP| +18% Physical DMG<br>+12% Magical DMG| +14 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Dunsparce| +100 HP| +14% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Gligar| +65 HP| +15% Physical DMG<br>+07% Magical DMG| +10 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Steelix| +75 HP| +17% Physical DMG<br>+11% Magical DMG| +20 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Steelix<br>Mega| +75 HP| +25% Physical DMG<br>+11% Magical DMG| +23 Physical Def<br>+9 Magical Def| +0.1 Speed|
+| Snubbull| +60 HP| +16% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Granbull| +90 HP| +24% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Qwilfish| +65 HP| +19% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Scizor| +70 HP| +26% Physical DMG<br>+11% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Scizor<br>Mega| +70 HP| +3% Physical DMG<br>+13% Magical DMG| +14 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Shuckle| +20 HP| +02% Physical DMG<br>+02% Magical DMG| +23 Physical Def<br>+23 Magical Def| +0.0 Speed|
+| Heracross| +80 HP| +25% Physical DMG<br>+08% Magical DMG| +7 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Heracross<br>Mega| +80 HP| +3% Physical DMG<br>+08% Magical DMG| +11 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Sneasel| +55 HP| +19% Physical DMG<br>+07% Magical DMG| +5 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Teddiursa| +60 HP| +16% Physical DMG<br>+1% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Ursaring| +90 HP| +26% Physical DMG<br>+15% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Slugma| +40 HP| +08% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Magcargo| +60 HP| +1% Physical DMG<br>+18% Magical DMG| +12 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Swinub| +50 HP| +1% Physical DMG<br>+06% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Piloswine| +100 HP| +2% Physical DMG<br>+12% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Corsola| +65 HP| +11% Physical DMG<br>+13% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Corsola<br>Galar| +60 HP| +11% Physical DMG<br>+13% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.1 Speed|
+| Remoraid| +35 HP| +13% Physical DMG<br>+13% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Octillery| +75 HP| +21% Physical DMG<br>+21% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Delibird| +45 HP| +11% Physical DMG<br>+13% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Mantine| +85 HP| +08% Physical DMG<br>+16% Magical DMG| +7 Physical Def<br>+14 Magical Def| +0.3 Speed|
+| Skarmory| +65 HP| +16% Physical DMG<br>+08% Magical DMG| +14 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Houndour| +45 HP| +12% Physical DMG<br>+16% Magical DMG| +3 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Houndoom| +75 HP| +18% Physical DMG<br>+22% Magical DMG| +5 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Houndoom<br>Mega| +75 HP| +18% Physical DMG<br>+28% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.6 Speed|
+| Kingdra| +75 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Phanpy| +90 HP| +12% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Donphan| +90 HP| +24% Physical DMG<br>+12% Magical DMG| +12 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Porygon2| +85 HP| +16% Physical DMG<br>+21% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Stantler| +73 HP| +19% Physical DMG<br>+17% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Smeargle| +55 HP| +04% Physical DMG<br>+04% Magical DMG| +3 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Tyrogue| +35 HP| +07% Physical DMG<br>+07% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Hitmontop| +50 HP| +19% Physical DMG<br>+07% Magical DMG| +9 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Smoochum| +45 HP| +06% Physical DMG<br>+17% Magical DMG| +1 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Elekid| +45 HP| +12% Physical DMG<br>+13% Magical DMG| +3 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Magby| +45 HP| +15% Physical DMG<br>+14% Magical DMG| +3 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Miltank| +95 HP| +16% Physical DMG<br>+08% Magical DMG| +10 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Blissey| +255 HP| +02% Physical DMG<br>+15% Magical DMG| +1 Physical Def<br>+13 Magical Def| +0.3 Speed|
+| Raikou| +90 HP| +17% Physical DMG<br>+23% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.6 Speed|
+| Entei| +115 HP| +23% Physical DMG<br>+18% Magical DMG| +8 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Suicune| +100 HP| +15% Physical DMG<br>+18% Magical DMG| +11 Physical Def<br>+11 Magical Def| +0.4 Speed|
+| Larvitar| +50 HP| +12% Physical DMG<br>+09% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Pupitar| +70 HP| +16% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Tyranitar| +100 HP| +26% Physical DMG<br>+19% Magical DMG| +11 Physical Def<br>+10 Magical Def| +0.3 Speed|
+| Tyranitar<br>Mega| +100 HP| +3% Physical DMG<br>+19% Magical DMG| +15 Physical Def<br>+12 Magical Def| +0.4 Speed|
+| Lugia| +106 HP| +18% Physical DMG<br>+18% Magical DMG| +13 Physical Def<br>+15 Magical Def| +0.6 Speed|
+| Ho-oh| +106 HP| +26% Physical DMG<br>+22% Magical DMG| +9 Physical Def<br>+15 Magical Def| +0.5 Speed|
+| Celebi| +100 HP| +2% Physical DMG<br>+2% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Treecko| +40 HP| +09% Physical DMG<br>+13% Magical DMG| +3 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Grovyle| +50 HP| +13% Physical DMG<br>+17% Magical DMG| +4 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Sceptile| +70 HP| +17% Physical DMG<br>+21% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Sceptile<br>Mega| +70 HP| +22% Physical DMG<br>+29% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.7 Speed|
+| Torchic| +45 HP| +12% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Combusken| +60 HP| +17% Physical DMG<br>+17% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Blaziken| +80 HP| +24% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Blaziken<br>Mega| +80 HP| +3% Physical DMG<br>+26% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Mudkip| +50 HP| +14% Physical DMG<br>+1% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Marshtomp| +70 HP| +17% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Swampert| +100 HP| +22% Physical DMG<br>+17% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Swampert<br>Mega| +100 HP| +3% Physical DMG<br>+19% Magical DMG| +11 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Poochyena| +35 HP| +11% Physical DMG<br>+06% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Mightyena| +70 HP| +18% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Zigzagoon| +38 HP| +06% Physical DMG<br>+06% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Zigzagoon<br>Galar| +38 HP| +06% Physical DMG<br>+06% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Linoone| +78 HP| +14% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Linoone<br>Galar| +78 HP| +14% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Wurmple| +45 HP| +09% Physical DMG<br>+04% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Silcoon| +50 HP| +07% Physical DMG<br>+05% Magical DMG| +5 Physical Def<br>+2 Magical Def| +0.1 Speed|
+| Beautifly| +60 HP| +14% Physical DMG<br>+2% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Cascoon| +50 HP| +07% Physical DMG<br>+05% Magical DMG| +5 Physical Def<br>+2 Magical Def| +0.1 Speed|
+| Dustox| +60 HP| +1% Physical DMG<br>+1% Magical DMG| +7 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Lotad| +40 HP| +06% Physical DMG<br>+08% Magical DMG| +3 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Lombre| +60 HP| +1% Physical DMG<br>+12% Magical DMG| +5 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Ludicolo| +80 HP| +14% Physical DMG<br>+18% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.3 Speed|
+| Seedot| +40 HP| +08% Physical DMG<br>+06% Magical DMG| +5 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Nuzleaf| +70 HP| +14% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Shiftry| +90 HP| +2% Physical DMG<br>+18% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Taillow| +40 HP| +11% Physical DMG<br>+06% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.4 Speed|
+| Swellow| +60 HP| +17% Physical DMG<br>+15% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.6 Speed|
+| Wingull| +40 HP| +06% Physical DMG<br>+11% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.4 Speed|
+| Pelipper| +60 HP| +1% Physical DMG<br>+19% Magical DMG| +10 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Ralts| +28 HP| +05% Physical DMG<br>+09% Magical DMG| +2 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Kirlia| +38 HP| +07% Physical DMG<br>+13% Magical DMG| +3 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Gardevoir| +68 HP| +13% Physical DMG<br>+25% Magical DMG| +6 Physical Def<br>+11 Magical Def| +0.4 Speed|
+| Gardevoir<br>Mega| +68 HP| +17% Physical DMG<br>+3% Magical DMG| +6 Physical Def<br>+13 Magical Def| +0.5 Speed|
+| Surskit| +40 HP| +06% Physical DMG<br>+1% Magical DMG| +3 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Masquerain| +70 HP| +12% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Shroomish| +60 HP| +08% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Breloom| +60 HP| +26% Physical DMG<br>+12% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Slakoth| +60 HP| +12% Physical DMG<br>+07% Magical DMG| +6 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Vigoroth| +80 HP| +16% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Slaking| +150 HP| +3% Physical DMG<br>+19% Magical DMG| +10 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Nincada| +31 HP| +09% Physical DMG<br>+06% Magical DMG| +9 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Ninjask| +61 HP| +18% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.8 Speed|
+| Shedinja| +1 HP| +18% Physical DMG<br>+06% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Whismur| +64 HP| +1% Physical DMG<br>+1% Magical DMG| +2 Physical Def<br>+2 Magical Def| +0.1 Speed|
+| Loudred| +84 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Exploud| +104 HP| +18% Physical DMG<br>+18% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Makuhita| +72 HP| +12% Physical DMG<br>+04% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Hariyama| +144 HP| +24% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Azurill| +50 HP| +04% Physical DMG<br>+04% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Nosepass| +30 HP| +09% Physical DMG<br>+09% Magical DMG| +13 Physical Def<br>+9 Magical Def| +0.1 Speed|
+| Skitty| +50 HP| +09% Physical DMG<br>+07% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Delcatty| +70 HP| +13% Physical DMG<br>+11% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Sableye| +50 HP| +15% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Sableye<br>Mega| +50 HP| +17% Physical DMG<br>+17% Magical DMG| +12 Physical Def<br>+11 Magical Def| +0.1 Speed|
+| Mawile| +50 HP| +17% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Mawile<br>Mega| +50 HP| +21% Physical DMG<br>+11% Magical DMG| +12 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Aron| +50 HP| +14% Physical DMG<br>+08% Magical DMG| +10 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Lairon| +60 HP| +18% Physical DMG<br>+1% Magical DMG| +14 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Aggron| +70 HP| +22% Physical DMG<br>+12% Magical DMG| +18 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Aggron<br>Mega| +70 HP| +28% Physical DMG<br>+12% Magical DMG| +23 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Meditite| +30 HP| +08% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Medicham| +60 HP| +12% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Medicham<br>Mega| +60 HP| +2% Physical DMG<br>+16% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Electrike| +40 HP| +09% Physical DMG<br>+13% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Manectric| +70 HP| +15% Physical DMG<br>+21% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Manectric<br>Mega| +70 HP| +15% Physical DMG<br>+27% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.7 Speed|
+| Plusle| +60 HP| +1% Physical DMG<br>+17% Magical DMG| +4 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Minun| +60 HP| +08% Physical DMG<br>+15% Magical DMG| +5 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Volbeat| +65 HP| +14% Physical DMG<br>+09% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Illumise| +65 HP| +09% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Roselia| +50 HP| +12% Physical DMG<br>+2% Magical DMG| +4 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Gulpin| +70 HP| +08% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Swalot| +100 HP| +14% Physical DMG<br>+14% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Carvanha| +45 HP| +18% Physical DMG<br>+13% Magical DMG| +2 Physical Def<br>+2 Magical Def| +0.3 Speed|
+| Sharpedo| +70 HP| +24% Physical DMG<br>+19% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.5 Speed|
+| Sharpedo<br>Mega| +70 HP| +28% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Wailmer| +130 HP| +14% Physical DMG<br>+14% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Wailord| +170 HP| +18% Physical DMG<br>+18% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Numel| +60 HP| +12% Physical DMG<br>+13% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Camerupt| +70 HP| +2% Physical DMG<br>+21% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Camerupt<br>Mega| +70 HP| +24% Physical DMG<br>+29% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.1 Speed|
+| Torkoal| +70 HP| +17% Physical DMG<br>+17% Magical DMG| +14 Physical Def<br>+7 Magical Def| +0.1 Speed|
+| Spoink| +60 HP| +05% Physical DMG<br>+14% Magical DMG| +3 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Grumpig| +80 HP| +09% Physical DMG<br>+18% Magical DMG| +6 Physical Def<br>+11 Magical Def| +0.4 Speed|
+| Spinda| +60 HP| +12% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Trapinch| +45 HP| +2% Physical DMG<br>+09% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Vibrava| +50 HP| +14% Physical DMG<br>+1% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Flygon| +80 HP| +2% Physical DMG<br>+16% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Cacnea| +50 HP| +17% Physical DMG<br>+17% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Cacturne| +70 HP| +23% Physical DMG<br>+23% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Swablu| +45 HP| +08% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Altaria| +75 HP| +14% Physical DMG<br>+14% Magical DMG| +9 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Altaria<br>Mega| +75 HP| +22% Physical DMG<br>+22% Magical DMG| +11 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Zangoose| +73 HP| +23% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Seviper| +73 HP| +2% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Lunatone| +90 HP| +11% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Solrock| +90 HP| +19% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Barboach| +50 HP| +09% Physical DMG<br>+09% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Whiscash| +110 HP| +15% Physical DMG<br>+15% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Corphish| +43 HP| +16% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Crawdaunt| +63 HP| +24% Physical DMG<br>+18% Magical DMG| +8 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Baltoy| +40 HP| +08% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Claydol| +60 HP| +14% Physical DMG<br>+14% Magical DMG| +10 Physical Def<br>+12 Magical Def| +0.4 Speed|
+| Lileep| +66 HP| +08% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Cradily| +86 HP| +16% Physical DMG<br>+16% Magical DMG| +9 Physical Def<br>+10 Magical Def| +0.2 Speed|
+| Anorith| +45 HP| +19% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Armaldo| +75 HP| +25% Physical DMG<br>+14% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Feebas| +20 HP| +03% Physical DMG<br>+02% Magical DMG| +2 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Milotic| +95 HP| +12% Physical DMG<br>+2% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.4 Speed|
+| Castform| +70 HP| +14% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Castform<br>Sunny| +70 HP| +14% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Castform<br>Rainy| +70 HP| +14% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Castform<br>Snowy| +70 HP| +14% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Kecleon| +60 HP| +18% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.2 Speed|
+| Shuppet| +44 HP| +15% Physical DMG<br>+12% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Banette| +64 HP| +23% Physical DMG<br>+16% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Banette<br>Mega| +64 HP| +3% Physical DMG<br>+18% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Duskull| +20 HP| +08% Physical DMG<br>+06% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.1 Speed|
+| Dusclops| +40 HP| +14% Physical DMG<br>+12% Magical DMG| +13 Physical Def<br>+13 Magical Def| +0.1 Speed|
+| Tropius| +99 HP| +13% Physical DMG<br>+14% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Chimecho| +75 HP| +1% Physical DMG<br>+19% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Absol| +65 HP| +26% Physical DMG<br>+15% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Absol<br>Mega| +65 HP| +3% Physical DMG<br>+23% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Wynaut| +95 HP| +04% Physical DMG<br>+04% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Snorunt| +50 HP| +1% Physical DMG<br>+1% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Glalie| +80 HP| +16% Physical DMG<br>+16% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Glalie<br>Mega| +80 HP| +24% Physical DMG<br>+24% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Spheal| +70 HP| +08% Physical DMG<br>+11% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Sealeo| +90 HP| +12% Physical DMG<br>+15% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Walrein| +110 HP| +16% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Clamperl| +35 HP| +12% Physical DMG<br>+14% Magical DMG| +8 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Huntail| +55 HP| +2% Physical DMG<br>+18% Magical DMG| +10 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Gorebyss| +55 HP| +16% Physical DMG<br>+22% Magical DMG| +10 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Relicanth| +100 HP| +18% Physical DMG<br>+09% Magical DMG| +13 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Luvdisc| +43 HP| +06% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Bagon| +45 HP| +15% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Shelgon| +65 HP| +19% Physical DMG<br>+12% Magical DMG| +10 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Salamence| +95 HP| +27% Physical DMG<br>+22% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Salamence<br>Mega| +95 HP| +29% Physical DMG<br>+24% Magical DMG| +13 Physical Def<br>+9 Magical Def| +0.6 Speed|
+| Beldum| +40 HP| +11% Physical DMG<br>+07% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Metang| +60 HP| +15% Physical DMG<br>+11% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Metagross| +80 HP| +27% Physical DMG<br>+19% Magical DMG| +13 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Metagross<br>Mega| +80 HP| +29% Physical DMG<br>+21% Magical DMG| +15 Physical Def<br>+11 Magical Def| +0.6 Speed|
+| Regirock| +80 HP| +2% Physical DMG<br>+1% Magical DMG| +20 Physical Def<br>+10 Magical Def| +0.2 Speed|
+| Regice| +80 HP| +1% Physical DMG<br>+2% Magical DMG| +10 Physical Def<br>+20 Magical Def| +0.2 Speed|
+| Registeel| +80 HP| +15% Physical DMG<br>+15% Magical DMG| +15 Physical Def<br>+15 Magical Def| +0.2 Speed|
+| Latias| +80 HP| +16% Physical DMG<br>+22% Magical DMG| +9 Physical Def<br>+13 Magical Def| +0.6 Speed|
+| Latias<br>Mega| +80 HP| +2% Physical DMG<br>+28% Magical DMG| +12 Physical Def<br>+15 Magical Def| +0.6 Speed|
+| Latios| +80 HP| +18% Physical DMG<br>+26% Magical DMG| +8 Physical Def<br>+11 Magical Def| +0.6 Speed|
+| Latios<br>Mega| +80 HP| +26% Physical DMG<br>+3% Magical DMG| +10 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Kyogre| +100 HP| +2% Physical DMG<br>+3% Magical DMG| +9 Physical Def<br>+14 Magical Def| +0.5 Speed|
+| Kyogre<br>Primal| +100 HP| +3% Physical DMG<br>+3% Magical DMG| +9 Physical Def<br>+16 Magical Def| +0.5 Speed|
+| Groudon| +100 HP| +3% Physical DMG<br>+2% Magical DMG| +14 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Groudon<br>Primal| +100 HP| +3% Physical DMG<br>+3% Magical DMG| +16 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Rayquaza| +105 HP| +3% Physical DMG<br>+3% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Rayquaza<br>Mega| +105 HP| +3% Physical DMG<br>+3% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.6 Speed|
+| Jirachi| +100 HP| +2% Physical DMG<br>+2% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Deoxys| +50 HP| +3% Physical DMG<br>+3% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.8 Speed|
+| Deoxys<br>Attack| +50 HP| +3% Physical DMG<br>+3% Magical DMG| +2 Physical Def<br>+2 Magical Def| +0.8 Speed|
+| Deoxys<br>Defense| +50 HP| +14% Physical DMG<br>+14% Magical DMG| +16 Physical Def<br>+16 Magical Def| +0.5 Speed|
+| Deoxys<br>Speed| +50 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.9 Speed|
+| Turtwig| +55 HP| +13% Physical DMG<br>+09% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Grotle| +75 HP| +17% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Torterra| +95 HP| +21% Physical DMG<br>+15% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Chimchar| +44 HP| +11% Physical DMG<br>+11% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Monferno| +64 HP| +15% Physical DMG<br>+15% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Infernape| +76 HP| +2% Physical DMG<br>+2% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Piplup| +53 HP| +1% Physical DMG<br>+12% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Prinplup| +64 HP| +13% Physical DMG<br>+16% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Empoleon| +84 HP| +17% Physical DMG<br>+22% Magical DMG| +8 Physical Def<br>+10 Magical Def| +0.3 Speed|
+| Starly| +40 HP| +11% Physical DMG<br>+06% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Staravia| +55 HP| +15% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Staraptor| +85 HP| +24% Physical DMG<br>+1% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Bidoof| +59 HP| +09% Physical DMG<br>+07% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Bibarel| +79 HP| +17% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Kricketot| +37 HP| +05% Physical DMG<br>+05% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Kricketune| +77 HP| +17% Physical DMG<br>+11% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Shinx| +45 HP| +13% Physical DMG<br>+08% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Luxio| +60 HP| +17% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Luxray| +80 HP| +24% Physical DMG<br>+19% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Budew| +40 HP| +06% Physical DMG<br>+1% Magical DMG| +3 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Roserade| +60 HP| +14% Physical DMG<br>+25% Magical DMG| +6 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Cranidos| +67 HP| +25% Physical DMG<br>+06% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Rampardos| +97 HP| +3% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Shieldon| +30 HP| +08% Physical DMG<br>+08% Magical DMG| +11 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Bastiodon| +60 HP| +1% Physical DMG<br>+09% Magical DMG| +16 Physical Def<br>+13 Magical Def| +0.1 Speed|
+| Burmy<br>Plant Cloak| +40 HP| +05% Physical DMG<br>+05% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Burmy<br>Sandy Cloak| +40 HP| +05% Physical DMG<br>+05% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Burmy<br>Trash Cloak| +40 HP| +05% Physical DMG<br>+05% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Wormadam<br>Plant Cloak| +60 HP| +11% Physical DMG<br>+15% Magical DMG| +8 Physical Def<br>+10 Magical Def| +0.2 Speed|
+| Wormadam<br>Sandy Cloak| +60 HP| +15% Physical DMG<br>+11% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Wormadam<br>Trash Cloak| +60 HP| +13% Physical DMG<br>+13% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Mothim| +70 HP| +18% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Combee| +30 HP| +06% Physical DMG<br>+06% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Vespiquen| +70 HP| +16% Physical DMG<br>+16% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.2 Speed|
+| Pachirisu| +60 HP| +09% Physical DMG<br>+09% Magical DMG| +7 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Buizel| +55 HP| +13% Physical DMG<br>+12% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.4 Speed|
+| Floatzel| +85 HP| +21% Physical DMG<br>+17% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.6 Speed|
+| Cherubi| +45 HP| +07% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Cherrim<br>Overcast| +70 HP| +12% Physical DMG<br>+17% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Cherrim<br>Sunshine| +70 HP| +12% Physical DMG<br>+17% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Shellos<br>West Sea| +76 HP| +09% Physical DMG<br>+11% Magical DMG| +4 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Shellos<br>East Sea| +76 HP| +09% Physical DMG<br>+11% Magical DMG| +4 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Gastrodon<br>West Sea| +111 HP| +16% Physical DMG<br>+18% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Gastrodon<br>East Sea| +111 HP| +16% Physical DMG<br>+18% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Ambipom| +75 HP| +2% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Drifloon| +90 HP| +1% Physical DMG<br>+12% Magical DMG| +3 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Drifblim| +150 HP| +16% Physical DMG<br>+18% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Buneary| +55 HP| +13% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Lopunny| +65 HP| +15% Physical DMG<br>+1% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Lopunny<br>Mega| +65 HP| +27% Physical DMG<br>+1% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.7 Speed|
+| Mismagius| +60 HP| +12% Physical DMG<br>+21% Magical DMG| +6 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Honchkrow| +100 HP| +25% Physical DMG<br>+21% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Glameow| +49 HP| +11% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.4 Speed|
+| Purugly| +71 HP| +16% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.6 Speed|
+| Chingling| +45 HP| +06% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Stunky| +63 HP| +12% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Skuntank| +103 HP| +18% Physical DMG<br>+14% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Bronzor| +57 HP| +04% Physical DMG<br>+04% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Bronzong| +67 HP| +17% Physical DMG<br>+15% Magical DMG| +11 Physical Def<br>+11 Magical Def| +0.2 Speed|
+| Bonsly| +50 HP| +16% Physical DMG<br>+02% Magical DMG| +9 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Mime Jr.| +20 HP| +05% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Happiny| +100 HP| +01% Physical DMG<br>+03% Magical DMG| +0 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Chatot| +76 HP| +13% Physical DMG<br>+18% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.5 Speed|
+| Spiritomb| +50 HP| +18% Physical DMG<br>+18% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.2 Speed|
+| Gible| +58 HP| +14% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Gabite| +68 HP| +18% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Garchomp| +108 HP| +26% Physical DMG<br>+16% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Garchomp<br>Mega| +108 HP| +3% Physical DMG<br>+24% Magical DMG| +11 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Munchlax| +135 HP| +17% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+8 Magical Def| +0.0 Speed|
+| Riolu| +40 HP| +14% Physical DMG<br>+07% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Lucario| +70 HP| +22% Physical DMG<br>+23% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Lucario<br>Mega| +70 HP| +29% Physical DMG<br>+28% Magical DMG| +8 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Hippopotas| +68 HP| +14% Physical DMG<br>+07% Magical DMG| +7 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Hippowdon| +108 HP| +22% Physical DMG<br>+13% Magical DMG| +11 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Skorupi| +40 HP| +1% Physical DMG<br>+06% Magical DMG| +9 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Drapion| +70 HP| +18% Physical DMG<br>+12% Magical DMG| +11 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Croagunk| +48 HP| +12% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Toxicroak| +83 HP| +21% Physical DMG<br>+17% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Carnivine| +74 HP| +2% Physical DMG<br>+18% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Finneon| +49 HP| +09% Physical DMG<br>+09% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Lumineon| +69 HP| +13% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Mantyke| +45 HP| +04% Physical DMG<br>+12% Magical DMG| +5 Physical Def<br>+12 Magical Def| +0.2 Speed|
+| Snover| +60 HP| +12% Physical DMG<br>+12% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Abomasnow| +90 HP| +18% Physical DMG<br>+18% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Abomasnow<br>Mega| +90 HP| +26% Physical DMG<br>+26% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.1 Speed|
+| Weavile| +70 HP| +24% Physical DMG<br>+09% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Magnezone| +70 HP| +14% Physical DMG<br>+26% Magical DMG| +11 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Lickilicky| +110 HP| +17% Physical DMG<br>+16% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Rhyperior| +115 HP| +28% Physical DMG<br>+11% Magical DMG| +13 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Tangrowth| +100 HP| +2% Physical DMG<br>+22% Magical DMG| +12 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Electivire| +75 HP| +24% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Magmortar| +75 HP| +19% Physical DMG<br>+25% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Togekiss| +85 HP| +1% Physical DMG<br>+24% Magical DMG| +9 Physical Def<br>+11 Magical Def| +0.4 Speed|
+| Yanmega| +86 HP| +15% Physical DMG<br>+23% Magical DMG| +8 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Leafeon| +65 HP| +22% Physical DMG<br>+12% Magical DMG| +13 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Glaceon| +65 HP| +12% Physical DMG<br>+26% Magical DMG| +11 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Gliscor| +75 HP| +19% Physical DMG<br>+09% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Mamoswine| +110 HP| +26% Physical DMG<br>+14% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Porygon-Z| +85 HP| +16% Physical DMG<br>+27% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Gallade| +68 HP| +25% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+11 Magical Def| +0.4 Speed|
+| Gallade<br>Mega| +68 HP| +3% Physical DMG<br>+13% Magical DMG| +9 Physical Def<br>+11 Magical Def| +0.6 Speed|
+| Probopass| +60 HP| +11% Physical DMG<br>+15% Magical DMG| +14 Physical Def<br>+15 Magical Def| +0.2 Speed|
+| Dusknoir| +45 HP| +2% Physical DMG<br>+13% Magical DMG| +13 Physical Def<br>+13 Magical Def| +0.2 Speed|
+| Froslass| +70 HP| +16% Physical DMG<br>+16% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Rotom| +50 HP| +1% Physical DMG<br>+19% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Rotom<br>Heat| +50 HP| +13% Physical DMG<br>+21% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Rotom<br>Wash| +50 HP| +13% Physical DMG<br>+21% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Rotom<br>Frost| +50 HP| +13% Physical DMG<br>+21% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Rotom<br>Fan| +50 HP| +13% Physical DMG<br>+21% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Rotom<br>Mow| +50 HP| +13% Physical DMG<br>+21% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Uxie| +75 HP| +15% Physical DMG<br>+15% Magical DMG| +13 Physical Def<br>+13 Magical Def| +0.5 Speed|
+| Mesprit| +80 HP| +21% Physical DMG<br>+21% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Azelf| +75 HP| +25% Physical DMG<br>+25% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Dialga| +100 HP| +24% Physical DMG<br>+3% Magical DMG| +12 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Palkia| +90 HP| +24% Physical DMG<br>+3% Magical DMG| +10 Physical Def<br>+12 Magical Def| +0.5 Speed|
+| Heatran| +91 HP| +18% Physical DMG<br>+26% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Regigigas| +110 HP| +3% Physical DMG<br>+16% Magical DMG| +11 Physical Def<br>+11 Magical Def| +0.5 Speed|
+| Giratina| +150 HP| +2% Physical DMG<br>+2% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.5 Speed|
+| Giratina<br>Origin| +150 HP| +24% Physical DMG<br>+24% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Cresselia| +120 HP| +14% Physical DMG<br>+15% Magical DMG| +12 Physical Def<br>+13 Magical Def| +0.4 Speed|
+| Phione| +80 HP| +16% Physical DMG<br>+16% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Manaphy| +100 HP| +2% Physical DMG<br>+2% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Darkrai| +70 HP| +18% Physical DMG<br>+27% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.6 Speed|
+| Shaymin| +100 HP| +2% Physical DMG<br>+2% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Shaymin<br>Sky| +100 HP| +2% Physical DMG<br>+24% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Arceus| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Fire| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Water| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Electric| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Grass| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Ice| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Fighting| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Poison| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Ground| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Flying| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Psychic| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Bug| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Rock| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Ghost| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Dragon| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Dark| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Steel| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Arceus<br>Fairy| +120 HP| +24% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Victini| +100 HP| +2% Physical DMG<br>+2% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Snivy| +45 HP| +09% Physical DMG<br>+09% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Servine| +60 HP| +12% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Serperior| +75 HP| +15% Physical DMG<br>+15% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.6 Speed|
+| Tepig| +65 HP| +12% Physical DMG<br>+09% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Pignite| +90 HP| +18% Physical DMG<br>+14% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Emboar| +110 HP| +24% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Oshawott| +55 HP| +11% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Dewott| +75 HP| +15% Physical DMG<br>+16% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Samurott| +95 HP| +2% Physical DMG<br>+21% Magical DMG| +8 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Patrat| +45 HP| +11% Physical DMG<br>+07% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Watchog| +60 HP| +17% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Lillipup| +45 HP| +12% Physical DMG<br>+05% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Herdier| +65 HP| +16% Physical DMG<br>+07% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Stoutland| +85 HP| +22% Physical DMG<br>+09% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Purrloin| +41 HP| +1% Physical DMG<br>+1% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Liepard| +64 HP| +17% Physical DMG<br>+17% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Pansage| +50 HP| +1% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Simisage| +75 HP| +19% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Pansear| +50 HP| +1% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Simisear| +75 HP| +19% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Panpour| +50 HP| +1% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Simipour| +75 HP| +19% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Munna| +76 HP| +05% Physical DMG<br>+13% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Musharna| +116 HP| +11% Physical DMG<br>+21% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.1 Speed|
+| Pidove| +50 HP| +11% Physical DMG<br>+07% Magical DMG| +5 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Tranquill| +62 HP| +15% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Unfezant<br>M| +80 HP| +23% Physical DMG<br>+13% Magical DMG| +8 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Unfezant<br>F| +80 HP| +23% Physical DMG<br>+13% Magical DMG| +8 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Blitzle| +45 HP| +12% Physical DMG<br>+1% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.4 Speed|
+| Zebstrika| +75 HP| +2% Physical DMG<br>+16% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Roggenrola| +55 HP| +15% Physical DMG<br>+05% Magical DMG| +8 Physical Def<br>+2 Magical Def| +0.1 Speed|
+| Boldore| +70 HP| +21% Physical DMG<br>+1% Magical DMG| +10 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Gigalith| +85 HP| +27% Physical DMG<br>+12% Magical DMG| +13 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Woobat| +65 HP| +09% Physical DMG<br>+11% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Swoobat| +67 HP| +11% Physical DMG<br>+15% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.6 Speed|
+| Drilbur| +60 HP| +17% Physical DMG<br>+06% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Excadrill| +110 HP| +27% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Audino| +103 HP| +12% Physical DMG<br>+12% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Audino<br>Mega| +103 HP| +12% Physical DMG<br>+16% Magical DMG| +12 Physical Def<br>+12 Magical Def| +0.2 Speed|
+| Timburr| +75 HP| +16% Physical DMG<br>+05% Magical DMG| +5 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Gurdurr| +85 HP| +21% Physical DMG<br>+08% Magical DMG| +8 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Conkeldurr| +105 HP| +28% Physical DMG<br>+11% Magical DMG| +9 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Tympole| +50 HP| +1% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Palpitoad| +75 HP| +13% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Seismitoad| +105 HP| +19% Physical DMG<br>+17% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Throh| +120 HP| +2% Physical DMG<br>+06% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Sawk| +75 HP| +25% Physical DMG<br>+06% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Sewaddle| +45 HP| +1% Physical DMG<br>+08% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Swadloon| +55 HP| +12% Physical DMG<br>+1% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Leavanny| +75 HP| +2% Physical DMG<br>+14% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Venipede| +30 HP| +09% Physical DMG<br>+06% Magical DMG| +5 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Whirlipede| +40 HP| +11% Physical DMG<br>+08% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Scolipede| +60 HP| +2% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Cottonee| +40 HP| +05% Physical DMG<br>+07% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Whimsicott| +60 HP| +13% Physical DMG<br>+15% Magical DMG| +8 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Petilil| +45 HP| +07% Physical DMG<br>+14% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Lilligant| +70 HP| +12% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Basculin<br>Red Stripe| +70 HP| +18% Physical DMG<br>+16% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Basculin<br>Blue Stripe| +70 HP| +18% Physical DMG<br>+16% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Sandile| +50 HP| +14% Physical DMG<br>+07% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Krokorok| +60 HP| +16% Physical DMG<br>+09% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Krookodile| +95 HP| +23% Physical DMG<br>+13% Magical DMG| +8 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Darumaka| +70 HP| +18% Physical DMG<br>+03% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Darumaka<br>Galar| +70 HP| +18% Physical DMG<br>+03% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Darmanitan| +105 HP| +28% Physical DMG<br>+06% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Darmanitan<br>Zen Mode| +105 HP| +06% Physical DMG<br>+28% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.3 Speed|
+| Darmanitan<br>Galar| +105 HP| +28% Physical DMG<br>+06% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Darmanitan<br>Galar Zen Mode| +105 HP| +3% Physical DMG<br>+06% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.7 Speed|
+| Maractus| +75 HP| +17% Physical DMG<br>+21% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Dwebble| +50 HP| +13% Physical DMG<br>+07% Magical DMG| +8 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Crustle| +70 HP| +21% Physical DMG<br>+13% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Scraggy| +50 HP| +15% Physical DMG<br>+07% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Scrafty| +65 HP| +18% Physical DMG<br>+09% Magical DMG| +11 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Sigilyph| +72 HP| +11% Physical DMG<br>+2% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Yamask| +38 HP| +06% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Yamask<br>Galar| +38 HP| +06% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Cofagrigus| +58 HP| +1% Physical DMG<br>+19% Magical DMG| +14 Physical Def<br>+10 Magical Def| +0.1 Speed|
+| Tirtouga| +54 HP| +15% Physical DMG<br>+1% Magical DMG| +10 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Carracosta| +74 HP| +21% Physical DMG<br>+16% Magical DMG| +13 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Archen| +55 HP| +22% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Archeops| +75 HP| +28% Physical DMG<br>+22% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Trubbish| +50 HP| +1% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Garbodor| +80 HP| +19% Physical DMG<br>+12% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Garbodor<br>Gigantamax| +80 HP| +19% Physical DMG<br>+12% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Zorua| +40 HP| +13% Physical DMG<br>+16% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Zoroark| +60 HP| +21% Physical DMG<br>+24% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Minccino| +55 HP| +1% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Cinccino| +75 HP| +19% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Gothita| +45 HP| +06% Physical DMG<br>+11% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Gothorita| +60 HP| +09% Physical DMG<br>+15% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Gothitelle| +70 HP| +11% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Solosis| +45 HP| +06% Physical DMG<br>+21% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Duosion| +65 HP| +08% Physical DMG<br>+25% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Reuniclus| +110 HP| +13% Physical DMG<br>+25% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Ducklett| +62 HP| +08% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Swanna| +75 HP| +17% Physical DMG<br>+17% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Vanillite| +36 HP| +1% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Vanillish| +51 HP| +13% Physical DMG<br>+16% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Vanilluxe| +71 HP| +19% Physical DMG<br>+22% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Deerling<br>Spring| +60 HP| +12% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Deerling<br>Summer| +60 HP| +12% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Deerling<br>Autumn| +60 HP| +12% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Deerling<br>Winter| +60 HP| +12% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Sawsbuck<br>Spring| +80 HP| +2% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Sawsbuck<br>Summer| +80 HP| +2% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Sawsbuck<br>Autumn| +80 HP| +2% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Sawsbuck<br>Winter| +80 HP| +2% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Emolga| +55 HP| +15% Physical DMG<br>+15% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Karrablast| +50 HP| +15% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Escavalier| +70 HP| +27% Physical DMG<br>+12% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.1 Speed|
+| Foongus| +69 HP| +11% Physical DMG<br>+11% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Amoonguss| +114 HP| +17% Physical DMG<br>+17% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Frillish<br>M| +55 HP| +08% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Frillish<br>F| +55 HP| +08% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Jellicent<br>M| +100 HP| +12% Physical DMG<br>+17% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.3 Speed|
+| Jellicent<br>F| +100 HP| +12% Physical DMG<br>+17% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.3 Speed|
+| Alomomola| +165 HP| +15% Physical DMG<br>+08% Magical DMG| +8 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Joltik| +50 HP| +09% Physical DMG<br>+11% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Galvantula| +70 HP| +15% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Ferroseed| +44 HP| +1% Physical DMG<br>+04% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Ferrothorn| +74 HP| +18% Physical DMG<br>+1% Magical DMG| +13 Physical Def<br>+11 Magical Def| +0.1 Speed|
+| Klink| +40 HP| +11% Physical DMG<br>+09% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Klang| +60 HP| +16% Physical DMG<br>+14% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Klinklang| +60 HP| +2% Physical DMG<br>+14% Magical DMG| +11 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Tynamo| +35 HP| +11% Physical DMG<br>+09% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Eelektrik| +65 HP| +17% Physical DMG<br>+15% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Eelektross| +85 HP| +23% Physical DMG<br>+21% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Elgyem| +55 HP| +11% Physical DMG<br>+17% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Beheeyem| +75 HP| +15% Physical DMG<br>+25% Magical DMG| +7 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Litwick| +50 HP| +06% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Lampent| +60 HP| +08% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Chandelure| +60 HP| +11% Physical DMG<br>+29% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Axew| +46 HP| +17% Physical DMG<br>+06% Magical DMG| +6 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Fraxure| +66 HP| +23% Physical DMG<br>+08% Magical DMG| +7 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Haxorus| +76 HP| +29% Physical DMG<br>+12% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Cubchoo| +55 HP| +14% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Beartic| +95 HP| +26% Physical DMG<br>+14% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Cryogonal| +80 HP| +1% Physical DMG<br>+19% Magical DMG| +5 Physical Def<br>+13 Magical Def| +0.5 Speed|
+| Shelmet| +50 HP| +08% Physical DMG<br>+08% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Accelgor| +80 HP| +14% Physical DMG<br>+2% Magical DMG| +4 Physical Def<br>+6 Magical Def| +0.7 Speed|
+| Stunfisk| +109 HP| +13% Physical DMG<br>+16% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Stunfisk<br>Galar| +109 HP| +16% Physical DMG<br>+13% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Mienfoo| +45 HP| +17% Physical DMG<br>+11% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Mienshao| +65 HP| +25% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Druddigon| +77 HP| +24% Physical DMG<br>+12% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Golett| +59 HP| +14% Physical DMG<br>+07% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Golurk| +89 HP| +24% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Pawniard| +45 HP| +17% Physical DMG<br>+08% Magical DMG| +7 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Bisharp| +65 HP| +25% Physical DMG<br>+12% Magical DMG| +10 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Bouffalant| +95 HP| +22% Physical DMG<br>+08% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Rufflet| +70 HP| +16% Physical DMG<br>+07% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Braviary| +100 HP| +24% Physical DMG<br>+11% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Vullaby| +70 HP| +11% Physical DMG<br>+09% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Mandibuzz| +110 HP| +13% Physical DMG<br>+11% Magical DMG| +10 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Heatmor| +85 HP| +19% Physical DMG<br>+21% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Durant| +58 HP| +21% Physical DMG<br>+09% Magical DMG| +11 Physical Def<br>+4 Magical Def| +0.5 Speed|
+| Deino| +52 HP| +13% Physical DMG<br>+09% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Zweilous| +72 HP| +17% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Hydreigon| +92 HP| +21% Physical DMG<br>+25% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Larvesta| +55 HP| +17% Physical DMG<br>+1% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Volcarona| +85 HP| +12% Physical DMG<br>+27% Magical DMG| +6 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Cobalion| +91 HP| +18% Physical DMG<br>+18% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Terrakion| +91 HP| +25% Physical DMG<br>+14% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Virizion| +91 HP| +18% Physical DMG<br>+18% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.5 Speed|
+| Tornadus| +79 HP| +23% Physical DMG<br>+25% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Tornadus<br>Therian| +79 HP| +2% Physical DMG<br>+22% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.6 Speed|
+| Thundurus| +79 HP| +23% Physical DMG<br>+25% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Thundurus<br>Therian| +79 HP| +21% Physical DMG<br>+29% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Reshiram| +100 HP| +24% Physical DMG<br>+3% Magical DMG| +10 Physical Def<br>+12 Magical Def| +0.5 Speed|
+| Zekrom| +100 HP| +3% Physical DMG<br>+24% Magical DMG| +12 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Landorus| +89 HP| +25% Physical DMG<br>+23% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Landorus<br>Therian| +89 HP| +29% Physical DMG<br>+21% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Kyurem| +125 HP| +26% Physical DMG<br>+26% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Kyurem<br>White| +125 HP| +24% Physical DMG<br>+3% Magical DMG| +9 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Kyurem<br>Black| +125 HP| +3% Physical DMG<br>+24% Magical DMG| +10 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Keldeo| +91 HP| +14% Physical DMG<br>+25% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Keldeo<br>Resolute| +91 HP| +14% Physical DMG<br>+25% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Meloetta<br>Aria| +100 HP| +15% Physical DMG<br>+25% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.5 Speed|
+| Meloetta<br>Pirouette| +100 HP| +25% Physical DMG<br>+15% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Genesect| +71 HP| +24% Physical DMG<br>+24% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Genesect<br>Shock Drive| +71 HP| +24% Physical DMG<br>+24% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Genesect<br>Burn Drive| +71 HP| +24% Physical DMG<br>+24% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Genesect<br>Chill Drive| +71 HP| +24% Physical DMG<br>+24% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Genesect<br>Douse Drive| +71 HP| +24% Physical DMG<br>+24% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Chespin| +56 HP| +12% Physical DMG<br>+09% Magical DMG| +6 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Quilladin| +61 HP| +15% Physical DMG<br>+11% Magical DMG| +9 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Chesnaught| +88 HP| +21% Physical DMG<br>+14% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Fennekin| +40 HP| +09% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Braixen| +59 HP| +11% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Delphox| +75 HP| +13% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Froakie| +41 HP| +11% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Frogadier| +54 HP| +12% Physical DMG<br>+16% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Greninja| +72 HP| +19% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Greninja<br>Ash| +72 HP| +29% Physical DMG<br>+3% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.7 Speed|
+| Bunnelby| +38 HP| +07% Physical DMG<br>+06% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Diggersby| +85 HP| +11% Physical DMG<br>+1% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Fletchling| +45 HP| +1% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Fletchinder| +62 HP| +14% Physical DMG<br>+11% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Talonflame| +78 HP| +16% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Scatterbug| +38 HP| +07% Physical DMG<br>+05% Magical DMG| +4 Physical Def<br>+2 Magical Def| +0.2 Speed|
+| Spewpa| +45 HP| +04% Physical DMG<br>+05% Magical DMG| +6 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Vivillon<br>Meadow| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Archipelago| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Continental| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Elegant| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Garden| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>High Plains| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Icy Snow| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Jungle| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Marine| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Modern| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Monsoon| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Ocean| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Polar| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>River| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Sandstorm| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Savanna| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Sun| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Tundra| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Pokeball| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Vivillon<br>Fancy| +80 HP| +1% Physical DMG<br>+18% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Litleo| +62 HP| +1% Physical DMG<br>+14% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Pyroar<br>M| +86 HP| +13% Physical DMG<br>+21% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Pyroar<br>F| +86 HP| +13% Physical DMG<br>+21% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Flabebe<br>Red Flower| +44 HP| +07% Physical DMG<br>+12% Magical DMG| +3 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Flabebe<br>Yellow Flower| +44 HP| +07% Physical DMG<br>+12% Magical DMG| +3 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Flabebe<br>Orange Flower| +44 HP| +07% Physical DMG<br>+12% Magical DMG| +3 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Flabebe<br>Blue Flower| +44 HP| +07% Physical DMG<br>+12% Magical DMG| +3 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Flabebe<br>White Flower| +44 HP| +07% Physical DMG<br>+12% Magical DMG| +3 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Floette<br>Red Flower| +54 HP| +09% Physical DMG<br>+15% Magical DMG| +4 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Floette<br>Yellow Flower| +54 HP| +09% Physical DMG<br>+15% Magical DMG| +4 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Floette<br>Orange Flower| +54 HP| +09% Physical DMG<br>+15% Magical DMG| +4 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Floette<br>Blue Flower| +54 HP| +09% Physical DMG<br>+15% Magical DMG| +4 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Floette<br>White Flower| +54 HP| +09% Physical DMG<br>+15% Magical DMG| +4 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Floette<br>Eternal Flower| +54 HP| +09% Physical DMG<br>+15% Magical DMG| +4 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Florges<br>Red Flower| +78 HP| +13% Physical DMG<br>+22% Magical DMG| +6 Physical Def<br>+15 Magical Def| +0.4 Speed|
+| Florges<br>Yellow Flower| +78 HP| +13% Physical DMG<br>+22% Magical DMG| +6 Physical Def<br>+15 Magical Def| +0.4 Speed|
+| Florges<br>Orange Flower| +78 HP| +13% Physical DMG<br>+22% Magical DMG| +6 Physical Def<br>+15 Magical Def| +0.4 Speed|
+| Florges<br>Blue Flower| +78 HP| +13% Physical DMG<br>+22% Magical DMG| +6 Physical Def<br>+15 Magical Def| +0.4 Speed|
+| Florges<br>White Flower| +78 HP| +13% Physical DMG<br>+22% Magical DMG| +6 Physical Def<br>+15 Magical Def| +0.4 Speed|
+| Skiddo| +66 HP| +13% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Gogoat| +123 HP| +2% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Pancham| +67 HP| +16% Physical DMG<br>+09% Magical DMG| +6 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Pangoro| +95 HP| +24% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Furfrou| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Furfrou<br>Heart Trim| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Furfrou<br>Star Trim| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Furfrou<br>Diamond Trim| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Furfrou<br>Debutante Trim| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Furfrou<br>Matron Trim| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Furfrou<br>Dandy Trim| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Furfrou<br>La Reine Trim| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Furfrou<br>Kabuki Trim| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Furfrou<br>Pharaoh Trim| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Espurr| +62 HP| +09% Physical DMG<br>+12% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Meowstic<br>M| +74 HP| +09% Physical DMG<br>+16% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Meowstic<br>F| +74 HP| +09% Physical DMG<br>+16% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Honedge| +45 HP| +16% Physical DMG<br>+07% Magical DMG| +10 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Doublade| +59 HP| +22% Physical DMG<br>+09% Magical DMG| +15 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Aegislash<br>Shield| +60 HP| +1% Physical DMG<br>+1% Magical DMG| +14 Physical Def<br>+14 Magical Def| +0.3 Speed|
+| Aegislash<br>Blade| +60 HP| +28% Physical DMG<br>+28% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Spritzee| +78 HP| +1% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Aromatisse| +101 HP| +14% Physical DMG<br>+19% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Swirlix| +62 HP| +09% Physical DMG<br>+11% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Slurpuff| +82 HP| +16% Physical DMG<br>+17% Magical DMG| +8 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Inkay| +53 HP| +1% Physical DMG<br>+07% Magical DMG| +5 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Malamar| +86 HP| +18% Physical DMG<br>+13% Magical DMG| +8 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Binacle| +42 HP| +1% Physical DMG<br>+07% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Barbaracle| +72 HP| +21% Physical DMG<br>+1% Magical DMG| +11 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Skrelp| +50 HP| +12% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Dragalge| +65 HP| +15% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+12 Magical Def| +0.2 Speed|
+| Clauncher| +50 HP| +1% Physical DMG<br>+11% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Clawitzer| +71 HP| +14% Physical DMG<br>+24% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Helioptile| +44 HP| +07% Physical DMG<br>+12% Magical DMG| +3 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Heliolisk| +62 HP| +11% Physical DMG<br>+21% Magical DMG| +5 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Tyrunt| +58 HP| +17% Physical DMG<br>+09% Magical DMG| +7 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Tyrantrum| +82 HP| +24% Physical DMG<br>+13% Magical DMG| +11 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Amaura| +77 HP| +11% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Aurorus| +123 HP| +15% Physical DMG<br>+19% Magical DMG| +7 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Sylveon| +95 HP| +13% Physical DMG<br>+22% Magical DMG| +6 Physical Def<br>+13 Magical Def| +0.3 Speed|
+| Hawlucha| +78 HP| +18% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Dedenne| +67 HP| +11% Physical DMG<br>+16% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Carbink| +50 HP| +1% Physical DMG<br>+1% Magical DMG| +15 Physical Def<br>+15 Magical Def| +0.2 Speed|
+| Goomy| +45 HP| +1% Physical DMG<br>+11% Magical DMG| +3 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Sliggoo| +68 HP| +15% Physical DMG<br>+16% Magical DMG| +5 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Goodra| +90 HP| +2% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+15 Magical Def| +0.4 Speed|
+| Klefki| +57 HP| +16% Physical DMG<br>+16% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Phantump| +43 HP| +14% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Trevenant| +85 HP| +22% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Pumpkaboo<br>Small Size| +44 HP| +13% Physical DMG<br>+08% Magical DMG| +7 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Pumpkaboo<br>Average Size| +49 HP| +13% Physical DMG<br>+08% Magical DMG| +7 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Pumpkaboo<br>Large Size| +54 HP| +13% Physical DMG<br>+08% Magical DMG| +7 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Pumpkaboo<br>Super Size| +59 HP| +13% Physical DMG<br>+08% Magical DMG| +7 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Gourgeist<br>Small Size| +55 HP| +17% Physical DMG<br>+11% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Gourgeist<br>Average Size| +65 HP| +18% Physical DMG<br>+11% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Gourgeist<br>Large Size| +75 HP| +19% Physical DMG<br>+11% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Gourgeist<br>Super Size| +85 HP| +2% Physical DMG<br>+11% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Bergmite| +55 HP| +13% Physical DMG<br>+06% Magical DMG| +8 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Avalugg| +95 HP| +23% Physical DMG<br>+08% Magical DMG| +18 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Noibat| +40 HP| +06% Physical DMG<br>+09% Magical DMG| +3 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Noivern| +85 HP| +14% Physical DMG<br>+19% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Xerneas| +126 HP| +26% Physical DMG<br>+26% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Xerneas<br>Neutral| +126 HP| +26% Physical DMG<br>+26% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Yveltal| +126 HP| +26% Physical DMG<br>+26% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Zygarde<br>50%| +108 HP| +2% Physical DMG<br>+16% Magical DMG| +12 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Zygarde<br>10%| +54 HP| +2% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Zygarde<br>100%| +216 HP| +2% Physical DMG<br>+18% Magical DMG| +12 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Diancie| +50 HP| +2% Physical DMG<br>+2% Magical DMG| +15 Physical Def<br>+15 Magical Def| +0.2 Speed|
+| Diancie<br>Mega| +50 HP| +3% Physical DMG<br>+3% Magical DMG| +11 Physical Def<br>+11 Magical Def| +0.6 Speed|
+| Hoopa| +80 HP| +22% Physical DMG<br>+3% Magical DMG| +6 Physical Def<br>+13 Magical Def| +0.3 Speed|
+| Hoopa<br>Unbound| +80 HP| +3% Physical DMG<br>+3% Magical DMG| +6 Physical Def<br>+13 Magical Def| +0.4 Speed|
+| Volcanion| +80 HP| +22% Physical DMG<br>+26% Magical DMG| +12 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Rowlet| +68 HP| +11% Physical DMG<br>+1% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Dartrix| +78 HP| +15% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Decidueye| +78 HP| +21% Physical DMG<br>+2% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.3 Speed|
+| Litten| +45 HP| +13% Physical DMG<br>+12% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Torracat| +65 HP| +17% Physical DMG<br>+16% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Incineroar| +95 HP| +23% Physical DMG<br>+16% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Popplio| +50 HP| +1% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Brionne| +60 HP| +13% Physical DMG<br>+18% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Primarina| +80 HP| +14% Physical DMG<br>+25% Magical DMG| +7 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Pikipek| +35 HP| +15% Physical DMG<br>+06% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Trumbeak| +55 HP| +17% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Toucannon| +80 HP| +24% Physical DMG<br>+15% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Yungoos| +48 HP| +14% Physical DMG<br>+06% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Gumshoos| +88 HP| +22% Physical DMG<br>+11% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Grubbin| +47 HP| +12% Physical DMG<br>+11% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Charjabug| +57 HP| +16% Physical DMG<br>+11% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Vikavolt| +77 HP| +14% Physical DMG<br>+29% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Crabrawler| +47 HP| +16% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Crabominable| +97 HP| +26% Physical DMG<br>+12% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Oricorio<br>Baile Style| +75 HP| +14% Physical DMG<br>+19% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Oricorio<br>Pom-Pom Style| +75 HP| +14% Physical DMG<br>+19% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Oricorio<br>Pa'u Style| +75 HP| +14% Physical DMG<br>+19% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Oricorio<br>Sensu Style| +75 HP| +14% Physical DMG<br>+19% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Cutiefly| +40 HP| +09% Physical DMG<br>+11% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Ribombee| +60 HP| +11% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Rockruff| +45 HP| +13% Physical DMG<br>+06% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Lycanroc<br>Midday| +75 HP| +23% Physical DMG<br>+11% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Lycanroc<br>Midnight| +85 HP| +23% Physical DMG<br>+11% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Lycanroc<br>Dusk| +75 HP| +23% Physical DMG<br>+11% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Wishiwashi<br>Solo| +45 HP| +04% Physical DMG<br>+05% Magical DMG| +2 Physical Def<br>+2 Magical Def| +0.2 Speed|
+| Wishiwashi<br>School| +45 HP| +28% Physical DMG<br>+28% Magical DMG| +13 Physical Def<br>+13 Magical Def| +0.1 Speed|
+| Mareanie| +50 HP| +1% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Toxapex| +50 HP| +12% Physical DMG<br>+1% Magical DMG| +15 Physical Def<br>+14 Magical Def| +0.2 Speed|
+| Mudbray| +70 HP| +2% Physical DMG<br>+09% Magical DMG| +7 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Mudsdale| +100 HP| +25% Physical DMG<br>+11% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Dewpider| +38 HP| +08% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+7 Magical Def| +0.1 Speed|
+| Araquanid| +68 HP| +14% Physical DMG<br>+1% Magical DMG| +9 Physical Def<br>+13 Magical Def| +0.2 Speed|
+| Fomantis| +40 HP| +11% Physical DMG<br>+1% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Lurantis| +70 HP| +21% Physical DMG<br>+16% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Morelull| +40 HP| +07% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+7 Magical Def| +0.1 Speed|
+| Shiinotic| +60 HP| +09% Physical DMG<br>+18% Magical DMG| +8 Physical Def<br>+10 Magical Def| +0.1 Speed|
+| Salandit| +48 HP| +08% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Salazzle| +68 HP| +12% Physical DMG<br>+22% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Stufful| +70 HP| +15% Physical DMG<br>+09% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Bewear| +120 HP| +25% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Bounsweet| +42 HP| +06% Physical DMG<br>+06% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Steenee| +52 HP| +08% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Tsareena| +72 HP| +24% Physical DMG<br>+1% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Comfey| +51 HP| +1% Physical DMG<br>+16% Magical DMG| +9 Physical Def<br>+11 Magical Def| +0.5 Speed|
+| Oranguru| +90 HP| +12% Physical DMG<br>+18% Magical DMG| +8 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Passimian| +100 HP| +24% Physical DMG<br>+08% Magical DMG| +9 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Wimpod| +25 HP| +07% Physical DMG<br>+04% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.4 Speed|
+| Golisopod| +75 HP| +25% Physical DMG<br>+12% Magical DMG| +14 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Sandygast| +55 HP| +11% Physical DMG<br>+14% Magical DMG| +8 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Palossand| +85 HP| +15% Physical DMG<br>+2% Magical DMG| +11 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Pyukumuku| +55 HP| +12% Physical DMG<br>+06% Magical DMG| +13 Physical Def<br>+13 Magical Def| +0.0 Speed|
+| Type: Null| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Silvally| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Fighting| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Flying| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Poison| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Ground| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Rock| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Bug| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Ghost| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Steel| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Fire| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Water| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Grass| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Electric| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Psychic| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Ice| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Dragon| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Dark| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Silvally<br>Fairy| +95 HP| +19% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Minior<br>Red Core| +60 HP| +2% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Minior<br>Orange Core| +60 HP| +2% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Minior<br>Yellow Core| +60 HP| +2% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Minior<br>Green Core| +60 HP| +2% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Minior<br>Blue Core| +60 HP| +2% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Minior<br>Indigo Core| +60 HP| +2% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Minior<br>Violet Core| +60 HP| +2% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Minior<br>Meteor| +60 HP| +12% Physical DMG<br>+12% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.3 Speed|
+| Komala| +65 HP| +23% Physical DMG<br>+15% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Turtonator| +60 HP| +15% Physical DMG<br>+18% Magical DMG| +13 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Togedemaru| +65 HP| +19% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Mimikyu| +55 HP| +18% Physical DMG<br>+1% Magical DMG| +8 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Mimikyu<br>Busted| +55 HP| +18% Physical DMG<br>+1% Magical DMG| +8 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Bruxish| +68 HP| +21% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Drampa| +78 HP| +12% Physical DMG<br>+27% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Dhelmise| +70 HP| +26% Physical DMG<br>+17% Magical DMG| +10 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Jangmo-o| +45 HP| +11% Physical DMG<br>+09% Magical DMG| +6 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Hakamo-o| +55 HP| +15% Physical DMG<br>+13% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Kommo-o| +75 HP| +22% Physical DMG<br>+2% Magical DMG| +12 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Tapu Koko| +70 HP| +23% Physical DMG<br>+19% Magical DMG| +8 Physical Def<br>+7 Magical Def| +0.7 Speed|
+| Tapu Lele| +70 HP| +17% Physical DMG<br>+26% Magical DMG| +7 Physical Def<br>+11 Magical Def| +0.5 Speed|
+| Tapu Bulu| +70 HP| +26% Physical DMG<br>+17% Magical DMG| +11 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Tapu Fini| +70 HP| +15% Physical DMG<br>+19% Magical DMG| +11 Physical Def<br>+13 Magical Def| +0.4 Speed|
+| Cosmog| +43 HP| +05% Physical DMG<br>+05% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Cosmoem| +43 HP| +05% Physical DMG<br>+05% Magical DMG| +13 Physical Def<br>+13 Magical Def| +0.2 Speed|
+| Solgaleo| +137 HP| +27% Physical DMG<br>+22% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Lunala| +137 HP| +22% Physical DMG<br>+27% Magical DMG| +8 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Nihilego| +109 HP| +1% Physical DMG<br>+25% Magical DMG| +4 Physical Def<br>+13 Magical Def| +0.5 Speed|
+| Buzzwole| +107 HP| +27% Physical DMG<br>+1% Magical DMG| +13 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Pheromosa| +71 HP| +27% Physical DMG<br>+27% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.8 Speed|
+| Xurkitree| +83 HP| +17% Physical DMG<br>+3% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Celesteela| +97 HP| +2% Physical DMG<br>+21% Magical DMG| +10 Physical Def<br>+10 Magical Def| +0.3 Speed|
+| Kartana| +59 HP| +3% Physical DMG<br>+11% Magical DMG| +13 Physical Def<br>+3 Magical Def| +0.5 Speed|
+| Guzzlord| +223 HP| +2% Physical DMG<br>+19% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Necrozma| +97 HP| +21% Physical DMG<br>+25% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Necrozma<br>Dusk Mane| +97 HP| +3% Physical DMG<br>+22% Magical DMG| +12 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Necrozma<br>Dawn Wings| +97 HP| +22% Physical DMG<br>+3% Magical DMG| +10 Physical Def<br>+12 Magical Def| +0.4 Speed|
+| Necrozma<br>Ultra| +97 HP| +3% Physical DMG<br>+3% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.6 Speed|
+| Magearna| +80 HP| +19% Physical DMG<br>+26% Magical DMG| +11 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Magearna<br>Original| +80 HP| +19% Physical DMG<br>+26% Magical DMG| +11 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Marshadow| +90 HP| +25% Physical DMG<br>+18% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.6 Speed|
+| Poipole| +67 HP| +14% Physical DMG<br>+14% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Naganadel| +73 HP| +14% Physical DMG<br>+25% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Stakataka| +61 HP| +26% Physical DMG<br>+1% Magical DMG| +21 Physical Def<br>+10 Magical Def| +0.1 Speed|
+| Blacephalon| +53 HP| +25% Physical DMG<br>+3% Magical DMG| +5 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Zeraora| +88 HP| +22% Physical DMG<br>+2% Magical DMG| +7 Physical Def<br>+8 Magical Def| +0.7 Speed|
+| Meltan| +46 HP| +13% Physical DMG<br>+11% Magical DMG| +6 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Melmetal| +135 HP| +28% Physical DMG<br>+16% Magical DMG| +14 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Grookey| +50 HP| +13% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Thwackey| +70 HP| +17% Physical DMG<br>+11% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Rillaboom| +100 HP| +25% Physical DMG<br>+12% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Scorbunny| +50 HP| +14% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Raboot| +65 HP| +17% Physical DMG<br>+11% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Cinderace| +80 HP| +23% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Sobble| +50 HP| +08% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Drizzile| +65 HP| +12% Physical DMG<br>+19% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Inteleon| +70 HP| +17% Physical DMG<br>+25% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Skowvet| +70 HP| +11% Physical DMG<br>+07% Magical DMG| +5 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Greedent| +120 HP| +19% Physical DMG<br>+11% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.1 Speed|
+| Rookidee| +38 HP| +09% Physical DMG<br>+06% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Corvisquire| +68 HP| +13% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Corviknight| +98 HP| +17% Physical DMG<br>+1% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Corviknight<br>Gigantamax| +98 HP| +17% Physical DMG<br>+1% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Blipbug| +25 HP| +04% Physical DMG<br>+05% Magical DMG| +2 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Dottler| +50 HP| +07% Physical DMG<br>+1% Magical DMG| +8 Physical Def<br>+9 Magical Def| +0.1 Speed|
+| Orbeetle| +60 HP| +09% Physical DMG<br>+16% Magical DMG| +11 Physical Def<br>+12 Magical Def| +0.5 Speed|
+| Orbeetle<br>Gigantamax| +60 HP| +09% Physical DMG<br>+16% Magical DMG| +11 Physical Def<br>+12 Magical Def| +0.5 Speed|
+| Nickit| +40 HP| +05% Physical DMG<br>+09% Magical DMG| +2 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Thievul| +70 HP| +11% Physical DMG<br>+17% Magical DMG| +5 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Gossifleur| +40 HP| +08% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Eldegoss| +60 HP| +1% Physical DMG<br>+16% Magical DMG| +9 Physical Def<br>+12 Magical Def| +0.3 Speed|
+| Wooloo| +42 HP| +08% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Dubwool| +72 HP| +16% Physical DMG<br>+12% Magical DMG| +10 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Chewtle| +50 HP| +12% Physical DMG<br>+07% Magical DMG| +5 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Drednaw| +90 HP| +23% Physical DMG<br>+09% Magical DMG| +9 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Drednaw<br>Gigantamax| +90 HP| +23% Physical DMG<br>+09% Magical DMG| +9 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Yamper| +59 HP| +09% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Boltund| +69 HP| +18% Physical DMG<br>+18% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Rolycoly| +30 HP| +08% Physical DMG<br>+08% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.1 Speed|
+| Carkol| +80 HP| +12% Physical DMG<br>+12% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Coalossal| +110 HP| +16% Physical DMG<br>+16% Magical DMG| +12 Physical Def<br>+9 Magical Def| +0.1 Speed|
+| Coalossal<br>Gigantamax| +110 HP| +16% Physical DMG<br>+16% Magical DMG| +12 Physical Def<br>+9 Magical Def| +0.1 Speed|
+| Applin| +40 HP| +08% Physical DMG<br>+08% Magical DMG| +8 Physical Def<br>+4 Magical Def| +0.1 Speed|
+| Flapple| +70 HP| +22% Physical DMG<br>+19% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Flapple<br>Gigantamax| +70 HP| +22% Physical DMG<br>+19% Magical DMG| +8 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Appletun| +110 HP| +17% Physical DMG<br>+2% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Appletun<br>Gigantamax| +110 HP| +17% Physical DMG<br>+2% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Silicobra| +52 HP| +11% Physical DMG<br>+07% Magical DMG| +7 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Sandaconda| +72 HP| +21% Physical DMG<br>+13% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Sandaconda<br>Gigantamax| +72 HP| +21% Physical DMG<br>+13% Magical DMG| +12 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Cramorant| +70 HP| +17% Physical DMG<br>+17% Magical DMG| +5 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Cramorant<br>Gulping| +70 HP| +17% Physical DMG<br>+17% Magical DMG| +5 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Cramorant<br>Gorging| +70 HP| +17% Physical DMG<br>+17% Magical DMG| +5 Physical Def<br>+9 Magical Def| +0.4 Speed|
+| Arrokuda| +41 HP| +12% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Barraskewda| +61 HP| +24% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.7 Speed|
+| Toxel| +40 HP| +07% Physical DMG<br>+1% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Toxtricity<br>Amped| +75 HP| +19% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Toxtricity<br>Low Key| +75 HP| +19% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Toxtricity<br>Amped Gigantamax| +75 HP| +19% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Toxtricity<br>Low Key Gigantamax| +75 HP| +19% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Sizzlipede| +50 HP| +13% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Centiskorch| +100 HP| +23% Physical DMG<br>+18% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Centiskorch<br>Gigantamax| +100 HP| +23% Physical DMG<br>+18% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Clobbopus| +50 HP| +13% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Grapploct| +80 HP| +23% Physical DMG<br>+14% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.2 Speed|
+| Sinistea<br>Phony| +40 HP| +09% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Sinistea<br>Antique| +40 HP| +09% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Polteageist<br>Phony| +60 HP| +13% Physical DMG<br>+26% Magical DMG| +6 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Polteageist<br>Antique| +60 HP| +13% Physical DMG<br>+26% Magical DMG| +6 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Hatenna| +42 HP| +06% Physical DMG<br>+11% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Hattrem| +57 HP| +08% Physical DMG<br>+17% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Hatterene| +57 HP| +18% Physical DMG<br>+27% Magical DMG| +9 Physical Def<br>+10 Magical Def| +0.1 Speed|
+| Hatterene<br>Gigantamax| +57 HP| +18% Physical DMG<br>+27% Magical DMG| +9 Physical Def<br>+10 Magical Def| +0.1 Speed|
+| Impidimp| +45 HP| +09% Physical DMG<br>+11% Magical DMG| +3 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Morgrem| +65 HP| +12% Physical DMG<br>+15% Magical DMG| +4 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Grimmsnarl| +95 HP| +24% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Grimmsnarl<br>Gigantamax| +95 HP| +24% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Obstagoon| +93 HP| +18% Physical DMG<br>+12% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Perrserker| +70 HP| +22% Physical DMG<br>+1% Magical DMG| +10 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Cursola| +60 HP| +19% Physical DMG<br>+29% Magical DMG| +5 Physical Def<br>+13 Magical Def| +0.1 Speed|
+| Sirfetch'd| +62 HP| +27% Physical DMG<br>+13% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Mr. Rime| +80 HP| +17% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+10 Magical Def| +0.3 Speed|
+| Runerigus| +58 HP| +19% Physical DMG<br>+1% Magical DMG| +14 Physical Def<br>+10 Magical Def| +0.1 Speed|
+| Milcery| +45 HP| +08% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Alcremie<br>Vanilla Cream| +65 HP| +12% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.3 Speed|
+| Alcremie<br>Ruby Cream| +65 HP| +12% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.3 Speed|
+| Alcremie<br>Matcha Cream| +65 HP| +12% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.3 Speed|
+| Alcremie<br>Mint Cream| +65 HP| +12% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.3 Speed|
+| Alcremie<br>Lemon Cream| +65 HP| +12% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.3 Speed|
+| Alcremie<br>Salted Cream| +65 HP| +12% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.3 Speed|
+| Alcremie<br>Ruby Swirl| +65 HP| +12% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.3 Speed|
+| Alcremie<br>Caramel Swirl| +65 HP| +12% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.3 Speed|
+| Alcremie<br>Rainbow Cream| +65 HP| +12% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.3 Speed|
+| Alcremie<br>Gigantamax| +65 HP| +12% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.3 Speed|
+| Falinks| +65 HP| +2% Physical DMG<br>+14% Magical DMG| +10 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Pincurchin| +48 HP| +2% Physical DMG<br>+18% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.1 Speed|
+| Snom| +30 HP| +05% Physical DMG<br>+09% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.1 Speed|
+| Frosmoth| +70 HP| +13% Physical DMG<br>+25% Magical DMG| +6 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Stonjourner| +100 HP| +25% Physical DMG<br>+04% Magical DMG| +13 Physical Def<br>+2 Magical Def| +0.3 Speed|
+| Eiscue| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +11 Physical Def<br>+9 Magical Def| +0.2 Speed|
+| Eiscue<br>Noice| +75 HP| +16% Physical DMG<br>+13% Magical DMG| +7 Physical Def<br>+5 Magical Def| +0.7 Speed|
+| Indeedee<br>M| +60 HP| +13% Physical DMG<br>+21% Magical DMG| +5 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Indeedee<br>F| +70 HP| +11% Physical DMG<br>+19% Magical DMG| +6 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Morpeko| +58 HP| +19% Physical DMG<br>+14% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Morpeko<br>Hangry| +58 HP| +19% Physical DMG<br>+14% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Cufant| +72 HP| +16% Physical DMG<br>+08% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.2 Speed|
+| Copperajah| +122 HP| +26% Physical DMG<br>+16% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Copperajah<br>Gigantamax| +122 HP| +26% Physical DMG<br>+16% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Dracozolt| +90 HP| +2% Physical DMG<br>+16% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Arctozolt| +90 HP| +2% Physical DMG<br>+18% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.3 Speed|
+| Dracovish| +90 HP| +18% Physical DMG<br>+14% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Arctovish| +90 HP| +18% Physical DMG<br>+16% Magical DMG| +10 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Duraludon| +70 HP| +19% Physical DMG<br>+24% Magical DMG| +11 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Duraludon<br>Gigantamax| +70 HP| +19% Physical DMG<br>+24% Magical DMG| +11 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Dreepy| +28 HP| +12% Physical DMG<br>+08% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.4 Speed|
+| Drakloak| +68 HP| +16% Physical DMG<br>+12% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Dragapult| +88 HP| +24% Physical DMG<br>+2% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.7 Speed|
+| Zacian| +92 HP| +26% Physical DMG<br>+16% Magical DMG| +11 Physical Def<br>+11 Magical Def| +0.7 Speed|
+| Zacian<br>Crowned| +92 HP| +3% Physical DMG<br>+16% Magical DMG| +11 Physical Def<br>+11 Magical Def| +0.7 Speed|
+| Zamazenta| +92 HP| +26% Physical DMG<br>+16% Magical DMG| +11 Physical Def<br>+11 Magical Def| +0.7 Speed|
+| Zamazenta<br>Crowned| +92 HP| +26% Physical DMG<br>+16% Magical DMG| +14 Physical Def<br>+14 Magical Def| +0.6 Speed|
+| Eternatus| +140 HP| +17% Physical DMG<br>+29% Magical DMG| +9 Physical Def<br>+9 Magical Def| +0.7 Speed|
+| Eternatus<br>Eternamax| +255 HP| +23% Physical DMG<br>+25% Magical DMG| +25 Physical Def<br>+25 Magical Def| +0.7 Speed|
+| Kubfu| +60 HP| +18% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Urshifu<br>Single Strike Style| +100 HP| +26% Physical DMG<br>+12% Magical DMG| +10 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Urshifu<br>Rapid Strike Style| +100 HP| +26% Physical DMG<br>+12% Magical DMG| +10 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Zarude| +105 HP| +24% Physical DMG<br>+14% Magical DMG| +10 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Zarude<br>Dada| +105 HP| +24% Physical DMG<br>+14% Magical DMG| +10 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Regieleki| +80 HP| +2% Physical DMG<br>+2% Magical DMG| +5 Physical Def<br>+5 Magical Def| +1.0 Speed|
+| Regidrago| +200 HP| +2% Physical DMG<br>+2% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Glastrier| +100 HP| +29% Physical DMG<br>+13% Magical DMG| +13 Physical Def<br>+11 Magical Def| +0.1 Speed|
+| Spectrier| +100 HP| +13% Physical DMG<br>+29% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.7 Speed|
+| Calyrex| +100 HP| +16% Physical DMG<br>+16% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Calyrex<br>Ice Rider| +100 HP| +3% Physical DMG<br>+17% Magical DMG| +15 Physical Def<br>+13 Magical Def| +0.2 Speed|
+| Calyrex<br>Shadow Rider| +100 HP| +17% Physical DMG<br>+3% Magical DMG| +8 Physical Def<br>+10 Magical Def| +0.8 Speed|
+| Incineraffe| +90 HP| +24% Physical DMG<br>+24% Magical DMG| +9 Physical Def<br>+13 Magical Def| +0.5 Speed|
+| Syclar| +40 HP| +15% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.5 Speed|
+| Syclant| +70 HP| +23% Physical DMG<br>+22% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Revenankh| +90 HP| +21% Physical DMG<br>+13% Magical DMG| +9 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Embirch| +60 HP| +08% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Flarelm| +90 HP| +1% Physical DMG<br>+15% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Pyroak| +120 HP| +14% Physical DMG<br>+19% Magical DMG| +10 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Breezi| +50 HP| +09% Physical DMG<br>+12% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Fidgit| +95 HP| +15% Physical DMG<br>+18% Magical DMG| +10 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Rebble| +45 HP| +05% Physical DMG<br>+15% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Tactite| +70 HP| +08% Physical DMG<br>+2% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Stratagem| +90 HP| +12% Physical DMG<br>+24% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.7 Speed|
+| Privatyke| +65 HP| +15% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+6 Magical Def| +0.2 Speed|
+| Arghonaut| +105 HP| +22% Physical DMG<br>+14% Magical DMG| +9 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Nohface| +50 HP| +14% Physical DMG<br>+06% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Kitsunoh| +80 HP| +2% Physical DMG<br>+11% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Monohm| +53 HP| +08% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Duohm| +88 HP| +08% Physical DMG<br>+15% Magical DMG| +10 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Cyclohm| +108 HP| +12% Physical DMG<br>+22% Magical DMG| +11 Physical Def<br>+7 Magical Def| +0.4 Speed|
+| Dorsoil| +103 HP| +14% Physical DMG<br>+12% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Colossoil| +133 HP| +24% Physical DMG<br>+14% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Protowatt| +51 HP| +08% Physical DMG<br>+08% Magical DMG| +3 Physical Def<br>+3 Magical Def| +0.3 Speed|
+| Krilowatt| +151 HP| +16% Physical DMG<br>+16% Magical DMG| +7 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Voodoll| +55 HP| +08% Physical DMG<br>+15% Magical DMG| +5 Physical Def<br>+5 Magical Def| +0.3 Speed|
+| Voodoom| +90 HP| +17% Physical DMG<br>+21% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Scratchet| +55 HP| +17% Physical DMG<br>+04% Magical DMG| +8 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Tomohawk| +105 HP| +12% Physical DMG<br>+23% Magical DMG| +9 Physical Def<br>+8 Magical Def| +0.4 Speed|
+| Necturine| +49 HP| +11% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Necturna| +64 HP| +24% Physical DMG<br>+17% Magical DMG| +10 Physical Def<br>+12 Magical Def| +0.4 Speed|
+| Mollux| +95 HP| +09% Physical DMG<br>+26% Magical DMG| +8 Physical Def<br>+10 Magical Def| +0.4 Speed|
+| Cupra| +50 HP| +12% Physical DMG<br>+13% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.2 Speed|
+| Argalis| +60 HP| +18% Physical DMG<br>+17% Magical DMG| +8 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Aurumoth| +110 HP| +24% Physical DMG<br>+23% Magical DMG| +9 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Brattler| +80 HP| +14% Physical DMG<br>+04% Magical DMG| +4 Physical Def<br>+9 Magical Def| +0.1 Speed|
+| Malaconda| +115 HP| +2% Physical DMG<br>+08% Magical DMG| +6 Physical Def<br>+13 Magical Def| +0.3 Speed|
+| Cawdet| +35 HP| +14% Physical DMG<br>+08% Magical DMG| +8 Physical Def<br>+5 Magical Def| +0.4 Speed|
+| Cawmodore| +50 HP| +18% Physical DMG<br>+13% Magical DMG| +13 Physical Def<br>+7 Magical Def| +0.6 Speed|
+| Volkritter| +60 HP| +06% Physical DMG<br>+16% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Volkraken| +100 HP| +09% Physical DMG<br>+27% Magical DMG| +8 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Snugglow| +40 HP| +07% Physical DMG<br>+18% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.3 Speed|
+| Plasmanta| +60 HP| +11% Physical DMG<br>+26% Magical DMG| +11 Physical Def<br>+9 Magical Def| +0.5 Speed|
+| Floatoy| +48 HP| +14% Physical DMG<br>+14% Magical DMG| +4 Physical Def<br>+3 Magical Def| +0.4 Speed|
+| Caimanoe| +73 HP| +17% Physical DMG<br>+16% Magical DMG| +6 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Naviathan| +103 HP| +22% Physical DMG<br>+19% Magical DMG| +9 Physical Def<br>+6 Magical Def| +0.5 Speed|
+| Crucibelle| +106 HP| +21% Physical DMG<br>+15% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Crucibelle<br>Mega| +106 HP| +27% Physical DMG<br>+17% Magical DMG| +7 Physical Def<br>+12 Magical Def| +0.6 Speed|
+| Pluffle| +74 HP| +07% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Kerfluffle| +84 HP| +15% Physical DMG<br>+23% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.6 Speed|
+| Pajantom| +84 HP| +26% Physical DMG<br>+1% Magical DMG| +7 Physical Def<br>+11 Magical Def| +0.5 Speed|
+| Mumbao| +55 HP| +06% Physical DMG<br>+17% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.3 Speed|
+| Jumbao| +92 HP| +12% Physical DMG<br>+24% Magical DMG| +9 Physical Def<br>+10 Magical Def| +0.5 Speed|
+| Fawnifer| +49 HP| +12% Physical DMG<br>+1% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.4 Speed|
+| Electrelk| +59 HP| +16% Physical DMG<br>+11% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.5 Speed|
+| Caribolt| +84 HP| +21% Physical DMG<br>+15% Magical DMG| +8 Physical Def<br>+8 Magical Def| +0.5 Speed|
+| Smogecko| +48 HP| +13% Physical DMG<br>+11% Magical DMG| +4 Physical Def<br>+4 Magical Def| +0.3 Speed|
+| Smoguana| +68 HP| +17% Physical DMG<br>+13% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.4 Speed|
+| Smokomodo| +88 HP| +23% Physical DMG<br>+17% Magical DMG| +6 Physical Def<br>+7 Magical Def| +0.5 Speed|
+| Swirlpool| +61 HP| +09% Physical DMG<br>+1% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Coribalis| +76 HP| +13% Physical DMG<br>+13% Magical DMG| +9 Physical Def<br>+7 Magical Def| +0.2 Speed|
+| Snaelstrom| +91 HP| +18% Physical DMG<br>+16% Magical DMG| +11 Physical Def<br>+9 Magical Def| +0.3 Speed|
+| Justyke| +72 HP| +14% Physical DMG<br>+16% Magical DMG| +5 Physical Def<br>+6 Magical Def| +0.1 Speed|
+| Equilibra| +102 HP| +1% Physical DMG<br>+26% Magical DMG| +9 Physical Def<br>+11 Magical Def| +0.3 Speed|
+| Solotl| +68 HP| +09% Physical DMG<br>+14% Magical DMG| +3 Physical Def<br>+2 Magical Def| +0.4 Speed|
+| Astrolotl| +108 HP| +21% Physical DMG<br>+18% Magical DMG| +7 Physical Def<br>+6 Magical Def| +0.6 Speed|
+| Miasmite| +40 HP| +17% Physical DMG<br>+1% Magical DMG| +6 Physical Def<br>+5 Magical Def| +0.2 Speed|
+| Miasmaw| +85 HP| +27% Physical DMG<br>+23% Magical DMG| +6 Physical Def<br>+8 Magical Def| +0.5 Speed|
