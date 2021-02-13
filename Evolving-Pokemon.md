@@ -8,12 +8,12 @@ This is the most common requirement for evolving Pokemon. In this mod, Pokemon t
 | Candy Type | BST | Recipe | Game Progression |
 | ------------ | ----------- | --- | --- |
 | Exp Candy XS | <300 | Fallen Star<br>Iron/Lead Ore | Right at the beginning<br>(mine for ores) |
-| Exp Candy S | 300 - 399 | Fallen Star<br>Bone | After Skeletron is defeated<br>(explore the Dungeon) |
-| Exp Candy M | 400 - 499 | Fallen Star<br>Orichalcum/Palladium Ore | Right after entering Hardmode<br>(mine for ores) |
-| Exp Candy L | 500 - 599 | Fallen Star<br>Chlorophyte Ore | After all 3 Mechanical Bosses are defeated<br>(mine for Chlorophyte) |
+| Exp Candy S | 300 - 420 | Fallen Star<br>Bone | After Skeletron is defeated<br>(explore the Dungeon) |
+| Exp Candy M | 421 - 500 | Fallen Star<br>Orichalcum/Palladium Ore | Right after entering Hardmode<br>(mine for ores) |
+| Exp Candy L | 501 - 599 | Fallen Star<br>Chlorophyte Ore | After all 3 Mechanical Bosses are defeated<br>(mine for Chlorophyte) |
 | Exp Candy XL | 600+ | Fallen Star<br>Any Lunar Fragment | When a Celestial Tower is defeated<br>(right before Moon Lord) |
 
 For example, Caterpie evolves into Metapod when it reaches level 7. Because Metapod, the evolution, has less than 300 BST, Caterpie requires 7 Exp Candy XS. To evolve Metapod into Butterfree, Metapod requires Exp Candy S instead, since Butterfree has 395 BST.
 
 ## Evolution Items
-Pokemon can also utilize special items to evolve. These items are currently unimplemented, however. More info will be added once they are obtainable.
+Many Pokemon require special items in order to evolve, which means that the player needs to either search the world to obtain them, or purchase them from certain NPCs. All Pokemon that only required an item in the main games will also require one candy based on the above chart. A list of evolution items can be found [here](https://github.com/Sunfished/Pokemmon/wiki/List-of-Items).
