@@ -5,7 +5,7 @@ These contain Pokemon from the main series games
 | Name | What's in It | How to Obtain |
 | ---- | ------------ | ------------- |
 |PokeBox|Base Stage Pokemon|Can be bought from the Professor|
-|PremierBox|Starter Pokemon|- One is given to new players<br>- Can be bought from the Professor|
+|PremierBox|Starter Pokemon|* One is given to new players<br>* Can be bought from the Professor|
 |NestBox|Baby Pokemon|Can be bought from the Professor|
 |MasterBox|Legendary Pokemon|???|
 |CherishBox|Mythical Pokemon|???|
